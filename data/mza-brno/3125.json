@@ -60,11 +60,23 @@
  ],
  "points": [
   {
+   "scan": 28,
+   "type": "N",
+   "year": 1743,
+   "by": "ochaloup"
+  },
+  {
    "scan": 30,
    "type": "N",
    "year": 1744,
    "months": "I",
    "by": "theczechr"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1745,
+   "by": "ochaloup"
   },
   {
    "scan": 34,
@@ -81,11 +93,53 @@
    "by": "theczechr"
   },
   {
+   "scan": 37,
+   "type": "N",
+   "year": 1746,
+   "by": "ochaloup"
+  },
+  {
    "scan": 38,
    "type": "N",
    "year": 1747,
    "months": "I",
    "by": "theczechr"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1748,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1750,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1751,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1752,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1752,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1754,
+   "by": "ochaloup"
   },
   {
    "scan": 118,
@@ -156,6 +210,36 @@
    "type": "O",
    "year": 1745,
    "by": "theczechr"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1732,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1740,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1744,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1747,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1750,
+   "by": "ochaloup"
   },
   {
    "scan": 213,
@@ -236,6 +320,10 @@
   {
    "by": "theczechr",
    "date": "2026-12-01"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

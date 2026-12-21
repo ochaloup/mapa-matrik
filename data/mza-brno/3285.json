@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3285",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3285",
+ "signature": "417",
+ "parish": "Křtiny",
+ "records": {
+  "N": "1753–1770"
+ },
+ "scans": 222,
+ "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1760,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1763,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1765,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1766,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1767,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1767,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1769,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1769,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1770,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1753,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1760,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1762,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1765,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1766,
+   "by": "ochaloup"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

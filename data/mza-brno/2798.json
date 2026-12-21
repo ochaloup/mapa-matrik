@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2798",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2798",
+ "signature": "52",
+ "parish": "Blansko",
+ "records": {
+  "N": "1840–1862"
+ },
+ "scans": 377,
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1842,
+   "by": "ochaloup"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

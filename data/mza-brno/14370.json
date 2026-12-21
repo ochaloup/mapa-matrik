@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14370",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14370",
+ "signature": "56",
+ "parish": "Blansko",
+ "records": {
+  "N": "1905–1925"
+ },
+ "scans": 305,
+ "points": [
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1908,
+   "by": "ochaloup"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

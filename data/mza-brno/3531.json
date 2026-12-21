@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3531",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3531",
+ "signature": "694",
+ "parish": "Ostrov u Macochy",
+ "records": {
+  "Z": "1785–1812"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1788,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1789,
+   "by": "ochaloup"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

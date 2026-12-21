@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9757",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9757",
+ "signature": "12076",
+ "parish": "Uherské Hradiště",
+ "records": {
+  "O": "1743–1784"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1747,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1756,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1758,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1766,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1768,
+   "by": "ochaloup"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

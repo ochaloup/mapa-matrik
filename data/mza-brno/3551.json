@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3551",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3551",
+ "signature": "723",
+ "parish": "Petrovice",
+ "records": {
+  "Z": "1785–1814"
+ },
+ "scans": 87,
+ "points": [
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1805,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1793,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1798,
+   "by": "ochaloup"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

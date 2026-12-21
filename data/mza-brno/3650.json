@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3650",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3650",
+ "signature": "793",
+ "parish": "Sloup",
+ "records": {
+  "Z": "1784–1851"
+ },
+ "points": [
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1785,
+   "by": "ochaloup"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

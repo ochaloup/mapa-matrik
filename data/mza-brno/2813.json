@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2813",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2813",
+ "signature": "77",
+ "parish": "Blansko",
+ "records": {
+  "O": "1784–1834"
+ },
+ "scans": 212,
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1788,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1795,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1797,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1808,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1825,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1804,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1821,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1830,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1787,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1809,
+   "by": "ochaloup"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

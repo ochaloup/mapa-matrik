@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3291",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3291",
+ "signature": "430",
+ "parish": "Křtiny",
+ "records": {
+  "O": "1784–1845"
+ },
+ "scans": 262,
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1823,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1828,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1829,
+   "by": "ochaloup"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

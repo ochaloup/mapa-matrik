@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "508",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/508",
+ "signature": "15505",
+ "parish": "Dalečín",
+ "records": {
+  "O": "1770–1932"
+ },
+ "scans": 226,
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1861,
+   "by": "ochaloup"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

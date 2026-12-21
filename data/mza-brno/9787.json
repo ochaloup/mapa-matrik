@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9787",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9787",
+ "signature": "12135",
+ "parish": "Staré Město (u Uherského Hradiště)",
+ "records": {
+  "O": "1814–1852"
+ },
+ "scans": 167,
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1814,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1818,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1837,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1844,
+   "by": "ochaloup"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

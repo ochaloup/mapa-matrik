@@ -39,6 +39,12 @@
    "by": "pe-pan"
   },
   {
+   "scan": 85,
+   "type": "Z",
+   "year": 1820,
+   "by": "ochaloup"
+  },
+  {
    "scan": 100,
    "type": "Z",
    "year": 1819,
@@ -93,12 +99,22 @@
    "year": 1849,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1852,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [

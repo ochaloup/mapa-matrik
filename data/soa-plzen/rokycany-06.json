@@ -67,6 +67,12 @@
    "by": "pe-pan"
   },
   {
+   "scan": 147,
+   "type": "N",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
    "scan": 173,
    "type": "N",
    "year": 1788,
@@ -78,6 +84,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [

@@ -15,12 +15,28 @@
    "type": "N",
    "year": 1883,
    "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1888,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1894,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "scans": 192

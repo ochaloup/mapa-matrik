@@ -38,6 +38,42 @@
  "order": "mixed",
  "points": [
   {
+   "scan": 18,
+   "type": "N",
+   "year": 1730,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1732,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1732,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1733,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1735,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1738,
+   "by": "ochaloup"
+  },
+  {
    "scan": 148,
    "type": "N",
    "year": 1748,
@@ -54,6 +90,174 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 181,
+   "type": "N",
+   "year": 1752,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1755,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1758,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 248,
+   "type": "O",
+   "year": 1733,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 255,
+   "type": "O",
+   "year": 1736,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 256,
+   "type": "O",
+   "year": 1737,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 257,
+   "type": "O",
+   "year": 1737,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 257,
+   "type": "O",
+   "year": 1738,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 263,
+   "type": "O",
+   "year": 1742,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 273,
+   "type": "O",
+   "year": 1746,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 283,
+   "type": "O",
+   "year": 1751,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 287,
+   "type": "O",
+   "year": 1752,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 294,
+   "type": "O",
+   "year": 1758,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 297,
+   "type": "O",
+   "year": 1760,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 362,
+   "type": "Z",
+   "year": 1737,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 375,
+   "type": "Z",
+   "year": 1740,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 381,
+   "type": "Z",
+   "year": 1742,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 387,
+   "type": "Z",
+   "year": 1743,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 404,
+   "type": "Z",
+   "year": 1746,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 419,
+   "type": "Z",
+   "year": 1748,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 428,
+   "type": "Z",
+   "year": 1750,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 431,
+   "type": "Z",
+   "year": 1750,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 436,
+   "type": "Z",
+   "year": 1751,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 454,
+   "type": "Z",
+   "year": 1754,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 460,
+   "type": "Z",
+   "year": 1757,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 463,
+   "type": "Z",
+   "year": 1757,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 463,
+   "type": "Z",
+   "year": 1758,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 464,
+   "type": "Z",
+   "year": 1758,
+   "by": "ochaloup"
+  },
+  {
    "scan": 465,
    "type": "Z",
    "year": 1758,
@@ -66,6 +270,12 @@
    "year": 1760,
    "months": "V",
    "by": "pe-pan"
+  },
+  {
+   "scan": 476,
+   "type": "Z",
+   "year": 1761,
+   "by": "ochaloup"
   },
   {
    "scan": 481,
@@ -87,6 +297,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

@@ -17,12 +17,28 @@
    "year": 1853,
    "months": "VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1854,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1859,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

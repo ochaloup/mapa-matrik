@@ -32,6 +32,36 @@
    "by": "pe-pan"
   },
   {
+   "scan": 44,
+   "type": "Z",
+   "year": 1752,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1753,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1758,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1759,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1760,
+   "by": "ochaloup"
+  },
+  {
    "scan": 69,
    "type": "Z",
    "year": 1766,
@@ -43,6 +73,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [

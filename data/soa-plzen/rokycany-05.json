@@ -11,6 +11,12 @@
  },
  "points": [
   {
+   "scan": 123,
+   "type": "N",
+   "year": 1782,
+   "by": "ochaloup"
+  },
+  {
    "scan": 171,
    "type": "N",
    "year": 1784,
@@ -22,6 +28,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [

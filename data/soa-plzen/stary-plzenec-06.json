@@ -39,6 +39,42 @@
  "language": "latina",
  "points": [
   {
+   "scan": 10,
+   "type": "N",
+   "year": 1762,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1778,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1781,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1782,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1764,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1765,
+   "by": "ochaloup"
+  },
+  {
    "scan": 184,
    "type": "O",
    "year": 1766,
@@ -78,6 +114,84 @@
    "months": "IX 1777 – II 1778",
    "page": "82–83",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1779,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "O",
+   "year": 1780,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 219,
+   "type": "O",
+   "year": 1781,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1781,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1783,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1762,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1768,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1772,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1772,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "Z",
+   "year": 1775,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 342,
+   "type": "Z",
+   "year": 1780,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 343,
+   "type": "Z",
+   "year": 1780,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 346,
+   "type": "Z",
+   "year": 1781,
+   "by": "ochaloup"
   }
  ],
  "sources": [
@@ -88,6 +202,10 @@
   {
    "by": "mpeterka",
    "date": "2026-12-19"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

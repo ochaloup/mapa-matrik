@@ -74,6 +74,12 @@
    "type": "O",
    "year": 1780,
    "by": "vmachek"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1780,
+   "by": "ochaloup"
   }
  ],
  "sources": [
@@ -84,6 +90,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

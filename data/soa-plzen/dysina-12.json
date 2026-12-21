@@ -11,11 +11,89 @@
  },
  "points": [
   {
+   "scan": 6,
+   "type": "Z",
+   "year": 1782,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1795,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1796,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1810,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1813,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1795,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1808,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1811,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1812,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1827,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1788,
+   "by": "ochaloup"
+  },
+  {
    "scan": 173,
    "type": "Z",
    "year": 1795,
    "months": "I",
    "by": "pe-pan"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1795,
+   "by": "ochaloup"
   },
   {
    "scan": 175,
@@ -29,6 +107,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

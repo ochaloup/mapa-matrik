@@ -11,6 +11,24 @@
  },
  "points": [
   {
+   "scan": 44,
+   "type": "N",
+   "year": 1737,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1741,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1742,
+   "by": "ochaloup"
+  },
+  {
    "scan": 158,
    "type": "N",
    "year": 1752,
@@ -37,12 +55,22 @@
    "year": 1762,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 298,
+   "type": "N",
+   "year": 1770,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [

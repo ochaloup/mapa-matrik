@@ -11,6 +11,42 @@
  },
  "points": [
   {
+   "scan": 17,
+   "type": "N",
+   "year": 1710,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1712,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1712,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1712,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1713,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1716,
+   "by": "ochaloup"
+  },
+  {
    "scan": 90,
    "type": "N",
    "year": 1719,
@@ -18,17 +54,63 @@
    "by": "pe-pan"
   },
   {
+   "scan": 95,
+   "type": "N",
+   "year": 1719,
+   "by": "ochaloup"
+  },
+  {
    "scan": 128,
    "type": "N",
    "year": 1722,
    "months": "III",
    "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1722,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 221,
+   "type": "N",
+   "year": 1727,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 264,
+   "type": "O",
+   "year": 1717,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 272,
+   "type": "O",
+   "year": 1721,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 288,
+   "type": "O",
+   "year": 1725,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 404,
+   "type": "Z",
+   "year": 1727,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [

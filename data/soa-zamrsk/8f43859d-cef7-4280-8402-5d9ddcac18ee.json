@@ -54,6 +54,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1790,
+   "by": "ochaloup"
+  },
+  {
    "scan": 20,
    "type": "N",
    "year": 1803,
@@ -148,6 +154,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

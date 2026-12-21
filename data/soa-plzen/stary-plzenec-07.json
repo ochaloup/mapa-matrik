@@ -36,6 +36,60 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 3,
+   "type": "N",
+   "year": 1782,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1783,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1783,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1799,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1807,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1811,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 226,
+   "type": "N",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
    "scan": 241,
    "type": "N",
    "year": 1791,
@@ -62,12 +116,22 @@
    "place": "Starý Plzenec",
    "note": "sn. 268 = str. 618–619 (1797); sn. 273 = str. 628 (X 1799 – III 1800), mezera X 1797 – IX 1799",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 395,
+   "type": "N",
+   "year": 1786,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "ondrnovy",
    "date": "2026-11-18"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

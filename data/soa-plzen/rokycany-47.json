@@ -11,17 +11,33 @@
  },
  "points": [
   {
+   "scan": 31,
+   "type": "Z",
+   "year": 1898,
+   "by": "ochaloup"
+  },
+  {
    "scan": 72,
    "type": "Z",
    "year": 1904,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1907,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [

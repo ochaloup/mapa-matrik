@@ -32,6 +32,66 @@
  },
  "points": [
   {
+   "scan": 15,
+   "type": "N",
+   "year": 1755,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1758,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1758,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1771,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1773,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1775,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1777,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1780,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1781,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1775,
+   "by": "ochaloup"
+  },
+  {
    "scan": 170,
    "type": "N",
    "year": 1775,
@@ -58,11 +118,71 @@
    "by": "pe-pan"
   },
   {
+   "scan": 183,
+   "type": "O",
+   "year": 1759,
+   "by": "ochaloup"
+  },
+  {
    "scan": 185,
    "type": "O",
    "year": 1760,
    "months": "VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 211,
+   "type": "O",
+   "year": 1769,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 238,
+   "type": "O",
+   "year": 1780,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1759,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1763,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1771,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1772,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1772,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1776,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1777,
+   "by": "ochaloup"
   }
  ],
  "sources": [
@@ -73,6 +193,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

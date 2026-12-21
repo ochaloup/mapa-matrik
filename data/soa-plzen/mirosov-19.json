@@ -11,6 +11,18 @@
  },
  "points": [
   {
+   "scan": 82,
+   "type": "Z",
+   "year": 1855,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 278,
+   "type": "Z",
+   "year": 1867,
+   "by": "ochaloup"
+  },
+  {
    "scan": 514,
    "type": "Z",
    "year": 1880,
@@ -29,6 +41,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [

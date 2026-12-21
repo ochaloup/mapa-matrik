@@ -18,6 +18,18 @@
    "by": "pe-pan"
   },
   {
+   "scan": 193,
+   "type": "O",
+   "year": 1829,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1835,
+   "by": "ochaloup"
+  },
+  {
    "scan": 207,
    "type": "O",
    "year": 1827,
@@ -29,6 +41,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [

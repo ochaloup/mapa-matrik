@@ -33,6 +33,12 @@
  },
  "points": [
   {
+   "scan": 73,
+   "type": "O",
+   "year": 1810,
+   "by": "ochaloup"
+  },
+  {
    "scan": 78,
    "type": "O",
    "year": 1819,
@@ -54,6 +60,12 @@
    "by": "pe-pan"
   },
   {
+   "scan": 133,
+   "type": "O",
+   "year": 1808,
+   "by": "ochaloup"
+  },
+  {
    "scan": 150,
    "type": "O",
    "year": 1795,
@@ -71,6 +83,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

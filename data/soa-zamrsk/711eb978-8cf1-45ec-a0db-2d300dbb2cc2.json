@@ -18,17 +18,57 @@
    "by": "matriky-index"
   },
   {
+   "scan": 110,
+   "type": "N",
+   "year": 1744,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1750,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 318,
+   "type": "N",
+   "year": 1759,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 333,
+   "type": "N",
+   "year": 1760,
+   "by": "ochaloup"
+  },
+  {
    "scan": 356,
    "type": "N",
    "year": 1761,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 398,
+   "type": "N",
+   "year": 1764,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 433,
+   "type": "N",
+   "year": 1765,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

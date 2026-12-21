@@ -14,10 +14,22 @@
  "scans": 228,
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1723,
+   "by": "ochaloup"
+  },
+  {
    "scan": 10,
    "type": "N",
    "year": 1724,
    "by": "vmachek"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1727,
+   "by": "ochaloup"
   },
   {
    "scan": 35,
@@ -162,6 +174,24 @@
    "by": "vmachek"
   },
   {
+   "scan": 78,
+   "type": "N",
+   "year": 1756,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1757,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1762,
+   "by": "ochaloup"
+  },
+  {
    "scan": 90,
    "type": "N",
    "year": 1762,
@@ -172,6 +202,12 @@
    "type": "N",
    "year": 1765,
    "by": "vmachek"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1766,
+   "by": "ochaloup"
   },
   {
    "scan": 110,
@@ -246,6 +282,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 147,
+   "type": "O",
+   "year": 1755,
+   "by": "ochaloup"
+  },
+  {
    "scan": 151,
    "type": "O",
    "year": 1759,
@@ -306,6 +348,18 @@
    "type": "blank",
    "note": "pag. 80 prázdná, pag. 81 seznam absolvovaných z kacířství 1745",
    "by": "vmachek"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1746,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1765,
+   "by": "ochaloup"
   }
  ],
  "sources": [
@@ -320,6 +374,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

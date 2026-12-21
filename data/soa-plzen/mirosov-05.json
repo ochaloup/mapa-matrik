@@ -18,6 +18,12 @@
    "by": "pe-pan"
   },
   {
+   "scan": 29,
+   "type": "O",
+   "year": 1751,
+   "by": "ochaloup"
+  },
+  {
    "scan": 34,
    "type": "O",
    "year": 1752,
@@ -32,6 +38,18 @@
    "by": "pe-pan"
   },
   {
+   "scan": 36,
+   "type": "O",
+   "year": 1752,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1765,
+   "by": "ochaloup"
+  },
+  {
    "scan": 108,
    "type": "O",
    "year": 1778,
@@ -44,12 +62,22 @@
    "year": 1779,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1803,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

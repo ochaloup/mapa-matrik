@@ -18,6 +18,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 30,
+   "type": "O",
+   "year": 1741,
+   "by": "ochaloup"
+  },
+  {
    "scan": 145,
    "type": "O",
    "year": 1759,
@@ -25,11 +31,29 @@
    "by": "matriky-index"
   },
   {
+   "scan": 151,
+   "type": "O",
+   "year": 1759,
+   "by": "ochaloup"
+  },
+  {
    "scan": 161,
    "type": "O",
    "year": 1761,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1766,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 249,
+   "type": "O",
+   "year": 1772,
+   "by": "ochaloup"
   },
   {
    "scan": 257,
@@ -44,12 +68,22 @@
    "year": 1778,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 284,
+   "type": "O",
+   "year": 1778,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

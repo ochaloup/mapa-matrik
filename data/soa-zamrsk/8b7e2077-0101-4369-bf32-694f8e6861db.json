@@ -27,6 +27,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1793,
+   "by": "ochaloup"
+  },
+  {
    "scan": 6,
    "type": "O",
    "year": 1797,
@@ -89,6 +95,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 12,
+   "type": "O",
+   "year": 1819,
+   "by": "ochaloup"
+  },
+  {
    "scan": 50,
    "type": "O",
    "year": 1863,
@@ -124,6 +136,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

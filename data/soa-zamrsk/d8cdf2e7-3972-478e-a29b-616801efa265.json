@@ -29,6 +29,18 @@
  ],
  "points": [
   {
+   "scan": 8,
+   "type": "O",
+   "year": 1707,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1708,
+   "by": "ochaloup"
+  },
+  {
    "scan": 31,
    "type": "O",
    "year": 1725,
@@ -42,6 +54,12 @@
    "year": 1733,
    "months": "X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1739,
+   "by": "ochaloup"
   },
   {
    "scan": 56,
@@ -100,6 +118,12 @@
    "by": "pe-pan"
   },
   {
+   "scan": 198,
+   "type": "N",
+   "year": 1716,
+   "by": "ochaloup"
+  },
+  {
    "scan": 261,
    "type": "N",
    "year": 1735,
@@ -114,6 +138,12 @@
    "year": 1738,
    "months": "III",
    "by": "xrojar-byte"
+  },
+  {
+   "scan": 277,
+   "type": "N",
+   "year": 1742,
+   "by": "ochaloup"
   },
   {
    "scan": 299,
@@ -176,6 +206,54 @@
    "months": "VII",
    "place": "Horní Roveň",
    "by": "xrojar-byte"
+  },
+  {
+   "scan": 529,
+   "type": "Z",
+   "year": 1714,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 556,
+   "type": "Z",
+   "year": 1732,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 557,
+   "type": "Z",
+   "year": 1732,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 562,
+   "type": "Z",
+   "year": 1737,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 591,
+   "type": "Z",
+   "year": 1750,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 602,
+   "type": "Z",
+   "year": 1755,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 642,
+   "type": "Z",
+   "year": 1766,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 675,
+   "type": "Z",
+   "year": 1773,
+   "by": "ochaloup"
   }
  ],
  "sources": [
@@ -190,6 +268,10 @@
   {
    "by": "xrojar-byte",
    "date": "2026-12-10"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

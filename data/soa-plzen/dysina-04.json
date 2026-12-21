@@ -11,11 +11,65 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "N",
+   "year": 1784,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1788,
+   "by": "ochaloup"
+  },
+  {
    "scan": 90,
    "type": "N",
    "year": 1798,
    "months": "VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1787,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1793,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1797,
+   "by": "ochaloup"
   },
   {
    "scan": 165,
@@ -29,6 +83,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [

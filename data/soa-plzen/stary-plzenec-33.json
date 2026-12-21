@@ -11,6 +11,12 @@
  },
  "points": [
   {
+   "scan": 84,
+   "type": "O",
+   "year": 1892,
+   "by": "ochaloup"
+  },
+  {
    "scan": 231,
    "type": "O",
    "year": 1902,
@@ -21,6 +27,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "scans": 251

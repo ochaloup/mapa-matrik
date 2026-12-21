@@ -11,17 +11,33 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1718,
+   "by": "ochaloup"
+  },
+  {
    "scan": 16,
    "type": "N",
    "year": 1718,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1720,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [

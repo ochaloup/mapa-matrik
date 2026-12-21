@@ -42,6 +42,18 @@
    "by": "schranka"
   },
   {
+   "scan": 91,
+   "type": "O",
+   "year": 1820,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1807,
+   "by": "ochaloup"
+  },
+  {
    "scan": 127,
    "type": "O",
    "year": 1814,
@@ -69,10 +81,46 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 182,
+   "type": "O",
+   "year": 1810,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1810,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1811,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1816,
+   "by": "ochaloup"
+  },
+  {
    "scan": 192,
    "type": "O",
    "year": 1820,
    "by": "schranka"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1828,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1833,
+   "by": "ochaloup"
   }
  ],
  "sources": [
@@ -83,6 +131,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

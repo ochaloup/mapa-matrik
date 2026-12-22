@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0d9d4599-83eb-41d3-8c45-5ea81c95fbfd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0d9d4599-83eb-41d3-8c45-5ea81c95fbfd",
+ "signature": "1856",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Svinčany"
+ ],
+ "place_codes": {
+  "Svinčany": 160857
+ },
+ "records": {
+  "N": "1785–1794",
+  "O": "1785–1794",
+  "Z": "1785–1794"
+ },
+ "scans": 49,
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "sections": [
+  {
+   "scans": "28–34",
+   "type": "O",
+   "years": "1785–1794"
+  },
+  {
+   "scans": "35–48",
+   "type": "Z",
+   "years": "1785–1794"
+  }
+ ],
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1787,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1788,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1793,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1794,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1787,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1788,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1793,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1794,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Přečtená je jen část knihy, snímky 28–49. Ostatní body chybí. Narození jsou před snímkem 28.",
+  "Snímek 49: potvrzení o počtu listů knihy.",
+  "Od roku 1789 zapisuje farář česky, předtím německy."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

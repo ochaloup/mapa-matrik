@@ -1,0 +1,197 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d540ac97-fb3e-473b-8098-78cf6dbf75f2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d540ac97-fb3e-473b-8098-78cf6dbf75f2",
+ "signature": "1870",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Raškovice",
+  "Horní Raškovice",
+  "Chrtníky",
+  "Jedousov",
+  "Ledec",
+  "Lepějovice",
+  "Stojice",
+  "Svinčany",
+  "Svojšice",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Dolní Raškovice": 160822,
+  "Horní Raškovice": 160831,
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Ledec": 79707,
+  "Stojice": 155586,
+  "Svinčany": 160857,
+  "Svojšice": 161403,
+  "Veselí": 180645
+ },
+ "records": {
+  "O": "1824–1850"
+ },
+ "scans": 126,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1849,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1843,
+   "place": "Chrtníky",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1844,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1845,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1846,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1847,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1824,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1825,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1826,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1828,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1829,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1830,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1832,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1833,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1850,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1834,
+   "place": "Veselí",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1836,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1837,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1848,
+   "place": "Veselí",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1849,
+   "place": "Veselí",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Přečtená je jen část knihy, snímky 78, 89, 90, 94, 107, 110, 111 a 119. Ostatní body chybí.",
+  "Kniha je dělená po obcích. Bod je na snímku, kde v dané obci začíná nový rok.",
+  "Oddíl Svojšice zahrnuje Cihelnu, oddíl Veselí zahrnuje Lepějovice.",
+  "Snímek 107 nemá v záhlaví obec. Nevěsta i svědek jsou z Jedousova.",
+  "Jedousov 1827 a 1831 a Veselí 1835 nemají zápis."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

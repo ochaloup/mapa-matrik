@@ -1,0 +1,344 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ddbe7915-51dc-4cad-8b4f-3db4b3fd486a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ddbe7915-51dc-4cad-8b4f-3db4b3fd486a",
+ "signature": "1854",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Raškovice",
+  "Horní Raškovice",
+  "Chrtníky",
+  "Jedousov",
+  "Ledec",
+  "Lepějovice",
+  "Stojice",
+  "Svinčany",
+  "Svojšice",
+  "Veselí",
+  "Choltice",
+  "Klenovka",
+  "Štěpánov"
+ ],
+ "place_codes": {
+  "Dolní Raškovice": 160822,
+  "Horní Raškovice": 160831,
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Ledec": 79707,
+  "Stojice": 155586,
+  "Svinčany": 160857,
+  "Svojšice": 161403,
+  "Veselí": 180645,
+  "Choltice": 52361,
+  "Klenovka": 66133,
+  "Štěpánov": 163406
+ },
+ "records": {
+  "N": "1785–1795",
+  "O": "1785–1795",
+  "Z": "1784–1795"
+ },
+ "scans": 40,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "sections": [
+  {
+   "scans": "4–6",
+   "type": "Z",
+   "years": "1784–1785"
+  },
+  {
+   "scans": "7–26",
+   "type": "N",
+   "place": "Stojice",
+   "years": "1785–1795"
+  },
+  {
+   "scans": "27–33",
+   "type": "Z",
+   "place": "Stojice",
+   "years": "1785–1795"
+  },
+  {
+   "scans": "34–39",
+   "type": "O",
+   "place": "Stojice",
+   "years": "1785–1795"
+  }
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1784,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1784,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1784,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1785,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1785,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1786,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1787,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1788,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1789,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1790,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1791,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1792,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1793,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1794,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1795,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1785,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1786,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1787,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1788,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1789,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1790,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1791,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1792,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1793,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1794,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1795,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1785,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1786,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1787,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1788,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1789,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1790,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1791,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1792,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1793,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1794,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1795,
+   "place": "Stojice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Snímky 4–6: zemřelí z celé farnosti od května 1784 do ledna 1785. Od snímku 7 jen Stojice: narození, zemřelí, oddaní.",
+  "U Stojic je bod na snímku, kde začíná nový rok.",
+  "Oddací zápisy na snímcích 34–38 nejsou přísně podle data."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8d2a8571-47fd-4cad-8441-ace59d7ecaa7",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8d2a8571-47fd-4cad-8441-ace59d7ecaa7",
+ "signature": "1864",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Lepějovice",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Veselí": 180645
+ },
+ "records": {
+  "N": "1785–1795",
+  "O": "1785–1794",
+  "Z": "1785–1795"
+ },
+ "scans": 36,
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "sections": [
+  {
+   "scans": "4–19",
+   "type": "N",
+   "years": "1785–1795"
+  },
+  {
+   "scans": "20–25",
+   "type": "O",
+   "years": "1785–1794"
+  },
+  {
+   "scans": "26–35",
+   "type": "Z",
+   "years": "1785–1795"
+  }
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1787,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1793,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1794,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1795,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1787,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1788,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1793,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1794,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1787,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1788,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1793,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1794,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1795,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rok 1788 narozených v knize není. Poznámka na snímku 9 říká, že se roku 1788 všechny křty konaly v Cholticích.",
+  "Snímek 26 dole: dodatečně vepsané úmrtí z února 1787.",
+  "Snímek 36: potvrzení o počtu listů z roku 1792.",
+  "Od roku 1790 zapisuje farář převážně česky, předtím německy."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

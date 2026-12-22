@@ -28,6 +28,25 @@
   "Vyšehněvice",
   "Žáravice"
  ],
+ "place_codes": {
+  "Lázně Bohdaneč": 6173,
+  "Černá u Bohdanče": 143847,
+  "Lohenice": 86401,
+  "Mělice": 92797,
+  "Neratov": 197319,
+  "Opočínek": 79081,
+  "Přelovice": 134643,
+  "Vlčí Habřina": 183695,
+  "Živanice": 197335,
+  "Rohovládova Bělá": 140449,
+  "Bukovka": 16128,
+  "Habřinka": 410454,
+  "Kasalice": 64262,
+  "Sopřeč": 152455,
+  "Voleč": 184799,
+  "Vyšehněvice": 188476,
+  "Žáravice": 194590
+ },
  "records": {
   "N": "1747–1765",
   "O": "1747–1765",

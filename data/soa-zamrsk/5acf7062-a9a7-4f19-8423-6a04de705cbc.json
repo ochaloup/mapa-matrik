@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5acf7062-a9a7-4f19-8423-6a04de705cbc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5acf7062-a9a7-4f19-8423-6a04de705cbc",
+ "signature": "1875",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Raškovice",
+  "Horní Raškovice",
+  "Chrtníky",
+  "Jedousov",
+  "Ledec",
+  "Lepějovice",
+  "Stojice",
+  "Svinčany",
+  "Svojšice",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Dolní Raškovice": 160822,
+  "Horní Raškovice": 160831,
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Ledec": 79707,
+  "Stojice": 155586,
+  "Svinčany": 160857,
+  "Svojšice": 161403,
+  "Veselí": 180645
+ },
+ "records": {
+  "iN": "1824–1843"
+ },
+ "scans": 49,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1824,
+   "year_to": 1843,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1824,
+   "year_to": 1843,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1824,
+   "year_to": 1843,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1824,
+   "year_to": 1843,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1824,
+   "year_to": 1843,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "year": 1824,
+   "year_to": 1843,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1824,
+   "year_to": 1843,
+   "letters": "S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Přečtená je jen část knihy, snímky 4, 5, 14–16, 18–24, 38 a 40–42. Ostatní body chybí.",
+  "Rejstřík uvádí jméno dítěte, ves, rok a stranu knihy. Od roku 1834 i den narození.",
+  "Uvnitř písmene jdou zápisy podle let."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

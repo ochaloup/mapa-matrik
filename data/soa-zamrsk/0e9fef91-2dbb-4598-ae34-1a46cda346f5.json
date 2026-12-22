@@ -1,0 +1,310 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0e9fef91-2dbb-4598-ae34-1a46cda346f5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0e9fef91-2dbb-4598-ae34-1a46cda346f5",
+ "signature": "1874",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Raškovice",
+  "Horní Raškovice",
+  "Chrtníky",
+  "Jedousov",
+  "Ledec",
+  "Lepějovice",
+  "Stojice",
+  "Svinčany",
+  "Svojšice",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Dolní Raškovice": 160822,
+  "Horní Raškovice": 160831,
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Ledec": 79707,
+  "Stojice": 155586,
+  "Svinčany": 160857,
+  "Svojšice": 161403,
+  "Veselí": 180645
+ },
+ "records": {
+  "iN": "1742–1823"
+ },
+ "scans": 72,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1746,
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1772,
+   "year_to": 1784,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "year": 1772,
+   "year_to": 1784,
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "Q",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1823,
+   "letters": "Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Přečtená je jen část knihy, snímky 3–9, 14–17, 20, 25–43, 47–51, 53–60, 66, 69 a 70. Ostatní body chybí.",
+  "Tři samostatné rejstříky: 1742–1746 (německá tabulka, kniha III), 1772–1784 (vložené listy) a 1785–1823 (česky). U každého písmene jdou za sebou.",
+  "Rejstřík uvádí jméno dítěte, jméno otce nebo matky, ves, rok a list nebo stranu knihy.",
+  "Část 1785–1823 má nadpisy podle staré číslované matriky (XV–XIX).",
+  "Snímky 57 a 58 jsou tatáž dvoustrana s vloženým křestním listem."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

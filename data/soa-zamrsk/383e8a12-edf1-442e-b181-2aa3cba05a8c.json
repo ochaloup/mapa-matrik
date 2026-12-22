@@ -1,0 +1,142 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "383e8a12-edf1-442e-b181-2aa3cba05a8c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/383e8a12-edf1-442e-b181-2aa3cba05a8c",
+ "signature": "1857",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Jedousov"
+ ],
+ "place_codes": {
+  "Jedousov": 58122
+ },
+ "records": {
+  "N": "1785–1795",
+  "O": "1785–1795",
+  "Z": "1785–1795"
+ },
+ "scans": 25,
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1788,
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1793,
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1794,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1793,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1795,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1791,
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1793,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1794,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1795,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Přečtená je jen část knihy, snímky 6, 8–11, 14, 18, 19 a 22–25. Ostatní body chybí.",
+  "Oddaní 1786–1789, 1791, 1792 a 1794 v knize nejsou.",
+  "Snímek 25: potvrzení o počtu listů z roku 1792."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005387770",
+ "url": "https://www.familysearch.org/search/film/005387770",
+ "signature": "FamilySearch DGS 005387770",
+ "parish": "Stará Bělá",
+ "district": "Ostrava-město",
+ "places": [
+  "Stará Bělá",
+  "Nová Bělá",
+  "Krmelín",
+  "Proskovice",
+  "Výškovice"
+ ],
+ "place_codes": {
+  "Stará Bělá": 414191,
+  "Nová Bělá": 414182,
+  "Proskovice": 133477,
+  "Výškovice": 414051,
+  "Krmelín": 74501
+ },
+ "records": {
+  "N": "1774–1786",
+  "O": "1774–1786",
+  "Z": "1774–1786"
+ },
+ "scans": 95,
+ "language": "latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1775,
+   "months": "II–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1783,
+   "year_to": 1784,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1784,
+   "months": "IX–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1785,
+   "months": "I–IV",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1785,
+   "months": "V–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1774,
+   "place": "Nová Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1781,
+   "place": "Krmelín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1774,
+   "months": "VIII–XII",
+   "place": "Proskovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1775,
+   "months": "I–XII",
+   "place": "Proskovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1782,
+   "year_to": 1784,
+   "place": "Proskovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1774,
+   "year_to": 1776,
+   "place": "Výškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1783,
+   "place": "Výškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1774,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1774,
+   "year_to": 1776,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1776,
+   "months": "VII–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1777,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1778,
+   "months": "I–II",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1778,
+   "year_to": 1780,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1780,
+   "months": "XI–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1781,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1782,
+   "months": "I–IX",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1782,
+   "months": "X–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1783,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1784,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1782,
+   "months": "X–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1783,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1784,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1778,
+   "year_to": 1781,
+   "place": "Výškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1774,
+   "months": "VIII–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1775,
+   "months": "I–VIII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1775,
+   "months": "VIII–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1776,
+   "months": "I–VI",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1776,
+   "months": "VII–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1777,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1778,
+   "months": "I–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1774,
+   "place": "Nová Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1774,
+   "months": "XI–XII",
+   "place": "Nová Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1775,
+   "place": "Nová Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1776,
+   "months": "I–IX",
+   "place": "Nová Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1785,
+   "place": "Nová Bělá",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (Czech Republic, Church Books).",
+  "Prohlédnuta jen část snímků.",
+  "Snímky 47 a 48 ukazují tutéž dvojstranu, na snímku 48 je navíc vložený lístek."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

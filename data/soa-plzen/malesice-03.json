@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "malesice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/malesice-03",
+ "signature": "Malesice 03",
+ "parish": "Malesice",
+ "district": "Plzeň-město",
+ "places": [
+  "Malesice",
+  "Dolní Vlkýš",
+  "Chotíkov",
+  "Křimice",
+  "Kůští",
+  "Radčice"
+ ],
+ "place_codes": {
+  "Malesice": 90824,
+  "Dolní Vlkýš": 90816,
+  "Křimice": 76198,
+  "Radčice": 137413
+ },
+ "records": {
+  "N": "1762"
+ },
+ "scans": 307,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1762,
+   "months": "VII–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo folia = snímek − 2.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

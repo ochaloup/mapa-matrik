@@ -7,7 +7,7 @@
  "signature": "Rokycany 38, Matrika narozených Index narozených",
  "parish": "Rokycany",
  "records": {
-  "N": "1898–1901"
+  "N": "1887–1901"
  },
  "points": [
   {
@@ -30,15 +30,144 @@
    "year": 1901,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1892,
+   "months": "I–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1893,
+   "months": "I–IV",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1893,
+   "months": "VI–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1894,
+   "months": "I–V",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1894,
+   "months": "X–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1895,
+   "months": "I–V",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1895,
+   "months": "VI–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1896,
+   "months": "I–VI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1896,
+   "months": "VI–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1897,
+   "months": "I–VII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1898,
+   "months": "II–VI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1887,
+   "months": "XII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1888,
+   "months": "I–II",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1889,
+   "months": "VII–XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "by_village",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kamenný Újezd",
+  "Kocanda",
+  "Klabava"
  ]
 }

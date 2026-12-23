@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d072a695-05c9-43af-a0f8-a73cd0a4af60",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d072a695-05c9-43af-a0f8-a73cd0a4af60",
+ "signature": "1445",
+ "parish": "Lány na Důlku",
+ "district": "Pardubice",
+ "places": [
+  "Lány na Důlku",
+  "Staré Čívice",
+  "Opočínek",
+  "Bezděkov"
+ ],
+ "place_codes": {
+  "Lány na Důlku": 79073,
+  "Staré Čívice": 154172,
+  "Opočínek": 79081,
+  "Bezděkov": 3573
+ },
+ "records": {
+  "Z": "1820–1862"
+ },
+ "scans": 177,
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1820,
+   "months": "II–X",
+   "place": "Staré Čívice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1820,
+   "months": "XI",
+   "place": "Staré Čívice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1821,
+   "months": "I–XII",
+   "place": "Staré Čívice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl. Staré a Nové Čívice jsou zapsané společně.",
+  "Číslo strany vpravo = snímek − 4.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

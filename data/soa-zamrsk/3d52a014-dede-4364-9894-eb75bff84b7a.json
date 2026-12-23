@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3d52a014-dede-4364-9894-eb75bff84b7a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3d52a014-dede-4364-9894-eb75bff84b7a",
+ "signature": "5512",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Kamenec u Poličky"
+ ],
+ "place_codes": {
+  "Kamenec u Poličky": 62413
+ },
+ "records": {
+  "N": "1837–1876"
+ },
+ "scans": 150,
+ "language": "čeština, němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1857,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1858,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1859,
+   "months": "II–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1859,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1860,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1860,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1860,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1860,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1860,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1860,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1861,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1861,
+   "months": "V–VI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Kniha vsi Starý Kamenec, dnes část obce Kamenec u Poličky.",
+  "Číslo folia = snímek − 5.",
+  "Na foliích 142–143 jsou podle archivu židovské zápisy z let 1839–1857."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

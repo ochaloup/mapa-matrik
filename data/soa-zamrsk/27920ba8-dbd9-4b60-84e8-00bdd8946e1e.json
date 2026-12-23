@@ -1,0 +1,194 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "27920ba8-dbd9-4b60-84e8-00bdd8946e1e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/27920ba8-dbd9-4b60-84e8-00bdd8946e1e",
+ "signature": "882",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Heřmanův Městec",
+  "Klešice",
+  "Kostelec u Heřmanova Městce",
+  "Licomělice",
+  "Načešice",
+  "Rozhovice",
+  "Úherčice",
+  "Vyžice",
+  "Morašice",
+  "Stolany",
+  "Vápenný Podol",
+  "Prachovice"
+ ],
+ "place_codes": {
+  "Heřmanův Městec": 38733,
+  "Klešice": 66168,
+  "Kostelec u Heřmanova Městce": 70262,
+  "Licomělice": 101036,
+  "Načešice": 101044,
+  "Rozhovice": 142247,
+  "Úherčice": 172791,
+  "Vyžice": 189031,
+  "Morašice": 98361,
+  "Stolany": 151971,
+  "Vápenný Podol": 176940,
+  "Prachovice": 132802
+ },
+ "records": {
+  "iO": "1656–1730"
+ },
+ "scans": 52,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1656,
+   "year_to": 1707,
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1656,
+   "year_to": 1687,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1688,
+   "year_to": 1723,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1723,
+   "year_to": 1730,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1705,
+   "year_to": 1728,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "year": 1713,
+   "year_to": 1730,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "year": 1657,
+   "year_to": 1698,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "year": 1658,
+   "year_to": 1680,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "year": 1681,
+   "year_to": 1717,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1718,
+   "year_to": 1730,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iO",
+   "year": 1656,
+   "year_to": 1668,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "iO",
+   "year": 1668,
+   "year_to": 1693,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1695,
+   "year_to": 1716,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1717,
+   "year_to": 1729,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "iO",
+   "year": 1718,
+   "year_to": 1729,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "iO",
+   "year": 1660,
+   "year_to": 1701,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iO",
+   "year": 1702,
+   "year_to": 1728,
+   "letters": "T",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík sňatků podle písmen, uvnitř písmene po letech.",
+  "Na sn. 5, 6, 16, 18, 22 a 44 jsou vlevo české seznamy bratrů a sester bratrstva z května 1774.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

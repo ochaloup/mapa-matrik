@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-42",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-42",
+ "signature": "Starý Plzenec 42",
+ "parish": "Starý Plzenec",
+ "district": "Plzeň-město",
+ "places": [
+  "Starý Plzenec"
+ ],
+ "place_codes": {
+  "Starý Plzenec": 155152
+ },
+ "records": {
+  "O": "1918–1934"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1918,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1918,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1918,
+   "months": "IX",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

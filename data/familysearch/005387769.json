@@ -1,0 +1,916 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005387769",
+ "url": "https://www.familysearch.org/search/film/005387769",
+ "signature": "FamilySearch DGS 005387769",
+ "parish": "Stará Bělá",
+ "district": "Ostrava-město",
+ "places": [
+  "Stará Bělá"
+ ],
+ "place_codes": {
+  "Stará Bělá": 414191
+ },
+ "records": {
+  "N": "1699–1774",
+  "Z": "1699–1767"
+ },
+ "scans": 110,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1699,
+   "months": "II–V",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1700,
+   "months": "IX–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1701,
+   "months": "I–IX",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1706,
+   "months": "I–XI",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1711,
+   "months": "XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1712,
+   "months": "I–X",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1717,
+   "year_to": 1718,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1719,
+   "months": "IX–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1720,
+   "months": "I–II",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1733,
+   "months": "II–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1734,
+   "months": "I",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1734,
+   "months": "I–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1735,
+   "months": "I–III",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1735,
+   "year_to": 1736,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1736,
+   "months": "II–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1737,
+   "months": "I",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1737,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1739,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1740,
+   "months": "I–III",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1741,
+   "months": "V–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1742,
+   "months": "I–X",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1746,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1746,
+   "months": "X–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1747,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1748,
+   "months": "I–IV",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1748,
+   "months": "V–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1749,
+   "months": "I–II",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1749,
+   "months": "III–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1750,
+   "months": "I–IV",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1751,
+   "months": "IV–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1752,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1752,
+   "year_to": 1753,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1753,
+   "year_to": 1754,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1754,
+   "year_to": 1755,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1755,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1757,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1758,
+   "year_to": 1759,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1761,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1764,
+   "months": "III–VII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1764,
+   "months": "VIII–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1765,
+   "months": "I–III",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1765,
+   "months": "III–IX",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1767,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1768,
+   "year_to": 1769,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1770,
+   "year_to": 1771,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1772,
+   "year_to": 1773,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1773,
+   "year_to": 1774,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1699,
+   "months": "II–IX",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1699,
+   "year_to": 1702,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1702,
+   "year_to": 1708,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1708,
+   "year_to": 1712,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1712,
+   "months": "II–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1713,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1714,
+   "months": "I–III",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1714,
+   "months": "III–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1715,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1716,
+   "months": "I–VIII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1716,
+   "year_to": 1719,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1719,
+   "months": "IV–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1720,
+   "months": "I–IV",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1720,
+   "months": "V–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1721,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1722,
+   "months": "I–IV",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1722,
+   "months": "V–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1723,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1724,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1725,
+   "months": "I–VIII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1725,
+   "year_to": 1728,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1728,
+   "months": "X–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1729,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1730,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1731,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1731,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1732,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1733,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1734,
+   "months": "I–V",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1734,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1735,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1736,
+   "months": "I–VI",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1736,
+   "months": "VII–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1737,
+   "months": "I–X",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1737,
+   "months": "XI–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1738,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1739,
+   "months": "I–III",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1739,
+   "year_to": 1740,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1741,
+   "year_to": 1742,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1742,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1743,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1744,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1745,
+   "months": "I–II",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1745,
+   "months": "II–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1746,
+   "months": "I–III",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1747,
+   "months": "XI–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1748,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1749,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1749,
+   "year_to": 1752,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1752,
+   "months": "XI–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1753,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1754,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1755,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1756,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1757,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1757,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1758,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1759,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1760,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1761,
+   "months": "I",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1761,
+   "year_to": 1764,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1764,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1765,
+   "months": "I–X",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1765,
+   "months": "X–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1766,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1767,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (Czech Republic, Church Books).",
+  "Prohlédnuta jen část snímků.",
+  "Křty do snímku 83 (levá strana), úmrtí od snímku 83 (pravá strana)."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

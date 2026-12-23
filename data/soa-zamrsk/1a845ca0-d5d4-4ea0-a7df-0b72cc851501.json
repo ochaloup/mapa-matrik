@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1a845ca0-d5d4-4ea0-a7df-0b72cc851501",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1a845ca0-d5d4-4ea0-a7df-0b72cc851501",
+ "signature": "6482",
+ "parish": "Česká Třebová",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Česká Třebová"
+ ],
+ "place_codes": {
+  "Česká Třebová": 411370
+ },
+ "records": {
+  "iO": "1784–1910"
+ },
+ "scans": 188,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 40,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1910,
+   "letters": "P",
+   "note": "vpravo, první matrika",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1910,
+   "letters": "B, C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1910,
+   "letters": "P",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1910,
+   "letters": "U, V, W",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Kniha má několik rejstříků za sebou, každý s vlastní abecedou, proto se písmena opakují. Roky u bodů jsou podle celé knihy."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005387812",
+ "url": "https://www.familysearch.org/search/film/005387812",
+ "signature": "FamilySearch DGS 005387812",
+ "parish": "Stará Bělá",
+ "district": "Ostrava-město",
+ "places": [
+  "Stará Bělá",
+  "Nová Bělá",
+  "Krmelín",
+  "Proskovice",
+  "Výškovice"
+ ],
+ "place_codes": {
+  "Stará Bělá": 414191,
+  "Nová Bělá": 414182,
+  "Proskovice": 133477,
+  "Výškovice": 414051,
+  "Krmelín": 74501
+ },
+ "records": {
+  "iN": "1699–1785",
+  "iO": "1699–1785"
+ },
+ "scans": 63,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "F–G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "K–L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "L–M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "M–N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "O–P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "P–R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "R–S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iO",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "H–J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "iO",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "J–K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "iO",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "K–M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iO",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "M–N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "iO",
+   "year": 1699,
+   "year_to": 1785,
+   "letters": "O–P",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (Czech Republic, Church Books).",
+  "Prohlédnuta jen část snímků.",
+  "Novodobý český rejstřík podle počátečních písmen příjmení; sňatky podle ženicha."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

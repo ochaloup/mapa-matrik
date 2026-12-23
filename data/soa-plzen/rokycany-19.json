@@ -7,9 +7,42 @@
  "signature": "Rokycany 19, Matrika oddaných Index oddaných",
  "parish": "Rokycany",
  "records": {
-  "O": "1775–1777"
+  "O": "1771–1784",
+  "iO": "1771–1784"
  },
  "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1771,
+   "months": "X–XI",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1772,
+   "months": "I",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1774,
+   "months": "I–XI",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
   {
    "scan": 22,
    "type": "O",
@@ -17,20 +50,262 @@
    "by": "pe-pan"
   },
   {
+   "scan": 33,
+   "type": "O",
+   "year": 1783,
+   "months": "II",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1784,
+   "months": "I–II",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1775,
+   "months": "V",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1776,
+   "months": "VII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1778,
+   "months": "XI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1779,
+   "months": "II",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1780,
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1771,
+   "months": "II–X",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1772,
+   "months": "II–VI",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1772,
+   "months": "X",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1774,
+   "months": "I–XI",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1775,
+   "months": "V–XI",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1777,
+   "months": "X–XI",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1778,
+   "months": "I–II",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1780,
+   "months": "V–X",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1781,
+   "months": "XI",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1782,
+   "months": "II",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1782,
+   "months": "V–XI",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1783,
+   "months": "VII–XI",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1774,
+   "months": "II",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
    "scan": 41,
    "type": "O",
    "year": 1775,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1784,
+   "months": "VII–XI",
+   "note": "německy, všechny vsi dohromady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iO",
+   "year": 1771,
+   "year_to": 1784,
+   "letters": "B–H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "iO",
+   "year": 1771,
+   "year_to": 1784,
+   "letters": "H–L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1771,
+   "year_to": 1784,
+   "letters": "M–S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iO",
+   "year": 1771,
+   "year_to": 1784,
+   "letters": "W–Z",
+   "note": "konec rejstříku",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Ves nadepsaná Augezd je dnešní Kamenný Újezd.",
+  "Od léta 1784 jsou všechny vsi dohromady v německých tabulkách.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Rokycany",
+ "language": "latina",
+ "order": "by_village",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kamenný Újezd",
+  "Kocanda"
  ]
 }

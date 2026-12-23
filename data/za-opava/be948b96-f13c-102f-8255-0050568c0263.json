@@ -11,16 +11,128 @@
  },
  "points": [
   {
+   "scan": 80,
+   "type": "O",
+   "year": 1876,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
    "scan": 148,
    "type": "O",
    "year": 1879,
    "by": "schranka"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1879,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1879,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1880,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 361,
+   "type": "O",
+   "year": 1888,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 362,
+   "type": "O",
+   "year": 1888,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 363,
+   "type": "O",
+   "year": 1888,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 364,
+   "type": "O",
+   "year": 1888,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 365,
+   "type": "O",
+   "year": 1888,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 366,
+   "type": "O",
+   "year": 1888,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 367,
+   "type": "O",
+   "year": 1888,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 368,
+   "type": "O",
+   "year": 1888,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 369,
+   "type": "O",
+   "year": 1888,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 370,
+   "type": "O",
+   "year": 1889,
+   "months": "I",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Přerov",
+ "language": "němčina",
+ "order": "chronological",
+ "places": [
+  "Přerov"
+ ],
+ "scans": 393,
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

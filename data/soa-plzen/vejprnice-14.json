@@ -1,0 +1,900 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-14",
+ "signature": "Vejprnice 14",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Křimice",
+  "Líně",
+  "Nová Hospoda",
+  "Nýřany",
+  "Tlučná",
+  "Vejprnice",
+  "Vochov"
+ ],
+ "place_codes": {
+  "Líně": 83852,
+  "Nýřany": 406554,
+  "Tlučná": 167550,
+  "Vejprnice": 177555,
+  "Vochov": 184420
+ },
+ "records": {
+  "Z": "1780–1860"
+ },
+ "language": "latina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1857,
+   "months": "VI–XII",
+   "place": "Vejprnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1858,
+   "months": "I–II",
+   "place": "Vejprnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1858,
+   "months": "IV–XII",
+   "place": "Vejprnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1859,
+   "months": "I–IV",
+   "place": "Vejprnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1859,
+   "months": "V–IX",
+   "place": "Vejprnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1859,
+   "months": "X–XII",
+   "place": "Vejprnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1860,
+   "months": "I–VI",
+   "place": "Vejprnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1860,
+   "months": "IX–XII",
+   "place": "Vejprnice",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1784,
+   "months": "X–XII",
+   "place": "Křimice",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1785,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1786,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1786,
+   "months": "IV–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1787,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1788,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1789,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1789,
+   "months": "III–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1790,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1791,
+   "months": "VI–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1792,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1793,
+   "months": "I–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1793,
+   "months": "X–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1794,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1795,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1796,
+   "months": "I–IV",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1796,
+   "months": "V–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1797,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1798,
+   "months": "I–V",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1798,
+   "months": "VII–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1799,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1800,
+   "months": "I–VIII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1800,
+   "months": "VIII–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1801,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1802,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1803,
+   "months": "I–II",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1803,
+   "months": "IV–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1804,
+   "months": "I–IX",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1804,
+   "months": "XI–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1805,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1806,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1807,
+   "months": "I",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1807,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1808,
+   "months": "I–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1808,
+   "months": "VI–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1809,
+   "months": "I–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1810,
+   "months": "I–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1811,
+   "months": "I–IX",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1811,
+   "months": "IX–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1812,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1813,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1813,
+   "months": "XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1814,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1815,
+   "months": "I",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1815,
+   "months": "II–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1816,
+   "months": "I–XI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1816,
+   "months": "XI–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1817,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1818,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1819,
+   "months": "I",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1831,
+   "months": "XI–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1832,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1832,
+   "months": "III–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1833,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1834,
+   "months": "V–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1835,
+   "months": "I",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1835,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1835,
+   "months": "XI–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1836,
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1837,
+   "months": "I–II",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1843,
+   "months": "X–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1844,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1844,
+   "months": "IV–X",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1844,
+   "months": "XI–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1845,
+   "months": "I–VII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1845,
+   "months": "IX–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1846,
+   "months": "I–II",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1851,
+   "months": "IX–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1852,
+   "months": "I–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1852,
+   "months": "VII–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1856,
+   "months": "II–IX",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1787,
+   "months": "XI–XII",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1788,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1789,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1790,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1791,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1792,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1793,
+   "months": "I–IX",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1798,
+   "months": "II–XII",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1799,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1800,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1801,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1802,
+   "months": "I",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1802,
+   "months": "V–XII",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1803,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1804,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1805,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1806,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1807,
+   "months": "I–XI",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1807,
+   "months": "XII",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1808,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1809,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1810,
+   "months": "I–XII",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1811,
+   "months": "I–XII",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1812,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1813,
+   "months": "I–XI",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1813,
+   "months": "XII",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1814,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1815,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1816,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1817,
+   "months": "I–X",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1827,
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1828,
+   "place": "Vochov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo listu je zhruba snímek + 22.",
+  "Rejstřík je ve zvláštní knize Vejprnice 45.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

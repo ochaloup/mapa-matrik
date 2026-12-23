@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-23",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-23",
+ "signature": "Vejprnice 23",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Vejprnice",
+  "Tlučná"
+ ],
+ "place_codes": {
+  "Vejprnice": 177555,
+  "Tlučná": 167550
+ },
+ "records": {
+  "O": "1870–1893"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1885,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1885,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1885,
+   "months": "IX–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo listu = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

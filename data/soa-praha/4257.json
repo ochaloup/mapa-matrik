@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4257",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4257",
+ "signature": "Boseň 17",
+ "parish": "Boseň",
+ "district": "Mladá Boleslav",
+ "places": [
+  "Kněžmost"
+ ],
+ "place_codes": {
+  "Kněžmost": 67059
+ },
+ "records": {
+  "Z": "1827–1844"
+ },
+ "scans": 150,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1831,
+   "months": "III",
+   "place": "Kněžmost",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků.",
+  "Oddíly po obcích, rejstřík na konci knihy."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

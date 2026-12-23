@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-34",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-34",
+ "signature": "Starý Plzenec 34",
+ "parish": "Starý Plzenec",
+ "district": "Plzeň-město",
+ "places": [
+  "Starý Plzenec"
+ ],
+ "place_codes": {
+  "Starý Plzenec": 155152
+ },
+ "records": {
+  "Z": "1873–1880"
+ },
+ "scans": 146,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1873,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1880,
+   "months": "VII–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo folia = snímek − 3.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

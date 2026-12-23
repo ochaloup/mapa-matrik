@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chotesov-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/chotesov-31",
+ "signature": "Chotěšov 31",
+ "parish": "Chotěšov",
+ "district": "Plzeň-jih",
+ "places": [
+  "Chotěšov",
+  "Mantov",
+  "Týnec",
+  "Zbůch"
+ ],
+ "place_codes": {
+  "Chotěšov": 53163,
+  "Mantov": 53180,
+  "Týnec": 53210,
+  "Zbůch": 191957
+ },
+ "records": {
+  "O": "1909–1925"
+ },
+ "scans": 238,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1919,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1919,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1919,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1919,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1919,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1920,
+   "months": "VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo listu = snímek − 6.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

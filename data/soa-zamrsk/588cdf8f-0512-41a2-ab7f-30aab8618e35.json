@@ -1,0 +1,188 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "588cdf8f-0512-41a2-ab7f-30aab8618e35",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/588cdf8f-0512-41a2-ab7f-30aab8618e35",
+ "signature": "6457",
+ "parish": "České Heřmanice",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Voděrady"
+ ],
+ "place_codes": {
+  "Voděrady": 184233
+ },
+ "records": {
+  "N": "1835–1923"
+ },
+ "scans": 148,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1861,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1864,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1865,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1866,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1867,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1867,
+   "months": "IV–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1867,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1868,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1868,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1868,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1868,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1869,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1869,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1870,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1870,
+   "months": "IV–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1871,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1871,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1871,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1872,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1872,
+   "months": "III–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1872,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1873,
+   "months": "II–VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha jen pro Voděrady. Číslo strany vpravo = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

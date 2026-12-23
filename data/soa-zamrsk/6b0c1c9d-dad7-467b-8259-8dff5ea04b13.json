@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6b0c1c9d-dad7-467b-8259-8dff5ea04b13",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6b0c1c9d-dad7-467b-8259-8dff5ea04b13",
+ "signature": "666",
+ "parish": "Horní Studenec",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Odraneč"
+ ],
+ "place_codes": {},
+ "records": {
+  "Z": "1784–1835"
+ },
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1823,
+   "year_to": 1831,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

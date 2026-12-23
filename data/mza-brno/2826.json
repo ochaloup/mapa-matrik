@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2826",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2826",
+ "signature": "96",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Blansko",
+  "Klepačov",
+  "Lažánky",
+  "Horní Lhota",
+  "Olešná",
+  "Ráječko",
+  "Těchov",
+  "Dolní Lhota",
+  "Olomučany"
+ ],
+ "place_codes": {
+  "Blansko": 411531,
+  "Klepačov": 66150,
+  "Lažánky": 79456,
+  "Horní Lhota": 43273,
+  "Olešná": 110311,
+  "Ráječko": 138916,
+  "Těchov": 165522,
+  "Dolní Lhota": 29521,
+  "Olomučany": 110957
+ },
+ "records": {
+  "Z": "1883–1904"
+ },
+ "scans": 240,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1893,
+   "months": "XI",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Blansko sn. 1–89, Klepačov sn. 94–112, Lažánky sn. 113–134, Horní Lhota sn. 136–148, Olešná sn. 149–155, Ráječko sn. 156–174, Těchov sn. 175–190, Dolní Lhota sn. 191–202, Olomučany sn. 203–240. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e1e37f00-9924-49d6-b4be-0035d689541d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e1e37f00-9924-49d6-b4be-0035d689541d",
+ "signature": "R 8-7",
+ "parish": "evangelická fara Horní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Vlčkov",
+  "Končiny"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Vlčkov": 183831
+ },
+ "records": {
+  "O": "1853–1877",
+  "iO": "1853–1877"
+ },
+ "scans": 166,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1858,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1861,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1864,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1864,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1867,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1869,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1870,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1870,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1871,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1872,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1873,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1875,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1876,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1876,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1876,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1877,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1877,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1877,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1877,
+   "letters": "B",
+   "note": "vpravo, začátek rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1877,
+   "letters": "B, C, Č, D, F, H, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1877,
+   "letters": "Ch, J, K, L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1877,
+   "letters": "M, N, O",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1877,
+   "letters": "P, R, Ř, S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1877,
+   "letters": "S, Š, T, V, Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo strany = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -7,7 +7,7 @@
  "signature": "Rokycany 12, Matrika narozených Index narozených",
  "parish": "Rokycany",
  "records": {
-  "N": "1828–1832"
+  "N": "1828–1853"
  },
  "points": [
   {
@@ -44,15 +44,262 @@
    "year": 1832,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 418,
+   "type": "N",
+   "year": 1852,
+   "months": "V–VIII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 422,
+   "type": "N",
+   "year": 1853,
+   "months": "V–VI",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 426,
+   "type": "N",
+   "year": 1853,
+   "months": "VIII–IX",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 446,
+   "type": "N",
+   "year": 1845,
+   "months": "I–III",
+   "place": "Kocanda",
+   "note": "vlevo nahoře název vsi",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 447,
+   "type": "N",
+   "year": 1845,
+   "months": "IV–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 447,
+   "type": "N",
+   "year": 1846,
+   "months": "III",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 448,
+   "type": "N",
+   "year": 1846,
+   "months": "IV–XI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 448,
+   "type": "N",
+   "year": 1847,
+   "months": "IV–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 449,
+   "type": "N",
+   "year": 1847,
+   "months": "IX–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 449,
+   "type": "N",
+   "year": 1848,
+   "months": "III–VI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 450,
+   "type": "N",
+   "year": 1848,
+   "months": "IX–XI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 450,
+   "type": "N",
+   "year": 1849,
+   "months": "I",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 451,
+   "type": "N",
+   "year": 1849,
+   "months": "I–X",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 452,
+   "type": "N",
+   "year": 1850,
+   "months": "I–V",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 453,
+   "type": "N",
+   "year": 1850,
+   "months": "V–XI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 453,
+   "type": "N",
+   "year": 1851,
+   "months": "I",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 454,
+   "type": "N",
+   "year": 1851,
+   "months": "I–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 455,
+   "type": "N",
+   "year": 1851,
+   "months": "VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 455,
+   "type": "N",
+   "year": 1852,
+   "months": "III–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 456,
+   "type": "N",
+   "year": 1853,
+   "months": "I–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 457,
+   "type": "N",
+   "year": 1853,
+   "months": "IX–X",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 462,
+   "type": "N",
+   "year": 1831,
+   "months": "III–VII",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 480,
+   "type": "N",
+   "year": 1841,
+   "months": "XII",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 480,
+   "type": "N",
+   "year": 1842,
+   "months": "I–VI",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 484,
+   "type": "N",
+   "year": 1844,
+   "months": "II–VI",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 488,
+   "type": "N",
+   "year": 1845,
+   "months": "I–II",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 490,
+   "type": "N",
+   "year": 1845,
+   "months": "XII",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 490,
+   "type": "N",
+   "year": 1846,
+   "months": "V–VI",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 505,
+   "type": "N",
+   "year": 1853,
+   "months": "IV–VI",
+   "place": "Raková",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Každá ves má vlastní oddíl. Kocanda 1845–1853 je na snímcích 446–457 (strany 1001–1024)."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "by_village",
+ "places": [
+  "Borek",
+  "Kocanda",
+  "Raková"
+ ],
+ "scans": 559
 }

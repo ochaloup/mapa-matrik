@@ -13,6 +13,20 @@
  },
  "points": [
   {
+   "scan": 25,
+   "type": "N",
+   "year": 1712,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1712,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
    "scan": 30,
    "type": "N",
    "year": 1714,
@@ -81,6 +95,24 @@
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
+ ],
+ "district": "Plzeň-sever",
+ "language": "čeština",
+ "order": "chronological",
+ "places": [
+  "Ledce"
+ ],
+ "scans": 219,
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

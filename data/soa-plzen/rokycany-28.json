@@ -1,0 +1,381 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-28",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-28",
+ "signature": "Rokycany 28",
+ "parish": "Rokycany",
+ "district": "Rokycany",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kamenný Újezd",
+  "Raková"
+ ],
+ "place_codes": {
+  "Litohlavy": 85367,
+  "Borek": 140821,
+  "Kamenný Újezd": 62961,
+  "Raková": 139068
+ },
+ "records": {
+  "Z": "1785–1797",
+  "iZ": "1785–1797"
+ },
+ "scans": 147,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–VI",
+   "place": "Rokycany",
+   "note": "Pražské předměstí (Pátek), začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1787,
+   "months": "I–VIII",
+   "place": "Rokycany",
+   "note": "Pražské předměstí (Pátek)",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1795,
+   "months": "XI–XII",
+   "place": "Rokycany",
+   "note": "Pražské předměstí (Pátek)",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1796,
+   "months": "I–V",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1791,
+   "months": "IV–XII",
+   "place": "Rokycany",
+   "note": "předměstí Kameny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1792,
+   "months": "I",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1792,
+   "months": "III–XII",
+   "place": "Rokycany",
+   "note": "předměstí Kameny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1793,
+   "months": "I–VIII",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–XII",
+   "place": "Litohlavy",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1785,
+   "months": "XII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1786,
+   "months": "IV–VI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1787,
+   "months": "III–V",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1787,
+   "months": "XII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1788,
+   "months": "IV–X",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1789,
+   "months": "I–XII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1790,
+   "months": "III–XII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1791,
+   "months": "III–VII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1791,
+   "months": "VII–XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1792,
+   "months": "II–V",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1792,
+   "months": "VII–X",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1793,
+   "months": "I–XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1794,
+   "months": "I–VII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1794,
+   "months": "VIII–XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1795,
+   "months": "II–VI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1796,
+   "months": "XII",
+   "place": "Litohlavy",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1797,
+   "months": "I–VI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1787,
+   "months": "V–XII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1788,
+   "months": "I–VII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–X",
+   "place": "Kamenný Újezd",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1785,
+   "months": "X–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1786,
+   "months": "I–IV",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1786,
+   "months": "VII–XI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1787,
+   "months": "I–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1795,
+   "months": "VIII–XII",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1796,
+   "months": "I–V",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "iZ",
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "iZ",
+   "letters": "C–E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "iZ",
+   "letters": "F–H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "iZ",
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "iZ",
+   "letters": "H–K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "iZ",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "iZ",
+   "letters": "L–N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "iZ",
+   "letters": "S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je psaná po vsích.",
+  "Části Rokycan nadepsané Pátek (Pražské předměstí) a Kameny jsou vedené pod obcí Rokycany.",
+  "Ves nadepsaná Augezd je dnešní Kamenný Újezd.",
+  "Rejstřík na konci uvádí jen jméno a stranu, roky v něm nejsou.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

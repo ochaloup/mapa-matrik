@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-046",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-046",
+ "signature": "Plzeň 046",
+ "parish": "Plzeň",
+ "district": "Plzeň-město",
+ "places": [
+  "Plzeň"
+ ],
+ "place_codes": {},
+ "records": {
+  "iN": "1784–1843"
+ },
+ "scans": 296,
+ "language": "čeština, němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 225,
+   "type": "iN",
+   "year": 1809,
+   "year_to": 1811,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 226,
+   "type": "iN",
+   "year": 1811,
+   "year_to": 1812,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 228,
+   "type": "iN",
+   "year": 1813,
+   "year_to": 1814,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 229,
+   "type": "iN",
+   "year": 1814,
+   "year_to": 1815,
+   "letters": "S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík pro město, předměstí i vesnice.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

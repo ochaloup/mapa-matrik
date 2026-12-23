@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uherce-35",
+ "url": "https://www.portafontium.eu/register/soap-pn/uherce-35",
+ "signature": "Úherce 35",
+ "parish": "Úherce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Líně",
+  "Nýřany",
+  "Blatnice",
+  "Červený Újezd",
+  "Kamenný Újezd",
+  "Zbůch"
+ ],
+ "place_codes": {
+  "Líně": 83852,
+  "Nýřany": 406554,
+  "Blatnice": 5304,
+  "Červený Újezd": 191931,
+  "Kamenný Újezd": 108472,
+  "Zbůch": 191957
+ },
+ "records": {
+  "O": "1828–1872"
+ },
+ "scans": 257,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1832,
+   "year_to": 1837,
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1863,
+   "months": "I–II",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1829,
+   "year_to": 1832,
+   "place": "Nýřany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1860,
+   "months": "II–IV",
+   "place": "Nýřany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1828,
+   "year_to": 1831,
+   "place": "Blatnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1868,
+   "year_to": 1869,
+   "place": "Blatnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1851,
+   "months": "XI",
+   "place": "Červený Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1852,
+   "months": "III–VI",
+   "place": "Červený Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1837,
+   "year_to": 1841,
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1872,
+   "months": "I–V",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1846,
+   "months": "II–XI",
+   "place": "Zbůch",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je psaná po vsích, záhlaví nese ve starší části jen název fary (Pfarr Auherzner Trauungsmatrikl).",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

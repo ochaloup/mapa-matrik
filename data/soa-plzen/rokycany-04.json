@@ -7,9 +7,103 @@
  "signature": "Rokycany 04, Matrika narozených Index narozených",
  "parish": "Rokycany",
  "records": {
-  "N": "1752–1762"
+  "N": "1732–1771",
+  "iN": "1732–1771"
  },
  "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1736,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1736,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1736,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1737,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1737,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1738,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1739,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1739,
+   "months": "I–II",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1739,
+   "months": "V–VII",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1739,
+   "months": "VII–VIII",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1741,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII–X",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1742,
+   "by": "ochaloup"
+  },
   {
    "scan": 158,
    "type": "N",
@@ -37,15 +131,78 @@
    "year": 1762,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 298,
+   "type": "N",
+   "year": 1770,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "iN",
+   "letters": "B",
+   "note": "strany 387–553",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 328,
+   "type": "iN",
+   "letters": "C–Ch",
+   "note": "strany 62–235",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 329,
+   "type": "iN",
+   "letters": "C–Ch",
+   "note": "strany 240–384",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 330,
+   "type": "iN",
+   "letters": "C–Ch",
+   "note": "strany 391–577",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 334,
+   "type": "iN",
+   "letters": "G–H",
+   "note": "G strany 474–699, pak H od strany 5",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 354,
+   "type": "iN",
+   "letters": "P",
+   "note": "strany 69–219",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Narození jsou česky, všechny vsi dohromady podle data, ves je napsaná na okraji.",
+  "Číslo strany na levé polovině snímku je u snímků 40–94 dvojnásobek čísla snímku minus 10.",
+  "Rejstřík vzadu uvádí jméno otce, jméno dítěte a stranu, roky v něm nejsou."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "chronological",
+ "scans": 378
 }

@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uherce-36",
+ "url": "https://www.portafontium.eu/register/soap-pn/uherce-36",
+ "signature": "Úherce 36",
+ "parish": "Úherce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Úherce",
+  "Líně",
+  "Červený Újezd",
+  "Kamenný Újezd",
+  "Zbůch",
+  "Blatnice"
+ ],
+ "place_codes": {
+  "Úherce": 191949,
+  "Líně": 83852,
+  "Červený Újezd": 191931,
+  "Kamenný Újezd": 108472,
+  "Zbůch": 191957,
+  "Blatnice": 5304
+ },
+ "records": {
+  "iN": "1901–1937"
+ },
+ "scans": 96,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1901,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1912,
+   "year_to": 1918,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iN",
+   "year": 1919,
+   "year_to": 1933,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "year": 1934,
+   "year_to": 1937,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1908,
+   "year_to": 1911,
+   "letters": "L",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Jedna abeceda pro celou faru, ves je ve sloupci Ort.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

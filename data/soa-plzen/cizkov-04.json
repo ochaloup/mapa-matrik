@@ -7,7 +7,8 @@
  "signature": "Čížkov 04, Matrika narozených Index narozených",
  "parish": "Čížkov",
  "records": {
-  "N": "1760"
+  "N": "1740–",
+  "iN": "1740–1787"
  },
  "points": [
   {
@@ -16,15 +17,72 @@
    "year": 1760,
    "months": "VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 271,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1756,
+   "letters": "A–B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 272,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1756,
+   "letters": "B–H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 274,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1756,
+   "letters": "H–K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 275,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1756,
+   "letters": "K–P",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Výtah (rejstřík) z let 1740–1756 začíná na snímku 270, druhý výtah z let 1757–1787 je za ním.",
+  "Snímek 273 je tatáž strana jako 272 s vloženým lístkem.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Plzeň-jih",
+ "language": "čeština",
+ "order": "chronological",
+ "places": [
+  "Čížkov",
+  "Čečovice",
+  "Měrčín",
+  "Zahrádka",
+  "Chynín",
+  "Přešín",
+  "Železný Újezd",
+  "Číčov",
+  "Mladý Smolivec",
+  "Starý Smolivec",
+  "Budislavice",
+  "Dožice",
+  "Radošice"
  ]
 }

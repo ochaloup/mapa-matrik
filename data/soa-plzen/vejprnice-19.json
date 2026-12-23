@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-19",
+ "signature": "Vejprnice 19",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Vejprnice",
+  "Sulkov"
+ ],
+ "place_codes": {
+  "Vejprnice": 177555
+ },
+ "records": {
+  "N": "1879–1893"
+ },
+ "scans": 243,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1879,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1882,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1884,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1887,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo folia je o 2 menší než číslo snímku.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

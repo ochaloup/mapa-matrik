@@ -7,7 +7,8 @@
  "signature": "Rokycany 23, Matrika oddaných Index oddaných",
  "parish": "Rokycany",
  "records": {
-  "O": "1843–1858"
+  "O": "1841–1858",
+  "iO": "1841–1858"
  },
  "points": [
   {
@@ -29,15 +30,63 @@
    "type": "O",
    "year": 1851,
    "by": "pe-pan"
+  },
+  {
+   "scan": 345,
+   "type": "iO",
+   "year": 1841,
+   "year_to": 1858,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1858,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 353,
+   "type": "iO",
+   "year": 1841,
+   "year_to": 1853,
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 354,
+   "type": "iO",
+   "year": 1841,
+   "year_to": 1858,
+   "letters": "W,",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "by_village",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kamenný Újezd",
+  "Kocanda",
+  "Klabava"
  ]
 }

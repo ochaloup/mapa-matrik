@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-17",
+ "signature": "Starý Plzenec 17",
+ "parish": "Starý Plzenec",
+ "district": "Plzeň-město",
+ "places": [
+  "Starý Plzenec"
+ ],
+ "place_codes": {
+  "Starý Plzenec": 155152
+ },
+ "records": {
+  "O": "1817–1866"
+ },
+ "scans": 97,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1832,
+   "months": "III–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1832,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1833,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1834,
+   "months": "II–VII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo levé strany = 2 × snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

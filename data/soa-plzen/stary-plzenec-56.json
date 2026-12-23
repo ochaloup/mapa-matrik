@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-56",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-56",
+ "signature": "Starý Plzenec 56",
+ "parish": "Starý Plzenec",
+ "district": "Plzeň-město",
+ "places": [
+  "Černice"
+ ],
+ "place_codes": {
+  "Černice": 490326
+ },
+ "records": {
+  "Z": "1894"
+ },
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1894,
+   "months": "IV–XI",
+   "place": "Černice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

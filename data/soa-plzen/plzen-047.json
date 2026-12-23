@@ -15,6 +15,38 @@
  "scans": 334,
  "points": [
   {
+   "scan": 36,
+   "type": "iO",
+   "year": 1822,
+   "year_to": 1839,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iO",
+   "year": 1839,
+   "year_to": 1855,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iO",
+   "year": 1855,
+   "year_to": 1865,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "iO",
+   "year": 1866,
+   "year_to": 1875,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
    "scan": 193,
    "type": "iO",
    "year": 1895,
@@ -35,6 +67,16 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-26"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Plzeň-město",
+ "language": "čeština, němčina",
+ "order": "chronological",
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
  ]
 }

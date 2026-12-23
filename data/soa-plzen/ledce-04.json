@@ -7,14 +7,43 @@
  "signature": "Ledce 04",
  "parish": "Ledce",
  "records": {
-  "N": "1733–1733",
-  "O": "1733–1733",
-  "Z": "1733–1733"
+  "N": "1730–1769",
+  "O": "1730–1760",
+  "Z": "1730–1761"
  },
  "notes": [
-  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ],
  "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1741,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1742,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1751,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1752,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
   {
    "scan": 208,
    "type": "Z",
@@ -28,6 +57,21 @@
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
- ]
+ ],
+ "district": "Plzeň-sever",
+ "language": "čeština",
+ "order": "chronological",
+ "places": [
+  "Ledce"
+ ],
+ "scans": 273
 }

@@ -7,7 +7,7 @@
  "signature": "Mirošov 17, Matrika zemřelých Index zemřelých",
  "parish": "Mirošov",
  "records": {
-  "Z": "1821"
+  "Z": "1811–1831"
  },
  "points": [
   {
@@ -16,15 +16,174 @@
    "year": 1821,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1823,
+   "months": "I–XI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1824,
+   "months": "II–X",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1825,
+   "months": "I–IX",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1826,
+   "months": "VIII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1826,
+   "months": "VIII–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1827,
+   "months": "I",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1827,
+   "months": "II–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1828,
+   "months": "I–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1829,
+   "months": "III–X",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1830,
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1831,
+   "months": "I",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1821,
+   "months": "IX–XI",
+   "place": "Myť",
+   "note": "ves podle nadpisu, čtení nejisté",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1822,
+   "months": "I–XII",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1823,
+   "months": "IV–XII",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1824,
+   "months": "I–VII",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1825,
+   "months": "I–VIII",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1826,
+   "months": "III–IX",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1811,
+   "months": "VI–VII",
+   "place": "Veselá",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Nová Huť je v knize česky nebo jako Dorf Neuhütten; dnešní název neověřen.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "chronological",
+ "places": [
+  "Nová Huť",
+  "Myť",
+  "Veselá"
+ ],
+ "scans": 131
 }

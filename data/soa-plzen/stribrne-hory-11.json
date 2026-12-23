@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stribrne-hory-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/stribrne-hory-11",
+ "signature": "Stříbrné Hory 11",
+ "parish": "Stříbrné Hory",
+ "district": "Klatovy",
+ "places": [
+  "Stříbrné Hory"
+ ],
+ "place_codes": {
+  "Stříbrné Hory": 406091
+ },
+ "records": {
+  "iN": "1786–1847",
+  "iO": "1787–1949"
+ },
+ "scans": 92,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1787,
+   "year_to": 1804,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1805,
+   "year_to": 1847,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1788,
+   "year_to": 1807,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1834,
+   "year_to": 1837,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iN",
+   "year": 1797,
+   "year_to": 1834,
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "iN",
+   "year": 1831,
+   "year_to": 1847,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "iO",
+   "year": 1787,
+   "year_to": 1850,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iO",
+   "year": 1788,
+   "year_to": 1932,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "iO",
+   "year": 1791,
+   "year_to": 1942,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1789,
+   "year_to": 1869,
+   "letters": "F",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík celé farnosti; křty na stranách 1–134 a dál, sňatky od snímku 56.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

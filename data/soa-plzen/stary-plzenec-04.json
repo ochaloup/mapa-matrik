@@ -7,9 +7,79 @@
  "signature": "Starý Plzenec 04, Matrika narozených, oddaných a zemřelých",
  "parish": "Starý Plzenec",
  "records": {
-  "N": "1719–1722"
+  "N": "1708–1729",
+  "O": "1708–1729",
+  "Z": "1711–1729"
  },
  "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1710,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1712,
+   "months": "IV",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1712,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1712,
+   "months": "VI–VIII",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1712,
+   "months": "VIII–X",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1713,
+   "months": "I–III",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1715,
+   "months": "III–IV",
+   "note": "rok není na stránce, určen podle strany a rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1716,
+   "months": "VIII–X",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1717,
+   "months": "III",
+   "note": "rok není na stránce, určen podle strany a rejstříku",
+   "by": "ochaloup"
+  },
   {
    "scan": 90,
    "type": "N",
@@ -18,20 +88,317 @@
    "by": "pe-pan"
   },
   {
+   "scan": 95,
+   "type": "N",
+   "year": 1719,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1719,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
    "scan": 128,
    "type": "N",
    "year": 1722,
    "months": "III",
    "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1722,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1722,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1722,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1722,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1725,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1726,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1726,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1726,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1727,
+   "months": "IX–X",
+   "note": "rok není na stránce, určen podle strany a rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1727,
+   "months": "X",
+   "note": "rok není na stránce, určen podle strany a rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 221,
+   "type": "N",
+   "year": 1727,
+   "months": "X–XII",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1728,
+   "months": "III–IV",
+   "note": "rok není na stránce, určen podle strany a rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1728,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1729,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1711,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1712,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 257,
+   "type": "O",
+   "year": 1714,
+   "months": "X–XI",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 258,
+   "type": "O",
+   "year": 1715,
+   "months": "V–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 259,
+   "type": "O",
+   "year": 1715,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 259,
+   "type": "O",
+   "year": 1716,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1716,
+   "months": "X–XI",
+   "note": "rok není na stránce, je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 261,
+   "type": "O",
+   "year": 1716,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 264,
+   "type": "O",
+   "year": 1717,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 264,
+   "type": "O",
+   "year": 1718,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "O",
+   "year": 1721,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 272,
+   "type": "O",
+   "year": 1721,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 273,
+   "type": "O",
+   "year": 1721,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1722,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1723,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 288,
+   "type": "O",
+   "year": 1725,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "O",
+   "year": 1726,
+   "months": "II–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "O",
+   "year": 1728,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1711,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1712,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 330,
+   "type": "Z",
+   "year": 1717,
+   "months": "II–VII",
+   "note": "rok není na stránce, určen podle strany a rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 404,
+   "type": "Z",
+   "year": 1727,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Vpředu jsou narození, za nimi oddaní (snímky 257–288). Všechny vsi jsou dohromady podle data.",
+  "Zemřelí jsou vzadu. Na snímku 310 je strana 16, na snímku 330 strana 56."
+ ],
+ "district": "Plzeň-město",
+ "language": "čeština",
+ "order": "mixed",
+ "places": [
+  "Starý Plzenec",
+  "Černice",
+  "Koterov",
+  "Letkov",
+  "Lhůta",
+  "Mokrouše",
+  "Sedlec",
+  "Šťáhlavy",
+  "Tymákov"
+ ],
+ "scans": 415
 }

@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-04",
+ "signature": "Vejprnice 04",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Vejprnice",
+  "Křimice",
+  "Líně",
+  "Nová Hospoda",
+  "Nýřany",
+  "Tlučná",
+  "Vochov"
+ ],
+ "place_codes": {
+  "Vejprnice": 177555,
+  "Líně": 83852,
+  "Nýřany": 406554,
+  "Tlučná": 167550,
+  "Vochov": 184420
+ },
+ "records": {
+  "N": "1739–1789"
+ },
+ "scans": 293,
+ "language": "latina, čeština, němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1739,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1740,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1740,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1741,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1741,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1741,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1742,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1742,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1742,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1743,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1751,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1751,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1751,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1752,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1761,
+   "months": "XI–XII",
+   "note": "dole dodatečné zápisy z března 1761",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1762,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1762,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1762,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1765,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1766,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1769,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1769,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1769,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "year": 1787,
+   "months": "IX–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "year": 1788,
+   "months": "I–IV",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1788,
+   "months": "V–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1789,
+   "months": "I–II",
+   "place": "Křimice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Do roku 1784 chronologicky pro všechny vsi, pak po vsích.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

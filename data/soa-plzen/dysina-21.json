@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-21",
+ "signature": "Dýšina 21",
+ "parish": "Dýšina",
+ "district": "Plzeň-město",
+ "places": [
+  "Dýšina",
+  "Bušovice",
+  "Chrást",
+  "Ejpovice",
+  "Smědčice"
+ ],
+ "place_codes": {
+  "Dýšina": 34282,
+  "Chrást": 53783
+ },
+ "records": {
+  "O": "1894–1911"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "title",
+   "year": 1894,
+   "year_to": 1911,
+   "note": "štítek na deskách",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1894,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1894,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1894,
+   "months": "IV–V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

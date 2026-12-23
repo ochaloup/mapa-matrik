@@ -7,7 +7,7 @@
  "signature": "Mirošov 10, Matrika narozených",
  "parish": "Mirošov",
  "records": {
-  "N": "1836"
+  "N": "1836–1850"
  },
  "points": [
   {
@@ -16,15 +16,588 @@
    "year": 1836,
    "months": "X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1837,
+   "months": "I–III",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1837,
+   "months": "III–IV",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1837,
+   "months": "IV–VI",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1837,
+   "months": "VI–VII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1837,
+   "months": "VIII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1837,
+   "months": "IX–XI",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1837,
+   "months": "XII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1838,
+   "months": "I",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1838,
+   "months": "I–III",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1838,
+   "months": "III–V",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1838,
+   "months": "V–VI",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1838,
+   "months": "VI–VIII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1838,
+   "months": "VIII–XI",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1838,
+   "months": "XI–XII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1839,
+   "months": "I",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1839,
+   "months": "I–II",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1839,
+   "months": "II–IV",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1839,
+   "months": "IV–V",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1839,
+   "months": "VI–VIII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1839,
+   "months": "VIII–IX",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1839,
+   "months": "IX–XI",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1839,
+   "months": "XI–XII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1840,
+   "months": "I",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1840,
+   "months": "I–II",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1840,
+   "months": "II–III",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1840,
+   "months": "IV",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1840,
+   "months": "VI–VIII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1840,
+   "months": "VIII–IX",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1840,
+   "months": "X–XI",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1840,
+   "months": "XI–XII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1841,
+   "months": "I–III",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 299,
+   "type": "N",
+   "year": 1836,
+   "months": "II–XI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1836,
+   "months": "XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1837,
+   "months": "I–VIII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 301,
+   "type": "N",
+   "year": 1837,
+   "months": "VIII–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 301,
+   "type": "N",
+   "year": 1838,
+   "months": "I",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 302,
+   "type": "N",
+   "year": 1838,
+   "months": "II–VI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 303,
+   "type": "N",
+   "year": 1838,
+   "months": "VII–IX",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 304,
+   "type": "N",
+   "year": 1838,
+   "months": "X–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 304,
+   "type": "N",
+   "year": 1839,
+   "months": "I",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 305,
+   "type": "N",
+   "year": 1839,
+   "months": "V–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 305,
+   "type": "N",
+   "year": 1840,
+   "months": "I",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 318,
+   "type": "N",
+   "year": 1848,
+   "months": "VI–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 318,
+   "type": "N",
+   "year": 1849,
+   "months": "I",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 319,
+   "type": "N",
+   "year": 1849,
+   "months": "I–VII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1849,
+   "months": "VII–XI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1850,
+   "months": "I–VIII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1850,
+   "months": "VIII–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 323,
+   "type": "N",
+   "year": 1836,
+   "months": "I–VII",
+   "place": "Veselá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1836,
+   "months": "VIII–XII",
+   "place": "Veselá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1836,
+   "months": "XII",
+   "place": "Veselá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1837,
+   "months": "I–VII",
+   "place": "Veselá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1837,
+   "months": "VII–IX",
+   "place": "Veselá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1837,
+   "months": "X–XII",
+   "place": "Veselá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 368,
+   "type": "N",
+   "year": 1836,
+   "months": "XII",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 368,
+   "type": "N",
+   "year": 1837,
+   "months": "I–II",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 369,
+   "type": "N",
+   "year": 1837,
+   "months": "III–VI",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 370,
+   "type": "N",
+   "year": 1837,
+   "months": "VII–XII",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 371,
+   "type": "N",
+   "year": 1838,
+   "months": "I–IV",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 372,
+   "type": "N",
+   "year": 1838,
+   "months": "V–VIII",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 373,
+   "type": "N",
+   "year": 1838,
+   "months": "IX–XII",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 374,
+   "type": "N",
+   "year": 1838,
+   "months": "XII",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 374,
+   "type": "N",
+   "year": 1839,
+   "months": "I–III",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 375,
+   "type": "N",
+   "year": 1839,
+   "months": "IV–VI",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 376,
+   "type": "N",
+   "year": 1839,
+   "months": "IX–XI",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 377,
+   "type": "N",
+   "year": 1839,
+   "months": "XII",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 377,
+   "type": "N",
+   "year": 1840,
+   "months": "I–II",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 378,
+   "type": "N",
+   "year": 1840,
+   "months": "III–V",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 379,
+   "type": "N",
+   "year": 1840,
+   "months": "VI–VIII",
+   "place": "Příkosice",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Snímky 299–305 a 318–322 jsou Nová Huť, 323–327 Veselá, 368–379 Příkosice.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "by_village",
+ "places": [
+  "Mirošov",
+  "Nová Huť",
+  "Veselá",
+  "Příkosice"
+ ],
+ "scans": 438
 }

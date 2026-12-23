@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-18",
+ "signature": "Vejprnice 18",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Vejprnice",
+  "Sulkov"
+ ],
+ "place_codes": {
+  "Vejprnice": 177555
+ },
+ "records": {
+  "N": "1876–1878"
+ },
+ "scans": 196,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1876,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1876,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1878,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1878,
+   "months": "V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Na přečtených snímcích jsou zápisy z Vejprnic a Sulkova dohromady.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

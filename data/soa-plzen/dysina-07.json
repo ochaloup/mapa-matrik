@@ -1,0 +1,142 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-07",
+ "signature": "Dýšina 07",
+ "parish": "Dýšina",
+ "district": "Plzeň-město",
+ "places": [
+  "Dýšina",
+  "Ejpovice",
+  "Horomyslice",
+  "Hrádek",
+  "Smědčice"
+ ],
+ "place_codes": {
+  "Dýšina": 34282
+ },
+ "records": {
+  "N": "1843–1855"
+ },
+ "scans": 476,
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1854,
+   "months": "XI",
+   "place": "Ejpovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1849,
+   "months": "I–VIII",
+   "place": "Horomyslice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1850,
+   "months": "III",
+   "place": "Horomyslice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1844,
+   "months": "VIII–IX",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 440,
+   "type": "N",
+   "year": 1843,
+   "months": "II–VIII",
+   "place": "Smědčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 441,
+   "type": "N",
+   "year": 1843,
+   "months": "X–XII",
+   "place": "Smědčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 441,
+   "type": "N",
+   "year": 1844,
+   "months": "I",
+   "place": "Smědčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 444,
+   "type": "N",
+   "year": 1844,
+   "months": "XI–XII",
+   "place": "Smědčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 444,
+   "type": "N",
+   "year": 1845,
+   "months": "II",
+   "place": "Smědčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 452,
+   "type": "N",
+   "year": 1848,
+   "months": "II–V",
+   "place": "Smědčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 454,
+   "type": "N",
+   "year": 1849,
+   "months": "I–III",
+   "place": "Smědčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 460,
+   "type": "N",
+   "year": 1851,
+   "months": "VI–IX",
+   "place": "Smědčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 474,
+   "type": "N",
+   "year": 1855,
+   "place": "Smědčice",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší.",
+  "Kniha je psaná po vsích."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

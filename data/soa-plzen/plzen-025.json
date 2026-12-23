@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-025",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-025",
+ "signature": "Plzeň 025",
+ "parish": "Plzeň",
+ "district": "Plzeň-město",
+ "places": [
+  "Vnitřní Město"
+ ],
+ "place_codes": {
+  "Vnitřní Město": 406392
+ },
+ "records": {
+  "O": "1840"
+ },
+ "scans": 480,
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 380,
+   "type": "O",
+   "year": 1840,
+   "months": "X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

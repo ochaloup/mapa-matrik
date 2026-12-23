@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-16",
+ "signature": "Vejprnice 16",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Křimice"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1852–1887"
+ },
+ "scans": 240,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1852,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1852,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1852,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1857,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1858,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1859,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1860,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1873,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1874,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1874,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1874,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1874,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1875,
+   "months": "II–V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo listu = snímek − 1.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

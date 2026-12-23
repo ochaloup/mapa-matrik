@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-22",
+ "signature": "Starý Plzenec 22",
+ "parish": "Starý Plzenec",
+ "district": "Plzeň-město",
+ "places": [
+  "Černice"
+ ],
+ "place_codes": {
+  "Černice": 490326
+ },
+ "records": {
+  "Z": "1852–1854"
+ },
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1852,
+   "months": "XII",
+   "place": "Černice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1853,
+   "months": "I–IV",
+   "place": "Černice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1854,
+   "months": "VI–X",
+   "place": "Černice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je psaná po vsích.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

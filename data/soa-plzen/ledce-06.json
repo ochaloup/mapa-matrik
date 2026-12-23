@@ -1,0 +1,296 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "ledce-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/ledce-06",
+ "signature": "Ledce 06",
+ "parish": "Ledce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Ledce",
+  "Třemošná",
+  "Záluží",
+  "Žilov"
+ ],
+ "place_codes": {
+  "Ledce": 79634,
+  "Třemošná": 170691,
+  "Záluží": 170704,
+  "Žilov": 196975
+ },
+ "records": {
+  "Z": "1762–1804"
+ },
+ "language": "čeština, němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1784,
+   "months": "IX",
+   "place": "Třemošná",
+   "note": "začátek oddílu, list 130",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1785,
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1785,
+   "months": "X",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1786,
+   "months": "I–X",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1786,
+   "months": "XII",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1787,
+   "months": "V–XII",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1788,
+   "months": "I–III",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1788,
+   "months": "III–XI",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1789,
+   "months": "I–VII",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1789,
+   "months": "VII–XII",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1790,
+   "months": "II–IX",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1790,
+   "months": "XI–XII",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–IX",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1792,
+   "months": "I",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1792,
+   "months": "I–XII",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1793,
+   "months": "I–IV",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1793,
+   "months": "V–XI",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1794,
+   "months": "I–VI",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1794,
+   "months": "VI–X",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1795,
+   "months": "I–VIII",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1796,
+   "months": "II–V",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1796,
+   "months": "V–XII",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1797,
+   "months": "I–III",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1797,
+   "months": "V–X",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1798,
+   "months": "II–VII",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1798,
+   "months": "VII–XII",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1799,
+   "months": "III–V",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1799,
+   "months": "VI–IX",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1800,
+   "months": "I–V",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1800,
+   "months": "V–X",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1801,
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1802,
+   "months": "I–III",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je psaná po vsích.",
+  "Oddíl Třemošná je česky, od konce roku 1790 německy.",
+  "Rejstřík v knize není.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

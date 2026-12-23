@@ -1,0 +1,284 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-32",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-32",
+ "signature": "Vejprnice 32",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Vejprnice",
+  "Křimice",
+  "Líně",
+  "Nová Hospoda",
+  "Nýřany",
+  "Tlučná",
+  "Vochov"
+ ],
+ "place_codes": {
+  "Vejprnice": 177555,
+  "Líně": 83852,
+  "Nýřany": 406554,
+  "Tlučná": 167550,
+  "Vochov": 184420
+ },
+ "records": {
+  "iO": "1735–1912"
+ },
+ "scans": 86,
+ "language": "latina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1735,
+   "year_to": 1776,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1857,
+   "year_to": 1886,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1905,
+   "year_to": 1912,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "year": 1740,
+   "year_to": 1864,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1864,
+   "year_to": 1912,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "year": 1736,
+   "year_to": 1773,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "year": 1773,
+   "year_to": 1871,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1872,
+   "year_to": 1911,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1738,
+   "year_to": 1756,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1906,
+   "year_to": 1912,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iO",
+   "year": 1828,
+   "year_to": 1858,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1737,
+   "year_to": 1773,
+   "letters": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1898,
+   "year_to": 1906,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iO",
+   "year": 1791,
+   "year_to": 1880,
+   "letters": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1744,
+   "year_to": 1764,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1764,
+   "year_to": 1783,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "year": 1737,
+   "year_to": 1780,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "year": 1879,
+   "year_to": 1884,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "iO",
+   "year": 1735,
+   "year_to": 1745,
+   "letters": "P",
+   "note": "jsou tu i jména na B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iO",
+   "year": 1745,
+   "year_to": 1772,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "iO",
+   "year": 1772,
+   "year_to": 1813,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iO",
+   "year": 1735,
+   "year_to": 1753,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "iO",
+   "year": 1754,
+   "year_to": 1813,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1809,
+   "year_to": 1879,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "iO",
+   "year": 1879,
+   "year_to": 1912,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iO",
+   "year": 1884,
+   "year_to": 1895,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "iO",
+   "year": 1736,
+   "year_to": 1748,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "iO",
+   "year": 1896,
+   "year_to": 1900,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "iO",
+   "year": 1749,
+   "year_to": 1769,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "iO",
+   "year": 1772,
+   "year_to": 1799,
+   "letters": "S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

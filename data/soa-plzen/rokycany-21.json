@@ -7,7 +7,7 @@
  "signature": "Rokycany 21, Matrika oddaných Index oddaných",
  "parish": "Rokycany",
  "records": {
-  "O": "1804–1811"
+  "O": "1804–1815"
  },
  "points": [
   {
@@ -18,20 +18,133 @@
    "by": "pe-pan"
   },
   {
+   "scan": 70,
+   "type": "O",
+   "year": 1812,
+   "months": "XI",
+   "place": "Rokycany",
+   "note": "předměstí Pátek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1813,
+   "months": "II",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1814,
+   "months": "X",
+   "place": "Rokycany",
+   "note": "předměstí Pátek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1815,
+   "months": "I–VII",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1807,
+   "months": "XI",
+   "place": "Rokycany",
+   "note": "předměstí Kameny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1809,
+   "months": "VII",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
    "scan": 84,
    "type": "O",
    "year": 1804,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1814,
+   "months": "VI–IX",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1804,
+   "months": "X",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1805,
+   "months": "II",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1806,
+   "months": "II",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1810,
+   "months": "III–XI",
+   "place": "Kocanda",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Ves nadepsaná Augezd je dnešní Kamenný Újezd.",
+  "Části Rokycan nadepsané Pátek (Pražské předměstí) a Kameny jsou vedené pod obcí Rokycany.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Rokycany",
+ "language": "čeština, němčina",
+ "order": "by_village",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kamenný Újezd",
+  "Kocanda"
  ]
 }

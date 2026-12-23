@@ -37,6 +37,161 @@
  "scans": 378,
  "points": [
   {
+   "scan": 100,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–VIII",
+   "place": "Lhůta",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1789,
+   "months": "I–XI",
+   "place": "Lhůta",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1790,
+   "months": "II–VIII",
+   "place": "Lhůta",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1824,
+   "months": "X",
+   "place": "Lhůta",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1825,
+   "months": "III–IX",
+   "place": "Lhůta",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1826,
+   "months": "I–XI",
+   "place": "Lhůta",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1785,
+   "months": "IX",
+   "place": "Mokrouše",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1787,
+   "months": "III–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1834,
+   "months": "XII",
+   "place": "Lhůta",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1794,
+   "months": "III–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1807,
+   "months": "IX–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1808,
+   "months": "II–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1827,
+   "months": "I–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1828,
+   "months": "II–IX",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1828,
+   "months": "IX–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1829,
+   "months": "I–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1830,
+   "months": "I–III",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1836,
+   "months": "I–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1837,
+   "months": "I–V",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
    "scan": 158,
    "type": "Z",
    "year": 1785,
@@ -46,6 +201,62 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 160,
+   "type": "Z",
+   "year": 1786,
+   "months": "IV–X",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1788,
+   "months": "V–XII",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1795,
+   "months": "III–VI",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1795,
+   "months": "VI–X",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1802,
+   "months": "VII–XII",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1803,
+   "months": "I–XII",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1808,
+   "months": "II–V",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
    "scan": 199,
    "type": "Z",
    "year": 1808,
@@ -53,12 +264,569 @@
    "page": "397–398",
    "place": "Starý Plzenec",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1810,
+   "months": "II–XI",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1826,
+   "months": "IX–XI",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1827,
+   "months": "I–X",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1828,
+   "months": "I",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 272,
+   "type": "Z",
+   "year": 1811,
+   "months": "X–XII",
+   "place": "Šťáhlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 272,
+   "type": "Z",
+   "year": 1812,
+   "months": "I–III",
+   "place": "Šťáhlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1812,
+   "months": "II–VII",
+   "place": "Sedlec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1813,
+   "months": "I–V",
+   "place": "Sedlec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–VI",
+   "place": "Tymákov",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1785,
+   "months": "VIII–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1786,
+   "months": "I–V",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1788,
+   "months": "I–IX",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1788,
+   "months": "XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1789,
+   "months": "I–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1790,
+   "months": "III–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–II",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1792,
+   "months": "I–IX",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1793,
+   "months": "I–VII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 322,
+   "type": "Z",
+   "year": 1793,
+   "months": "VII–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1795,
+   "months": "X",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1796,
+   "months": "II–III",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1796,
+   "months": "XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1797,
+   "months": "II–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 333,
+   "type": "Z",
+   "year": 1798,
+   "months": "I–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 333,
+   "type": "Z",
+   "year": 1799,
+   "months": "I–VI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 335,
+   "type": "Z",
+   "year": 1802,
+   "months": "VIII–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 335,
+   "type": "Z",
+   "year": 1803,
+   "months": "I–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 336,
+   "type": "Z",
+   "year": 1803,
+   "months": "XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 336,
+   "type": "Z",
+   "year": 1804,
+   "months": "I–VI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1808,
+   "months": "X–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1809,
+   "months": "I–IX",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 341,
+   "type": "Z",
+   "year": 1809,
+   "months": "X–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 341,
+   "type": "Z",
+   "year": 1810,
+   "months": "I–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 342,
+   "type": "Z",
+   "year": 1811,
+   "months": "I–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 342,
+   "type": "Z",
+   "year": 1812,
+   "months": "I–II",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 343,
+   "type": "Z",
+   "year": 1812,
+   "months": "II–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 344,
+   "type": "Z",
+   "year": 1813,
+   "months": "XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 344,
+   "type": "Z",
+   "year": 1814,
+   "months": "I–II",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 345,
+   "type": "Z",
+   "year": 1814,
+   "months": "II–VIII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 347,
+   "type": "Z",
+   "year": 1815,
+   "months": "X–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 347,
+   "type": "Z",
+   "year": 1816,
+   "months": "I–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 348,
+   "type": "Z",
+   "year": 1817,
+   "months": "I–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 348,
+   "type": "Z",
+   "year": 1818,
+   "months": "II–VIII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 349,
+   "type": "Z",
+   "year": 1818,
+   "months": "XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 349,
+   "type": "Z",
+   "year": 1819,
+   "months": "I–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "Z",
+   "year": 1820,
+   "months": "I–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "Z",
+   "year": 1821,
+   "months": "III–IV",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 351,
+   "type": "Z",
+   "year": 1821,
+   "months": "IX–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 351,
+   "type": "Z",
+   "year": 1822,
+   "months": "II–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 351,
+   "type": "Z",
+   "year": 1823,
+   "months": "I",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 352,
+   "type": "Z",
+   "year": 1823,
+   "months": "IV–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 352,
+   "type": "Z",
+   "year": 1824,
+   "months": "I–VI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 353,
+   "type": "Z",
+   "year": 1824,
+   "months": "VII–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 353,
+   "type": "Z",
+   "year": 1825,
+   "months": "I–VII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 354,
+   "type": "Z",
+   "year": 1825,
+   "months": "VIII–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 354,
+   "type": "Z",
+   "year": 1826,
+   "months": "I–VII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "Z",
+   "year": 1826,
+   "months": "X",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "Z",
+   "year": 1827,
+   "months": "I–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 356,
+   "type": "Z",
+   "year": 1828,
+   "months": "I–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 358,
+   "type": "Z",
+   "year": 1829,
+   "months": "XI–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 358,
+   "type": "Z",
+   "year": 1830,
+   "months": "I–VIII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 364,
+   "type": "Z",
+   "year": 1834,
+   "months": "X–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 364,
+   "type": "Z",
+   "year": 1835,
+   "months": "I–III",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 370,
+   "type": "Z",
+   "year": 1839,
+   "months": "V–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 370,
+   "type": "Z",
+   "year": 1840,
+   "months": "II–III",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 371,
+   "type": "Z",
+   "year": 1840,
+   "months": "IV–VI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 375,
+   "type": "Z",
+   "year": 1841,
+   "months": "II–III",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 376,
+   "type": "Z",
+   "year": 1841,
+   "months": "III–IV",
+   "place": "Tymákov",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "ondrnovy",
    "date": "2026-11-26"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl. Začátky, které jsem viděl: Lhůta snímek 100, Mokrouše 127 (pravá strana), Tymákov 312 (pravá strana).",
+  "Záhlaví jsou latinská, zápisy latinsky (1785–1787), česky a místy německy."
  ]
 }

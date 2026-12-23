@@ -7,15 +7,85 @@
  "signature": "Rokycany 06, Matrika narozených Index narozených",
  "parish": "Rokycany",
  "records": {
-  "N": "1787–1793"
+  "N": "1785–1793",
+  "iN": "1785–1793"
  },
  "points": [
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1791,
+   "months": "XI–XII",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1792,
+   "months": "II–IV",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1792,
+   "months": "VI–VIII",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1785,
+   "months": "III–VI",
+   "place": "Rokycany",
+   "note": "Pražské předměstí (Pátek)",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1786,
+   "months": "VII–X",
+   "place": "Rokycany",
+   "note": "Pražské předměstí (Pátek)",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1787,
+   "months": "I–III",
+   "place": "Rokycany",
+   "note": "Pražské předměstí (Pátek)",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1787,
+   "months": "VII–IX",
+   "place": "Rokycany",
+   "note": "Pražské předměstí (Pátek)",
+   "by": "ochaloup"
+  },
   {
    "scan": 67,
    "type": "N",
    "year": 1787,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1789,
+   "months": "I–V",
+   "place": "Rokycany",
+   "note": "Pražské předměstí (Pátek)",
+   "by": "ochaloup"
   },
   {
    "scan": 72,
@@ -25,6 +95,178 @@
    "by": "pe-pan"
   },
   {
+   "scan": 90,
+   "type": "N",
+   "year": 1792,
+   "months": "XII",
+   "place": "Rokycany",
+   "note": "Pražské předměstí (Pátek)",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1793,
+   "months": "I–IV",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1793,
+   "months": "IV–VII",
+   "place": "Rokycany",
+   "note": "Pražské předměstí (Pátek)",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1789,
+   "months": "IV–X",
+   "place": "Rokycany",
+   "note": "předměstí Kameny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1792,
+   "months": "X–XII",
+   "place": "Rokycany",
+   "note": "předměstí Kameny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1793,
+   "months": "I–II",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1786,
+   "months": "IV–IX",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1786,
+   "months": "IX–XII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1787,
+   "months": "I–IV",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1787,
+   "months": "IV–VII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1787,
+   "months": "VIII–XII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1788,
+   "months": "I–II",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1788,
+   "months": "III–VIII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1788,
+   "months": "X–XII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1789,
+   "months": "I–III",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1789,
+   "months": "III–VI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1785,
+   "months": "IV–XI",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1786,
+   "months": "II–VII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1786,
+   "months": "VII–XI",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1786,
+   "months": "XII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1787,
+   "months": "I–IV",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
    "scan": 134,
    "type": "N",
    "year": 1788,
@@ -32,11 +274,43 @@
    "by": "pe-pan"
   },
   {
+   "scan": 134,
+   "type": "N",
+   "year": 1787,
+   "months": "V–XII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1788,
+   "months": "IV–IX",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
    "scan": 136,
    "type": "N",
    "year": 1788,
    "months": "X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1789,
+   "months": "I–III",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1789,
+   "months": "III–XII",
+   "place": "Borek",
+   "by": "ochaloup"
   },
   {
    "scan": 138,
@@ -53,11 +327,43 @@
    "by": "pe-pan"
   },
   {
+   "scan": 140,
+   "type": "N",
+   "year": 1790,
+   "months": "XII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1791,
+   "months": "I",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1791,
+   "months": "II–VII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
    "scan": 142,
    "type": "N",
    "year": 1791,
    "months": "X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1792,
+   "months": "I–XII",
+   "place": "Borek",
+   "by": "ochaloup"
   },
   {
    "scan": 143,
@@ -67,20 +373,485 @@
    "by": "pe-pan"
   },
   {
+   "scan": 146,
+   "type": "N",
+   "year": 1785,
+   "months": "V–XI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1785,
+   "months": "XI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1786,
+   "months": "I–VI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1786,
+   "months": "VIII–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1787,
+   "months": "I",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1787,
+   "months": "II–VI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1787,
+   "months": "VII–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1788,
+   "months": "I–II",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1788,
+   "months": "II–X",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1788,
+   "months": "XI–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1789,
+   "months": "I–VI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1789,
+   "months": "VII–XI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1790,
+   "months": "I–VI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1790,
+   "months": "VIII–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1790,
+   "months": "XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1791,
+   "months": "I–VIII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1791,
+   "months": "X–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1792,
+   "months": "I–V",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1792,
+   "months": "VII–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1793,
+   "months": "I–III",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1793,
+   "months": "IV–X",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1793,
+   "months": "X–XI",
+   "place": "Kamenný Újezd",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1785,
+   "months": "I–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1786,
+   "months": "I–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1786,
+   "months": "XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1787,
+   "months": "I–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1787,
+   "months": "X–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1788,
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1789,
+   "months": "I",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1789,
+   "months": "II–XI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1790,
+   "months": "II–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1791,
+   "months": "I",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1791,
+   "months": "II–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1792,
+   "months": "I–IX",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1793,
+   "months": "I–XI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1785,
+   "months": "XI–XII",
+   "place": "Klabava",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1786,
+   "months": "I–VI",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
    "scan": 173,
    "type": "N",
    "year": 1788,
    "months": "III",
    "by": "pe-pan"
+  },
+  {
+   "scan": 226,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 227,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 228,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 229,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 249,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 251,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 252,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 253,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 254,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 255,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 256,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 257,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 258,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "S,",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 262,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 264,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "W",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Části Rokycan nadepsané Pátek (Pražské předměstí) a Kameny jsou vedené pod obcí Rokycany.",
+  "Ves nadepsaná Augezd je dnešní Kamenný Újezd.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Rokycany",
+ "language": "němčina",
+ "order": "by_village",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kamenný Újezd",
+  "Kocanda",
+  "Klabava"
+ ],
+ "scans": 269
 }

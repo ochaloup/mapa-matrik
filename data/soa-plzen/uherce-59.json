@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uherce-59",
+ "url": "https://www.portafontium.eu/register/soap-pn/uherce-59",
+ "signature": "Úherce 59",
+ "parish": "Úherce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Úherce",
+  "Líně",
+  "Červený Újezd",
+  "Kamenný Újezd",
+  "Zbůch",
+  "Blatnice"
+ ],
+ "place_codes": {
+  "Úherce": 191949,
+  "Líně": 83852,
+  "Červený Újezd": 191931,
+  "Kamenný Újezd": 108472,
+  "Zbůch": 191957,
+  "Blatnice": 5304
+ },
+ "records": {
+  "iZ": "1901–1949"
+ },
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 10,
+   "type": "iZ",
+   "year": 1914,
+   "year_to": 1948,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iZ",
+   "year": 1937,
+   "year_to": 1949,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iZ",
+   "year": 1901,
+   "year_to": 1903,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iZ",
+   "year": 1903,
+   "year_to": 1909,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iZ",
+   "year": 1918,
+   "year_to": 1941,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iZ",
+   "year": 1901,
+   "year_to": 1904,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1903,
+   "year_to": 1906,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "year": 1901,
+   "year_to": 1905,
+   "letters": "M",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Jedna abeceda pro celou faru, ves je ve sloupci Ort.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

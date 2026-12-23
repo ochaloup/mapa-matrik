@@ -20,18 +20,122 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 13,
+   "type": "N",
+   "year": 1811,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1811,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1811,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1812,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
    "scan": 38,
    "type": "N",
    "year": 1819,
    "months": "IV–VI",
    "page": "72–73",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1823,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1824,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1828,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1828,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1829,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1835,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1836,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1837,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1840,
+   "months": "IX–X",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "ondrnovy",
    "date": "2026-11-18"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
+ ],
+ "language": "čeština",
+ "notes": [
+  "Číslo levé strany = 2 × snímek − 4.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

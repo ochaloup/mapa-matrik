@@ -7,9 +7,51 @@
  "signature": "Dýšina 10, Matrika oddaných Index oddaných",
  "parish": "Dýšina",
  "records": {
-  "O": "1830–1836"
+  "O": "1830–1851",
+  "iO": "1830–1852"
  },
  "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1840,
+   "months": "V",
+   "place": "Nová Huť",
+   "note": "Nová Huť a Horomyslice dohromady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1842,
+   "months": "II",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1844,
+   "months": "VII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1845,
+   "months": "I",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1834,
+   "months": "VII–X",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
   {
    "scan": 84,
    "type": "O",
@@ -30,15 +72,46 @@
    "year": 1836,
    "months": "VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1851,
+   "months": "I–II",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "iO",
+   "year": 1830,
+   "year_to": 1852,
+   "letters": "C–Č",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "district": "Plzeň-město",
+ "language": "čeština, latina",
+ "order": "chronological",
+ "places": [
+  "Horomyslice",
+  "Hrádek",
+  "Chrást",
+  "Nová Huť"
+ ],
+ "scans": 203
 }

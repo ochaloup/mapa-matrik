@@ -1,0 +1,860 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uherce-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/uherce-31",
+ "signature": "Úherce 31",
+ "parish": "Úherce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Úherce",
+  "Líně",
+  "Červený Újezd",
+  "Kamenný Újezd",
+  "Zbůch",
+  "Nýřany"
+ ],
+ "place_codes": {
+  "Úherce": 191949,
+  "Líně": 83852,
+  "Červený Újezd": 191931,
+  "Kamenný Újezd": 108472,
+  "Zbůch": 191957,
+  "Nýřany": 406554
+ },
+ "records": {
+  "iO": "1786–1900"
+ },
+ "scans": 44,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1891,
+   "place": "Úherce",
+   "letters": "A, C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "iO",
+   "year": 1793,
+   "year_to": 1899,
+   "place": "Úherce",
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1900,
+   "place": "Úherce",
+   "letters": "D, E, G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "iO",
+   "year": 1788,
+   "year_to": 1897,
+   "place": "Úherce",
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "iO",
+   "year": 1790,
+   "year_to": 1845,
+   "place": "Úherce",
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1847,
+   "place": "Úherce",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1787,
+   "year_to": 1894,
+   "place": "Úherce",
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1849,
+   "year_to": 1899,
+   "place": "Úherce",
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1899,
+   "place": "Úherce",
+   "letters": "L, N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1790,
+   "year_to": 1896,
+   "place": "Úherce",
+   "letters": "O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1793,
+   "year_to": 1897,
+   "place": "Úherce",
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1854,
+   "year_to": 1898,
+   "place": "Úherce",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1793,
+   "year_to": 1812,
+   "place": "Úherce",
+   "letters": "U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1794,
+   "year_to": 1873,
+   "place": "Úherce",
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1804,
+   "year_to": 1849,
+   "place": "Úherce",
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1844,
+   "year_to": 1900,
+   "place": "Úherce",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1859,
+   "year_to": 1894,
+   "place": "Úherce",
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1877,
+   "year_to": 1898,
+   "place": "Úherce",
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1896,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1801,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1787,
+   "year_to": 1899,
+   "place": "Líně",
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1796,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1793,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1809,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1795,
+   "year_to": 1898,
+   "place": "Líně",
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1796,
+   "year_to": 1895,
+   "place": "Líně",
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1788,
+   "year_to": 1790,
+   "place": "Líně",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iO",
+   "year": 1791,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iO",
+   "year": 1814,
+   "year_to": 1892,
+   "place": "Líně",
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iO",
+   "year": 1788,
+   "year_to": 1894,
+   "place": "Líně",
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1896,
+   "year_to": 1899,
+   "place": "Líně",
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1793,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "N–P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1898,
+   "place": "Líně",
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iO",
+   "year": 1899,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iO",
+   "year": 1788,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iO",
+   "year": 1813,
+   "year_to": 1898,
+   "place": "Líně",
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iO",
+   "year": 1868,
+   "year_to": 1898,
+   "place": "Líně",
+   "letters": "U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iO",
+   "year": 1795,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iO",
+   "year": 1796,
+   "year_to": 1900,
+   "place": "Líně",
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iO",
+   "year": 1804,
+   "year_to": 1900,
+   "place": "Červený Újezd",
+   "letters": "A–D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "year": 1789,
+   "year_to": 1900,
+   "place": "Červený Újezd",
+   "letters": "E–M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "year": 1790,
+   "year_to": 1897,
+   "place": "Červený Újezd",
+   "letters": "N–Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1833,
+   "year_to": 1891,
+   "place": "Kamenný Újezd",
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1824,
+   "year_to": 1898,
+   "place": "Kamenný Újezd",
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1789,
+   "year_to": 1900,
+   "place": "Kamenný Újezd",
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1838,
+   "year_to": 1900,
+   "place": "Kamenný Újezd",
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1799,
+   "year_to": 1898,
+   "place": "Kamenný Újezd",
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1791,
+   "year_to": 1898,
+   "place": "Kamenný Újezd",
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "year": 1815,
+   "year_to": 1898,
+   "place": "Kamenný Újezd",
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "year": 1796,
+   "year_to": 1900,
+   "place": "Kamenný Újezd",
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "year": 1840,
+   "year_to": 1897,
+   "place": "Kamenný Újezd",
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "year": 1790,
+   "year_to": 1900,
+   "place": "Kamenný Újezd",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "year": 1793,
+   "year_to": 1900,
+   "place": "Kamenný Újezd",
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "year": 1819,
+   "year_to": 1895,
+   "place": "Kamenný Újezd",
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "year": 1809,
+   "year_to": 1899,
+   "place": "Kamenný Újezd",
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "year": 1789,
+   "year_to": 1897,
+   "place": "Kamenný Újezd",
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1851,
+   "year_to": 1900,
+   "place": "Kamenný Újezd",
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1900,
+   "place": "Kamenný Újezd",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1815,
+   "year_to": 1898,
+   "place": "Kamenný Újezd",
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1800,
+   "place": "Kamenný Újezd",
+   "letters": "Q",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iO",
+   "year": 1900,
+   "place": "Kamenný Újezd",
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iO",
+   "year": 1862,
+   "year_to": 1872,
+   "place": "Kamenný Újezd",
+   "letters": "U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iO",
+   "year": 1787,
+   "year_to": 1900,
+   "place": "Kamenný Újezd",
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iO",
+   "year": 1791,
+   "year_to": 1885,
+   "place": "Zbůch",
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iO",
+   "year": 1802,
+   "year_to": 1898,
+   "place": "Zbůch",
+   "letters": "A, B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iO",
+   "year": 1820,
+   "year_to": 1827,
+   "place": "Zbůch",
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1801,
+   "year_to": 1900,
+   "place": "Zbůch",
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1900,
+   "place": "Zbůch",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1803,
+   "year_to": 1897,
+   "place": "Zbůch",
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1791,
+   "year_to": 1900,
+   "place": "Zbůch",
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1813,
+   "year_to": 1881,
+   "place": "Nýřany",
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1826,
+   "year_to": 1887,
+   "place": "Nýřany",
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1887,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1820,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1803,
+   "year_to": 1866,
+   "place": "Nýřany",
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iO",
+   "year": 1867,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iO",
+   "year": 1796,
+   "year_to": 1892,
+   "place": "Nýřany",
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1883,
+   "place": "Nýřany",
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1884,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1794,
+   "year_to": 1890,
+   "place": "Nýřany",
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1791,
+   "year_to": 1861,
+   "place": "Nýřany",
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iO",
+   "year": 1862,
+   "year_to": 1888,
+   "place": "Nýřany",
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1881,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "iO",
+   "year": 1805,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "iO",
+   "year": 1787,
+   "year_to": 1873,
+   "place": "Nýřany",
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iO",
+   "year": 1890,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iO",
+   "year": 1788,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iO",
+   "year": 1795,
+   "year_to": 1876,
+   "place": "Nýřany",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iO",
+   "year": 1882,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iO",
+   "year": 1796,
+   "year_to": 1888,
+   "place": "Nýřany",
+   "letters": "Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

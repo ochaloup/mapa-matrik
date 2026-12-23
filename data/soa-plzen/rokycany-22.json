@@ -7,7 +7,8 @@
  "signature": "Rokycany 22, Matrika oddaných Index oddaných",
  "parish": "Rokycany",
  "records": {
-  "O": "1824–1827"
+  "O": "1816–1840",
+  "iO": "1816–1840"
  },
  "points": [
   {
@@ -18,20 +19,257 @@
    "by": "pe-pan"
   },
   {
+   "scan": 189,
+   "type": "O",
+   "year": 1839,
+   "months": "VIII–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1840,
+   "months": "I–VI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1823,
+   "months": "I",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1827,
+   "months": "II",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1829,
+   "months": "X",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1830,
+   "months": "II–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1831,
+   "months": "I–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1832,
+   "months": "VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1835,
+   "months": "X–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1836,
+   "months": "I–II",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1819,
+   "months": "X–XII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1820,
+   "months": "I–VIII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1825,
+   "months": "X–XII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1826,
+   "months": "I–VII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
    "scan": 207,
    "type": "O",
    "year": 1827,
    "months": "I",
    "by": "pe-pan"
+  },
+  {
+   "scan": 245,
+   "type": "iO",
+   "year": 1838,
+   "year_to": 1840,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 246,
+   "type": "iO",
+   "year": 1816,
+   "year_to": 1840,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 247,
+   "type": "iO",
+   "year": 1819,
+   "year_to": 1839,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 248,
+   "type": "iO",
+   "year": 1816,
+   "year_to": 1840,
+   "letters": "E,",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 249,
+   "type": "iO",
+   "year": 1816,
+   "year_to": 1839,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "iO",
+   "year": 1816,
+   "year_to": 1833,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 251,
+   "type": "iO",
+   "year": 1833,
+   "year_to": 1840,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 252,
+   "type": "iO",
+   "year": 1816,
+   "year_to": 1838,
+   "letters": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 256,
+   "type": "iO",
+   "year": 1816,
+   "year_to": 1838,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "iO",
+   "year": 1816,
+   "year_to": 1838,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 262,
+   "type": "iO",
+   "year": 1823,
+   "year_to": 1834,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 265,
+   "type": "iO",
+   "year": 1816,
+   "year_to": 1840,
+   "letters": "U–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 268,
+   "type": "iO",
+   "year": 1836,
+   "year_to": 1840,
+   "letters": "Z",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "by_village",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kamenný Újezd",
+  "Kocanda",
+  "Klabava"
  ]
 }

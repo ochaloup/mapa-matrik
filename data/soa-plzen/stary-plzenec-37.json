@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-37",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-37",
+ "signature": "Starý Plzenec 37",
+ "parish": "Starý Plzenec",
+ "district": "Plzeň-město",
+ "places": [
+  "Starý Plzenec"
+ ],
+ "place_codes": {
+  "Starý Plzenec": 155152
+ },
+ "records": {
+  "Z": "1895–1926"
+ },
+ "scans": 146,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1895,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1896,
+   "months": "II–IV",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo folia = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

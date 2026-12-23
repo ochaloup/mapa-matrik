@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-24",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-24",
+ "signature": "Rokycany 24",
+ "parish": "Rokycany",
+ "district": "Rokycany",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kamenný Újezd",
+  "Kocanda",
+  "Klabava"
+ ],
+ "place_codes": {
+  "Litohlavy": 85367,
+  "Borek": 140821,
+  "Kamenný Újezd": 62961,
+  "Kocanda": 406627,
+  "Klabava": 64882
+ },
+ "records": {
+  "O": "1859–1871",
+  "iO": "1859–1871"
+ },
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 255,
+   "type": "iO",
+   "year": 1859,
+   "year_to": 1871,
+   "letters": "R, S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 257,
+   "type": "iO",
+   "year": 1859,
+   "year_to": 1871,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 258,
+   "type": "iO",
+   "year": 1859,
+   "year_to": 1871,
+   "letters": "U, V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 259,
+   "type": "iO",
+   "year": 1859,
+   "year_to": 1871,
+   "letters": "Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

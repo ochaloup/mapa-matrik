@@ -1,0 +1,2911 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-okresni-urad-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-okresni-urad-31",
+ "signature": "Plzeň - okresní uřad 31",
+ "parish": "Plzeň - okresní uřad",
+ "district": "Plzeň-město",
+ "places": [
+  "Plzeň"
+ ],
+ "place_codes": {},
+ "records": {
+  "Z": "1942–1945"
+ },
+ "scans": 419,
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1942,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1942,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1942,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1942,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1942,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1942,
+   "months": "II–XI",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1942,
+   "months": "IV–IX",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1942,
+   "months": "III–IX",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1942,
+   "months": "IX",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1943,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1943,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1943,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1943,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1943,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1943,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1943,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1943,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1943,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1943,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1943,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1943,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1943,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1943,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1943,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1943,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1943,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1943,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1943,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1943,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1943,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1943,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1943,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1943,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1943,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1943,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1943,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1943,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1943,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1943,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1943,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1943,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1943,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1943,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1943,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1943,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1943,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1943,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1943,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1943,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1943,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1943,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1943,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1943,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1943,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1943,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1943,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1943,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1943,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1943,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1943,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1943,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1943,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1943,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1943,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1943,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1943,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1943,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1943,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1943,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1943,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1943,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1943,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1943,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1943,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1943,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1943,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1943,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1943,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1943,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1943,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1943,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1943,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1943,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1943,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1943,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1943,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1943,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1943,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1943,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1943,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1943,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1943,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1943,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1943,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1943,
+   "months": "IV–XII",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1943,
+   "months": "I–V",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1943,
+   "months": "IV–IX",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1944,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1944,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1944,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1944,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1944,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1944,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1944,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1944,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1944,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1944,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1944,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1944,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1944,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1944,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1944,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1944,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1944,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1944,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1944,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1944,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1944,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1944,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1944,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1944,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1944,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1944,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1944,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1944,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1944,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1944,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1944,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1944,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1944,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1944,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1944,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1944,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1944,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1944,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1944,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1944,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1944,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1944,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1944,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1944,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1944,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1944,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1944,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1944,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1944,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1944,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1944,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1944,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1944,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1944,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1944,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1944,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 201,
+   "type": "Z",
+   "year": 1944,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1944,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1944,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1944,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1944,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1944,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1944,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1944,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "year": 1944,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1944,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1944,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1944,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1944,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1944,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1944,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1944,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1944,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1944,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 219,
+   "type": "Z",
+   "year": 1944,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1944,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1944,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1944,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1944,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1944,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 225,
+   "type": "Z",
+   "year": 1944,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1944,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1944,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1944,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1944,
+   "months": "VI–XII",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1944,
+   "months": "II–X",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1944,
+   "months": "II–VI",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1945,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1945,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1945,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1945,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1945,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1945,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1945,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1945,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1945,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 253,
+   "type": "Z",
+   "year": 1945,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 254,
+   "type": "Z",
+   "year": 1945,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1945,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1945,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1945,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1945,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1945,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1945,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1945,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1945,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1945,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1945,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1945,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1945,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1945,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 268,
+   "type": "Z",
+   "year": 1945,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 271,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 272,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 277,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 278,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 283,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 285,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 286,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 287,
+   "type": "Z",
+   "year": 1945,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 288,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 289,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 295,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 297,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 298,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 299,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 301,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 302,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 303,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 307,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 308,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 314,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 319,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1945,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 322,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 323,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 324,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 328,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 330,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 333,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 334,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 335,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 336,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 337,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 338,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 339,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 341,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 342,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 343,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 344,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 345,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 346,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 347,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 348,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 349,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 351,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 352,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 353,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 354,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 356,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 357,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 358,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 359,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 361,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 362,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 363,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 364,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 365,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 366,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 369,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 370,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 371,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 373,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 374,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 375,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 376,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 377,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 378,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 379,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 380,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 381,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 382,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 383,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 384,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 385,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 386,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 387,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 388,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 389,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 390,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 391,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 392,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 393,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 394,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 395,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 396,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 397,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 398,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 399,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 400,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 401,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 402,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 403,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 404,
+   "type": "Z",
+   "year": 1944,
+   "months": "IV–VI",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 406,
+   "type": "Z",
+   "year": 1944,
+   "months": "X–XI",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 407,
+   "type": "Z",
+   "year": 1944,
+   "months": "XI–XII",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 409,
+   "type": "Z",
+   "year": 1942,
+   "months": "IV–X",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 410,
+   "type": "Z",
+   "year": 1942,
+   "months": "III–IX",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 411,
+   "type": "Z",
+   "year": 1942,
+   "months": "IX",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 412,
+   "type": "Z",
+   "year": 1942,
+   "months": "II–IX",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 414,
+   "type": "Z",
+   "year": 1943,
+   "months": "III–VII",
+   "note": "dodatečné zápisy",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Civilní rejstřík úmrtní, svazek IX (Stadtamt Pilsen), od snímku 267 česky.",
+  "Číslo strany = snímek − 3 v první části knihy; v zadní části se posouvá.",
+  "Zápisy jdou přibližně podle času; jednotlivá starší úmrtí zapsaná později jsou mezi nimi.",
+  "Od snímku 272 hlavně oběti náletu z dubna 1945.",
+  "Konec každého roku a snímky 404–414: dodatečné zápisy z poválečných prohlášení za mrtvé.",
+  "Snímky 1–3 desky a titulní list, 408, 413 a 415–419 prázdné."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

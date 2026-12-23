@@ -1,0 +1,149 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "ledce-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/ledce-05",
+ "signature": "Ledce 05",
+ "parish": "Ledce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Ledce",
+  "Horní Bříza"
+ ],
+ "place_codes": {
+  "Ledce": 79634,
+  "Horní Bříza": 42633
+ },
+ "records": {
+  "O": "1773–1792",
+  "iN": "1704–1729"
+ },
+ "scans": 110,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1774,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1777,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1778,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1784,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1784,
+   "place": "Horní Bříza",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1785,
+   "place": "Horní Bříza",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1786,
+   "place": "Horní Bříza",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1787,
+   "place": "Horní Bříza",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1789,
+   "months": "X",
+   "place": "Horní Bříza",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1792,
+   "place": "Horní Bříza",
+   "note": "rok 1784 v záhlaví je hůř čitelný",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "iN",
+   "year": 1704,
+   "year_to": 1729,
+   "letters": "A–B",
+   "note": "vlevo dole konec B 1728–1729",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1721,
+   "year_to": 1729,
+   "letters": "Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1704,
+   "year_to": 1728,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "iN",
+   "year": 1704,
+   "year_to": 1727,
+   "letters": "F",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů patří ke starší knize.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

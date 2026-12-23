@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uherce-45",
+ "url": "https://www.portafontium.eu/register/soap-pn/uherce-45",
+ "signature": "Úherce 45",
+ "parish": "Úherce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Líně"
+ ],
+ "place_codes": {
+  "Líně": 83852
+ },
+ "records": {
+  "O": "1916–1919"
+ },
+ "scans": 162,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1916,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1918,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1919,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1919,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1919,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1919,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1919,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1919,
+   "months": "X–XI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-18",
+ "signature": "Rokycany 18",
+ "parish": "Rokycany",
+ "district": "Rokycany",
+ "places": [
+  "Rokycany"
+ ],
+ "place_codes": {},
+ "records": {
+  "O": "1736–1770",
+  "iO": "1736–1770"
+ },
+ "scans": 103,
+ "language": "čeština, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 2,
+   "type": "title",
+   "year": 1736,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1736,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1737,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1738,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1738,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1765,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1766,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "iO",
+   "year": 1736,
+   "year_to": 1763,
+   "letters": "C",
+   "note": "rejstřík ženichů",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "iO",
+   "year": 1735,
+   "year_to": 1769,
+   "letters": "C–D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "iO",
+   "year": 1736,
+   "year_to": 1769,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "iO",
+   "year": 1743,
+   "year_to": 1768,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "iO",
+   "year": 1736,
+   "year_to": 1765,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "iO",
+   "year": 1737,
+   "year_to": 1747,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "iO",
+   "year": 1749,
+   "year_to": 1770,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "iO",
+   "year": 1741,
+   "year_to": 1770,
+   "letters": "I–J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "iO",
+   "year": 1737,
+   "year_to": 1746,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "iO",
+   "year": 1737,
+   "year_to": 1770,
+   "letters": "K–L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "iO",
+   "year": 1736,
+   "year_to": 1769,
+   "letters": "L–M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "iO",
+   "year": 1741,
+   "year_to": 1770,
+   "letters": "M–N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "iO",
+   "year": 1737,
+   "year_to": 1758,
+   "letters": "O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "iO",
+   "year": 1745,
+   "year_to": 1770,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "iO",
+   "year": 1759,
+   "year_to": 1770,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "iO",
+   "year": 1738,
+   "year_to": 1769,
+   "letters": "W–Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Zápisy z města i okolních vsí dohromady, ves je na okraji.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

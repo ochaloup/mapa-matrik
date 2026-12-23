@@ -1,0 +1,171 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mesno-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/mesno-04",
+ "signature": "Mešno 04",
+ "parish": "Mešno",
+ "district": "Rokycany",
+ "places": [
+  "Nevid"
+ ],
+ "place_codes": {
+  "Nevid": 104329
+ },
+ "records": {
+  "Z": "1831–1844"
+ },
+ "scans": 116,
+ "language": "latina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1796,
+   "months": "IX–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1797,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1798,
+   "months": "I–VII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1798,
+   "months": "VIII–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1799,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1800,
+   "months": "I–XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1803,
+   "months": "XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1804,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1805,
+   "months": "I–XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1808,
+   "months": "VII–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1809,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1810,
+   "months": "I–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1831,
+   "months": "XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1832,
+   "months": "I–XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1833,
+   "months": "II–VII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1842,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1843,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1844,
+   "months": "I",
+   "place": "Nevid",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

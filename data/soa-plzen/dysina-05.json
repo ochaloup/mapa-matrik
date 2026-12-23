@@ -7,9 +7,50 @@
  "signature": "Dýšina 05, Matrika narozených Index narozených",
  "parish": "Dýšina",
  "records": {
-  "N": "1812–1822"
+  "N": "1809–1823",
+  "iN": "1809–1823"
  },
  "points": [
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1811,
+   "months": "III–V",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1811,
+   "months": "V–VIII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1815,
+   "months": "XI–XII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1816,
+   "months": "I",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1816,
+   "months": "I–II",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
   {
    "scan": 184,
    "type": "N",
@@ -25,20 +66,137 @@
    "by": "pe-pan"
   },
   {
+   "scan": 301,
+   "type": "N",
+   "year": 1810,
+   "months": "XI",
+   "place": "Kyšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 301,
+   "type": "N",
+   "year": 1811,
+   "months": "I–IV",
+   "place": "Kyšice",
+   "by": "ochaloup"
+  },
+  {
    "scan": 366,
    "type": "N",
    "year": 1812,
    "months": "V",
    "by": "pe-pan"
+  },
+  {
+   "scan": 391,
+   "type": "iN",
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 393,
+   "type": "iN",
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 394,
+   "type": "iN",
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 395,
+   "type": "iN",
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 397,
+   "type": "iN",
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 399,
+   "type": "iN",
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 401,
+   "type": "iN",
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 413,
+   "type": "iN",
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 415,
+   "type": "iN",
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 416,
+   "type": "iN",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 417,
+   "type": "iN",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 419,
+   "type": "iN",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 421,
+   "type": "iN",
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 423,
+   "type": "iN",
+   "letters": "U",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "district": "Plzeň-město",
+ "language": "čeština",
+ "order": "chronological",
+ "places": [
+  "Chrást",
+  "Kyšice"
+ ],
+ "scans": 428
 }

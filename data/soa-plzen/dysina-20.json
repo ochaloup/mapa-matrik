@@ -1,0 +1,186 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-20",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-20",
+ "signature": "Dýšina 20",
+ "parish": "Dýšina",
+ "district": "Plzeň-město",
+ "places": [
+  "Dýšina"
+ ],
+ "place_codes": {
+  "Dýšina": 34282
+ },
+ "records": {
+  "iN": "1868–1880"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1869,
+   "year_to": 1880,
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1875,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1876,
+   "year_to": 1880,
+   "letters": "B",
+   "note": "začátek přibližně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1876,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1874,
+   "year_to": 1880,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1879,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1880,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1879,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1879,
+   "year_to": 1880,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1874,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "year": 1875,
+   "year_to": 1880,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "iN",
+   "year": 1875,
+   "year_to": 1876,
+   "letters": "O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1880,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1880,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1870,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "year": 1870,
+   "year_to": 1872,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1873,
+   "year_to": 1877,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "year": 1877,
+   "year_to": 1880,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1880,
+   "letters": "T",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík narozených ke knize Dýšina 16, společný pro celou farnost.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uherce-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/uherce-14",
+ "signature": "Úherce 14",
+ "parish": "Úherce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Líně"
+ ],
+ "place_codes": {
+  "Líně": 83852
+ },
+ "records": {
+  "N": "1855–1860"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1856,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1855,
+   "months": "XII",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1856,
+   "months": "I–VI",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1856,
+   "months": "VI–XI",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1856,
+   "months": "XII",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1857,
+   "months": "I–II",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1857,
+   "months": "IV–V",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1857,
+   "months": "V–X",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1858,
+   "months": "III–IV",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1858,
+   "months": "V–IX",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1858,
+   "months": "IX–XII",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1859,
+   "months": "I–V",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1859,
+   "months": "VI–XI",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1859,
+   "months": "XII",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1860,
+   "months": "I–II",
+   "place": "Líně",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Podle titulního listu obsahuje kniha oddíl Líně a oddíl Červený Újezd (fol. 27–59).",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

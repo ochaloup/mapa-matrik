@@ -1,0 +1,177 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "malesice-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/malesice-12",
+ "signature": "Malesice 12",
+ "parish": "Malesice",
+ "district": "Plzeň-město",
+ "places": [
+  "Malesice"
+ ],
+ "place_codes": {
+  "Malesice": 90824
+ },
+ "records": {
+  "O": "1815–1844"
+ },
+ "scans": 374,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1815,
+   "months": "VII–VIII",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1816,
+   "months": "I",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1816,
+   "months": "X–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1817,
+   "months": "I",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1817,
+   "months": "II",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1818,
+   "months": "VI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1819,
+   "months": "II–X",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1820,
+   "months": "II–V",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1820,
+   "months": "VI–VII",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1820,
+   "months": "X",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1822,
+   "months": "VII",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1822,
+   "months": "VII–IX",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1823,
+   "months": "VI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1824,
+   "months": "III–V",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1825,
+   "months": "I",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1827,
+   "months": "XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1828,
+   "months": "II",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1844,
+   "months": "I–II",
+   "place": "Malesice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

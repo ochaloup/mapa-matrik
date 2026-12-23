@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-15",
+ "signature": "Dýšina 15",
+ "parish": "Dýšina",
+ "district": "Plzeň-město",
+ "places": [
+  "Dýšina"
+ ],
+ "place_codes": {
+  "Dýšina": 34282
+ },
+ "records": {
+  "iN": "1843–1855"
+ },
+ "scans": 35,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1843,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1843,
+   "year_to": 1852,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1843,
+   "year_to": 1855,
+   "letters": "D",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík narozených celé farnosti.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

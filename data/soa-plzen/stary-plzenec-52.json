@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-52",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-52",
+ "signature": "Starý Plzenec 52",
+ "parish": "Starý Plzenec",
+ "district": "Plzeň-město",
+ "places": [
+  "Mokrouše"
+ ],
+ "place_codes": {
+  "Mokrouše": 172090
+ },
+ "records": {
+  "Z": "1855–1856"
+ },
+ "scans": 88,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1855,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1856,
+   "months": "III–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo levé strany = 2 × snímek − 4.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

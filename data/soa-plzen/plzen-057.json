@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-057",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-057",
+ "signature": "Plzeň 057",
+ "parish": "Plzeň",
+ "district": "Plzeň-město",
+ "places": [
+  "Plzeň"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1871"
+ },
+ "scans": 405,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 308,
+   "type": "N",
+   "year": 1871,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1871,
+   "months": "XII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo snímku = folio + 9.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -30,15 +30,185 @@
    "year": 1810,
    "months": "X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1809,
+   "months": "I–III",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1809,
+   "months": "III–IV",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1809,
+   "months": "VI–VIII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1809,
+   "months": "VIII–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1810,
+   "months": "XII",
+   "place": "Kamenný Újezd",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1807,
+   "months": "II–X",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1808,
+   "months": "III",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1808,
+   "months": "IV–XI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1809,
+   "months": "I–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1809,
+   "months": "XI–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1810,
+   "months": "IV–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1808,
+   "months": "II–III",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1808,
+   "months": "IV–VI",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1808,
+   "months": "VI–VIII",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1809,
+   "months": "I–II",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1809,
+   "months": "II–IX",
+   "place": "Raková",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1808,
+   "months": "II–VIII",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1809,
+   "months": "V–VII",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1810,
+   "months": "VIII–XI",
+   "place": "Klabava",
+   "note": "konec oddílu",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Každá ves má vlastní oddíl: Kamenný Újezd do snímku 119, Kocanda na snímcích 120–123, Raková od snímku 126.",
+  "Mezi oddíly jsou vynechaná čísla stran: snímek 119 má stranu 137, snímek 120 stranu 144, snímek 123 stranu 147, snímek 126 stranu 155."
+ ],
+ "district": "Rokycany",
+ "language": "latina",
+ "order": "by_village",
+ "places": [
+  "Kamenný Újezd",
+  "Klabava",
+  "Kocanda",
+  "Raková"
+ ],
+ "scans": 172
 }

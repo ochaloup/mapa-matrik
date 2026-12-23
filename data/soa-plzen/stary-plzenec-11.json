@@ -1,0 +1,202 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-11",
+ "signature": "Starý Plzenec 11",
+ "parish": "Starý Plzenec",
+ "district": "Plzeň-město",
+ "places": [
+  "Mokrouše"
+ ],
+ "place_codes": {
+  "Mokrouše": 172090
+ },
+ "records": {
+  "N": "1813–1867"
+ },
+ "scans": 90,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1815,
+   "months": "V–X",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1816,
+   "months": "I–IV",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1816,
+   "months": "V–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1817,
+   "months": "I–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1817,
+   "months": "XI–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1818,
+   "months": "I–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1819,
+   "months": "I",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1819,
+   "months": "II–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1820,
+   "months": "I",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1820,
+   "months": "II–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1820,
+   "months": "XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1821,
+   "months": "I–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1822,
+   "months": "I–X",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1822,
+   "months": "XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1823,
+   "months": "II–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1824,
+   "months": "I",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1824,
+   "months": "I–X",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1824,
+   "months": "XI–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1825,
+   "months": "I–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1825,
+   "months": "XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1826,
+   "months": "II–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rozsah let je z titulu knihy, přečtené jsou snímky 5–15.",
+  "Snímek 5 má strany 8 a 9, snímek 15 strany 28 a 29."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uherce-40",
+ "url": "https://www.portafontium.eu/register/soap-pn/uherce-40",
+ "signature": "Úherce 40",
+ "parish": "Úherce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Červený Újezd",
+  "Kamenný Újezd",
+  "Líně",
+  "Zbůch"
+ ],
+ "place_codes": {
+  "Červený Újezd": 191931,
+  "Kamenný Újezd": 108472,
+  "Líně": 83852,
+  "Zbůch": 191957
+ },
+ "records": {
+  "O": "1894–1903"
+ },
+ "scans": 271,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1894,
+   "months": "II–IV",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1894,
+   "months": "VIII–IX",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1894,
+   "months": "IX–XI",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1895,
+   "months": "II–X",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1895,
+   "months": "XI–XII",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1896,
+   "months": "I–II",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1896,
+   "months": "V",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1897,
+   "months": "I–II",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1897,
+   "months": "II–V",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1897,
+   "months": "X–XII",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1898,
+   "months": "I",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1898,
+   "months": "II",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1898,
+   "months": "V–VII",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1901,
+   "months": "II–IV",
+   "place": "Líně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1903,
+   "months": "VIII–X",
+   "place": "Líně",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je psaná po vsích.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

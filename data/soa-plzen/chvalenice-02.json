@@ -41,6 +41,14 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 10,
+   "type": "iN",
+   "year": 1753,
+   "year_to": 1779,
+   "letters": "Č",
+   "by": "ochaloup"
+  },
+  {
    "scan": 14,
    "type": "iN",
    "year": 1780,
@@ -66,6 +74,102 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 20,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1760,
+   "letters": "G",
+   "note": "jsou tu i jména dnes psaná na J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1781,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1750,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "year": 1750,
+   "year_to": 1803,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1804,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1748,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "year": 1749,
+   "year_to": 1796,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "iN",
+   "year": 1797,
+   "year_to": 1804,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1739,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1739,
+   "year_to": 1754,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "year": 1755,
+   "year_to": 1774,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1801,
+   "year_to": 1804,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
    "scan": 47,
    "type": "iN",
    "year": 1739,
@@ -73,6 +177,22 @@
    "letters": "P",
    "note": "sn. 50 = P 1789–1805; sloupce kniha, list, jméno, ves, rok, den",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1789,
+   "year_to": 1804,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1735,
+   "letters": "S",
+   "by": "ochaloup"
   },
   {
    "scan": 58,
@@ -92,6 +212,14 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-19"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "language": "čeština",
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
  ]
 }

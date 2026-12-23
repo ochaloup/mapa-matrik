@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mesno-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/mesno-08",
+ "signature": "Mešno 08",
+ "parish": "Mešno",
+ "district": "Rokycany",
+ "places": [
+  "Mešno",
+  "Kakejcov",
+  "Kornatice",
+  "Nevid",
+  "Příkosice"
+ ],
+ "place_codes": {
+  "Mešno": 93521,
+  "Kakejcov": 93505,
+  "Kornatice": 93513,
+  "Nevid": 104329,
+  "Příkosice": 136018
+ },
+ "records": {
+  "O": "1786–1850"
+ },
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1800,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1808,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1817,
+   "months": "IX–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1818,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1819,
+   "months": "I–VII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1830,
+   "months": "X–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1831,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1832,
+   "months": "I–XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1840,
+   "months": "V–X",
+   "place": "Nevid",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je psaná po vsích.",
+  "Oddíl Nevid jsou strany 151–213.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

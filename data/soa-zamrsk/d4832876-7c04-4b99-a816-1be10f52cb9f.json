@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d4832876-7c04-4b99-a816-1be10f52cb9f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d4832876-7c04-4b99-a816-1be10f52cb9f",
+ "signature": "1765",
+ "parish": "Choltice",
+ "district": "Pardubice",
+ "places": [
+  "Choltice",
+  "Štěpánov"
+ ],
+ "place_codes": {
+  "Choltice": 52361,
+  "Štěpánov": 163406
+ },
+ "records": {
+  "O": "1801–1829"
+ },
+ "scans": 40,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1802,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1802,
+   "months": "I–XII",
+   "place": "Choltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1803,
+   "months": "I–XII",
+   "place": "Choltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1804,
+   "months": "I–IV",
+   "place": "Choltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1804,
+   "months": "V–XI",
+   "place": "Choltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1805,
+   "months": "II–X",
+   "place": "Choltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1806,
+   "months": "V–VIII",
+   "place": "Choltice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Číslo strany vpravo = 2 × snímek − 7.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

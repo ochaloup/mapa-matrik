@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be980ee2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be980ee2-f13c-102f-8255-0050568c0263",
+ "signature": "Č IV 2",
+ "parish": "Drahanovice",
+ "district": "Olomouc",
+ "places": [
+  "Drahanovice",
+  "Kníničky",
+  "Lhota pod Kosířem",
+  "Ludéřov",
+  "Střížov"
+ ],
+ "place_codes": {
+  "Drahanovice": 31470,
+  "Kníničky": 31488,
+  "Lhota pod Kosířem": 31496,
+  "Ludéřov": 31500,
+  "Střížov": 31518
+ },
+ "records": {
+  "N": "1756–1785",
+  "O": "1756–1785",
+  "Z": "1756–1785"
+ },
+ "scans": 168,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1765,
+   "note": "začátek roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1766,
+   "note": "začátek roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1767,
+   "note": "začátek roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1768,
+   "note": "konec roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1769,
+   "note": "začátek roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1769,
+   "months": "IV–VII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

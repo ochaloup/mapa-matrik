@@ -1,0 +1,259 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83c4e6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83c4e6-f13c-102f-8255-0050568c0263",
+ "signature": "Bi IX 10",
+ "parish": "Plesná",
+ "district": "Ostrava-město",
+ "places": [
+  "Plesná",
+  "Děhylov",
+  "Dobroslavice",
+  "Jilešovice",
+  "Martinov",
+  "Pustkovec"
+ ],
+ "place_codes": {
+  "Plesná": 414093,
+  "Martinov": 115371,
+  "Pustkovec": 115304
+ },
+ "records": {
+  "N": "1871–1900"
+ },
+ "scans": 300,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1881,
+   "months": "VII–XII",
+   "place": "Dobroslavice",
+   "note": "pravou stranu zčásti zakrývá vložený list",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1895,
+   "months": "I–V",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1873,
+   "months": "II–VII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1886,
+   "months": "III–X",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1886,
+   "months": "X–XII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1887,
+   "months": "I–IV",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1887,
+   "months": "IV–X",
+   "place": "Děhylov",
+   "note": "snímek 113 je táž strana s vloženým listem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1887,
+   "months": "XI–XII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1888,
+   "months": "I–II",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1888,
+   "months": "II–X",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1888,
+   "months": "X–XII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1889,
+   "months": "II–III",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1889,
+   "months": "IV–XII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1889,
+   "months": "XII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1890,
+   "months": "I–III",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1890,
+   "months": "III–VIII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1890,
+   "months": "IX–XI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1891,
+   "months": "II–V",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1891,
+   "months": "V–IX",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1891,
+   "months": "IX–XII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1891,
+   "months": "XII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1892,
+   "months": "II",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1892,
+   "months": "IV–VIII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1892,
+   "months": "VIII–XI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1892,
+   "months": "XI–XII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1893,
+   "months": "I–II",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1893,
+   "months": "II–III",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Snímek 113 je táž strana jako 112, s vloženým listem.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

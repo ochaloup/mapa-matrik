@@ -1,0 +1,139 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83c3ec-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83c3ec-f13c-102f-8255-0050568c0263",
+ "signature": "Bi IX 8",
+ "parish": "Plesná",
+ "district": "Ostrava-město",
+ "places": [
+  "Plesná",
+  "Děhylov",
+  "Dobroslavice",
+  "Jilešovice",
+  "Martinov",
+  "Pustkovec"
+ ],
+ "place_codes": {
+  "Plesná": 414093,
+  "Martinov": 115371,
+  "Pustkovec": 115304
+ },
+ "records": {
+  "iN": "1830–1870",
+  "iO": "1830–1890",
+  "iZ": "1830–1863"
+ },
+ "scans": 170,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1830,
+   "year_to": 1866,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1830,
+   "year_to": 1870,
+   "letters": "O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1831,
+   "year_to": 1870,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "iO",
+   "year": 1831,
+   "year_to": 1889,
+   "letters": "I–K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "iO",
+   "year": 1833,
+   "year_to": 1890,
+   "letters": "O–P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "iO",
+   "year": 1831,
+   "year_to": 1890,
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "iZ",
+   "year": 1830,
+   "year_to": 1863,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "iZ",
+   "year": 1830,
+   "year_to": 1863,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "iZ",
+   "year": 1831,
+   "year_to": 1863,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "iZ",
+   "year": 1831,
+   "year_to": 1863,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "iZ",
+   "year": 1832,
+   "year_to": 1857,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "iZ",
+   "year": 1830,
+   "year_to": 1863,
+   "letters": "N",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Společný rejstřík fary od roku 1830, u jména je obec. Roky v records jsou jen podle přečtených snímků.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

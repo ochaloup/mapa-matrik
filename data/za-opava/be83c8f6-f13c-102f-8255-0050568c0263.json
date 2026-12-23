@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83c8f6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83c8f6-f13c-102f-8255-0050568c0263",
+ "signature": "Bi X 5",
+ "parish": "Polanka nad Odrou",
+ "district": "Ostrava-město",
+ "places": [
+  "Polanka nad Odrou"
+ ],
+ "place_codes": {
+  "Polanka nad Odrou": 414204
+ },
+ "records": {
+  "O": "1859–1879"
+ },
+ "scans": 113,
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1859,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1860,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1860,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1861,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1864,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1866,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1868,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1870,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

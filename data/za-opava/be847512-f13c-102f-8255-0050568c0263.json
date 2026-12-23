@@ -1,0 +1,137 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be847512-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be847512-f13c-102f-8255-0050568c0263",
+ "signature": "Hr V 1",
+ "parish": "Pustá Polom",
+ "district": "Opava",
+ "places": [
+  "Pustá Polom",
+  "Budišovice",
+  "Hlubočec",
+  "Horní Lhota",
+  "Jakubčovice",
+  "Kyjovice",
+  "Podvihov",
+  "Těškovice"
+ ],
+ "place_codes": {
+  "Pustá Polom": 136832,
+  "Budišovice": 15555,
+  "Hlubočec": 39501,
+  "Jakubčovice": 56499,
+  "Kyjovice": 78565,
+  "Podvihov": 124630,
+  "Těškovice": 166782
+ },
+ "records": {
+  "N": "1713–1779"
+ },
+ "scans": 197,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1714,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1715,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1717,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1740,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1744,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1765,
+   "note": "začátek roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1766,
+   "note": "začátek roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1766,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1770,
+   "note": "začátek roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1775,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1777,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1778,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1779,
+   "months": "II–IV",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

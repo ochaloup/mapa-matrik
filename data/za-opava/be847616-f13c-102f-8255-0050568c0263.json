@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be847616-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be847616-f13c-102f-8255-0050568c0263",
+ "signature": "Hr V 3",
+ "parish": "Pustá Polom",
+ "district": "Opava",
+ "places": [
+  "Pustá Polom",
+  "Budišovice",
+  "Hlubočec",
+  "Jakubčovice",
+  "Kyjovice",
+  "Podvihov",
+  "Těškovice"
+ ],
+ "place_codes": {
+  "Pustá Polom": 136832,
+  "Budišovice": 15555,
+  "Hlubočec": 39501,
+  "Jakubčovice": 56499,
+  "Kyjovice": 78565,
+  "Podvihov": 124630,
+  "Těškovice": 166782
+ },
+ "records": {
+  "O": "1690–1794"
+ },
+ "scans": 128,
+ "language": "latina, němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1704,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1709,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1736,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1765,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1781,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1783,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1784,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1784,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1785,
+   "months": "I",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1788,
+   "months": "IX",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Do roku 1783 celá fara po letech, od roku 1784 po obcích.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

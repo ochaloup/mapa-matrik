@@ -15,12 +15,61 @@
    "type": "N",
    "year": 1862,
    "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1863,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1863,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1864,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1864,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1864,
+   "months": "VIII",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Přerov",
+ "language": "němčina",
+ "order": "chronological",
+ "places": [
+  "Přerov"
+ ],
+ "scans": 339,
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

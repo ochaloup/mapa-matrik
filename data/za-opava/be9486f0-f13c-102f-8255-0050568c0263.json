@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9486f0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be9486f0-f13c-102f-8255-0050568c0263",
+ "signature": "Př I 33",
+ "parish": "Přerov",
+ "district": "Přerov",
+ "places": [
+  "Přerov",
+  "Bochoř",
+  "Kozlovice",
+  "Újezdec",
+  "Želatovice"
+ ],
+ "place_codes": {
+  "Bochoř": 6726,
+  "Želatovice": 195804
+ },
+ "records": {
+  "iN": "1673–1786"
+ },
+ "scans": 159,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 66,
+   "type": "iN",
+   "year": 1731,
+   "year_to": 1738,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "year": 1754,
+   "year_to": 1759,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1770,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "iN",
+   "year": 1776,
+   "year_to": 1780,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "iN",
+   "year": 1780,
+   "year_to": 1781,
+   "letters": "K",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík po písmenech, uvnitř písmene po letech.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

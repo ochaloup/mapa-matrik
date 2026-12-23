@@ -1,0 +1,174 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83c216-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83c216-f13c-102f-8255-0050568c0263",
+ "signature": "Bi IX 5",
+ "parish": "Plesná",
+ "district": "Ostrava-město",
+ "places": [
+  "Plesná",
+  "Děhylov",
+  "Dobroslavice",
+  "Jilešovice",
+  "Martinov",
+  "Pustkovec"
+ ],
+ "place_codes": {
+  "Plesná": 414093,
+  "Martinov": 115371,
+  "Pustkovec": 115304
+ },
+ "records": {
+  "Z": "1780–1829"
+ },
+ "scans": 150,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1781,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1788,
+   "months": "XI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1790,
+   "months": "II",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1791,
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1798,
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1800,
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1804,
+   "months": "III",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1807,
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1808,
+   "months": "II",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1809,
+   "months": "III",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1811,
+   "months": "IV",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1814,
+   "months": "I",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1816,
+   "months": "XII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1819,
+   "months": "VI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1784,
+   "place": "Martinov",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "place": "Martinov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1814,
+   "months": "III",
+   "place": "Martinov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Na začátku společný oddíl od září 1780, potom po obcích.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

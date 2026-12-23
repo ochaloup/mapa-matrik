@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be970600-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be970600-f13c-102f-8255-0050568c0263",
+ "signature": "Č IV 4",
+ "parish": "Drahanovice",
+ "district": "Olomouc",
+ "places": [
+  "Drahanovice",
+  "Kníničky",
+  "Lhota pod Kosířem",
+  "Ludéřov",
+  "Střížov"
+ ],
+ "place_codes": {
+  "Drahanovice": 31470,
+  "Kníničky": 31488,
+  "Lhota pod Kosířem": 31496,
+  "Ludéřov": 31500,
+  "Střížov": 31518
+ },
+ "records": {
+  "N": "1789–1809"
+ },
+ "scans": 104,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1798,
+   "year_to": 1799,
+   "place": "Střížov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1799,
+   "year_to": 1800,
+   "place": "Střížov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1804,
+   "year_to": 1805,
+   "place": "Střížov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1807,
+   "place": "Střížov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Ludéřov končí na sn. 88, Střížov je od sn. 89 do konce. Číslo levé strany = 2 × snímek + 12.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

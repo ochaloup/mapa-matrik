@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be987d0a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be987d0a-f13c-102f-8255-0050568c0263",
+ "signature": "Př I 48",
+ "parish": "Přerov",
+ "district": "Přerov",
+ "places": [
+  "Přerov",
+  "Bochoř",
+  "Kozlovice",
+  "Újezdec",
+  "Želatovice"
+ ],
+ "place_codes": {
+  "Bochoř": 6726,
+  "Želatovice": 195804
+ },
+ "records": {
+  "iZ": "1829–1921"
+ },
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 60,
+   "type": "iZ",
+   "year": 1866,
+   "year_to": 1873,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "iZ",
+   "year": 1920,
+   "year_to": 1921,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "iZ",
+   "year": 1828,
+   "year_to": 1834,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "iZ",
+   "year": 1854,
+   "year_to": 1861,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "iZ",
+   "year": 1869,
+   "year_to": 1873,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "iZ",
+   "year": 1873,
+   "year_to": 1877,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "iZ",
+   "year": 1877,
+   "year_to": 1881,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "iZ",
+   "year": 1881,
+   "year_to": 1887,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "iZ",
+   "year": 1887,
+   "year_to": 1892,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "iZ",
+   "year": 1892,
+   "year_to": 1895,
+   "letters": "K",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík po písmenech, uvnitř písmene po letech. Roky v records jsou jen podle přečtených snímků.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

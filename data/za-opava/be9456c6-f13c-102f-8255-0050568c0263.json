@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9456c6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be9456c6-f13c-102f-8255-0050568c0263",
+ "signature": "Př XII 2",
+ "parish": "Předmostí",
+ "district": "Přerov",
+ "places": [
+  "Předmostí"
+ ],
+ "place_codes": {},
+ "records": {
+  "O": "1720–1765",
+  "N": "1720–1765"
+ },
+ "scans": 516,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1735,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1720,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 357,
+   "type": "O",
+   "year": 1757,
+   "months": "XI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků.",
+  "Sňatky začínají na snímku 259 (jeden snímek = jedna strana)."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

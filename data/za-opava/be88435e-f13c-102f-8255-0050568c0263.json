@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88435e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be88435e-f13c-102f-8255-0050568c0263",
+ "signature": "H I 6",
+ "parish": "Hlučín",
+ "district": "Opava",
+ "places": [
+  "Hlučín"
+ ],
+ "place_codes": {
+  "Hlučín": 413887
+ },
+ "records": {
+  "N": "1716–1764"
+ },
+ "scans": 345,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1717,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1721,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1731,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1733,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1735,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1736,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1739,
+   "note": "začátek roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1739,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1740,
+   "note": "začátek roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1740,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1741,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1741,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1748,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1752,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 266,
+   "type": "N",
+   "year": 1757,
+   "months": "VI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha má nadpisy roků, asi 7,5 snímku na rok.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

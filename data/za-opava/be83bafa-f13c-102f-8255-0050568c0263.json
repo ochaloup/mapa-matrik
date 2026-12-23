@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83bafa-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83bafa-f13c-102f-8255-0050568c0263",
+ "signature": "Bi VIII 1",
+ "parish": "Janovice",
+ "district": "Ostrava-město",
+ "places": [
+  "Janovice",
+  "Olbramice"
+ ],
+ "place_codes": {
+  "Janovice": 109789,
+  "Olbramice": 109801
+ },
+ "records": {
+  "N": "1784–1831"
+ },
+ "scans": 58,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Na konci je rejstřík po písmenech (O a P sn. 55, T až W sn. 57).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -22,10 +22,115 @@
    "by": "atomioweb"
   },
   {
+   "scan": 32,
+   "type": "O",
+   "year": 1891,
+   "months": "IV–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1891,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1892,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1892,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1893,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1893,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1897,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1870,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
    "scan": 119,
    "type": "N",
    "year": 1884,
    "by": "atomioweb"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1884,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1899,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1903,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1907,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1879,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1880,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1881,
+   "months": "III–V",
+   "by": "ochaloup"
   },
   {
    "scan": 228,
@@ -38,12 +143,31 @@
    "type": "Z",
    "year": 1894,
    "by": "atomioweb"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1900,
+   "months": "III–V",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "atomioweb",
    "date": "2026-12-21"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Olomouc",
+ "language": "čeština",
+ "order": "mixed",
+ "scans": 272,
+ "notes": [
+  "Pořadí oddílů: sňatky, křty, úmrtí.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

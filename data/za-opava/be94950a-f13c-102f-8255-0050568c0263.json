@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94950a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be94950a-f13c-102f-8255-0050568c0263",
+ "signature": "Př I 4",
+ "parish": "Přerov",
+ "district": "Přerov",
+ "places": [
+  "Přerov"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1718–1745"
+ },
+ "scans": 126,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1737,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1739,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

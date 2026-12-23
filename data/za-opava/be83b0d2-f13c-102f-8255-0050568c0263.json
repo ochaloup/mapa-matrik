@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83b0d2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83b0d2-f13c-102f-8255-0050568c0263",
+ "signature": "Bi VI 17",
+ "parish": "Klimkovice",
+ "district": "Ostrava-město",
+ "places": [
+  "Hýlov"
+ ],
+ "place_codes": {
+  "Hýlov": 66290
+ },
+ "records": {
+  "O": "1789–1863"
+ },
+ "scans": 20,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1804,
+   "year_to": 1815,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1816,
+   "year_to": 1826,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1828,
+   "year_to": 1832,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1833,
+   "year_to": 1836,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1836,
+   "year_to": 1841,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1857,
+   "year_to": 1858,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

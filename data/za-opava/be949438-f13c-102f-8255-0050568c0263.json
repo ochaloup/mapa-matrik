@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be949438-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be949438-f13c-102f-8255-0050568c0263",
+ "signature": "Př I 5",
+ "parish": "Přerov",
+ "district": "Přerov",
+ "places": [
+  "Přerov",
+  "Bochoř",
+  "Kozlovice",
+  "Újezdec",
+  "Želatovice"
+ ],
+ "place_codes": {
+  "Bochoř": 6726,
+  "Želatovice": 195804
+ },
+ "records": {
+  "N": "1746–1786"
+ },
+ "scans": 317,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1760,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1766,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1771,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1772,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1773,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1776,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1780,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1780,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1783,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1784,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo strany = snímek + 98.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83c7a2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83c7a2-f13c-102f-8255-0050568c0263",
+ "signature": "Bi X 2",
+ "parish": "Polanka nad Odrou",
+ "district": "Ostrava-město",
+ "places": [
+  "Polanka nad Odrou"
+ ],
+ "place_codes": {
+  "Polanka nad Odrou": 414204
+ },
+ "records": {
+  "N": "1838–1864"
+ },
+ "scans": 240,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1840,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1841,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

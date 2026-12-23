@@ -11,10 +11,52 @@
  },
  "points": [
   {
+   "scan": 87,
+   "type": "O",
+   "year": 1859,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1859,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1859,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1860,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1861,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
    "scan": 106,
    "type": "O",
    "year": 1861,
    "by": "schranka"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1864,
+   "months": "VIII–IX",
+   "by": "ochaloup"
   },
   {
    "scan": 141,
@@ -27,6 +69,20 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Přerov",
+ "language": "němčina",
+ "order": "chronological",
+ "places": [
+  "Přerov"
+ ],
+ "scans": 230,
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

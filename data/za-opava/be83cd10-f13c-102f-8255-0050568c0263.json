@@ -1,0 +1,626 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83cd10-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83cd10-f13c-102f-8255-0050568c0263",
+ "signature": "Bi XI 4",
+ "parish": "Poruba",
+ "district": "Ostrava-město",
+ "places": [
+  "Poruba",
+  "Martinov",
+  "Pustkovec",
+  "Svinov",
+  "Třebovice",
+  "Vřesina"
+ ],
+ "place_codes": {
+  "Poruba": 414085,
+  "Martinov": 115371,
+  "Pustkovec": 115304,
+  "Svinov": 414212,
+  "Třebovice": 115436,
+  "Vřesina": 186686
+ },
+ "records": {
+  "N": "1771–1849",
+  "Z": "1771–1849",
+  "O": "1771–1849"
+ },
+ "scans": 192,
+ "language": "latina, němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1779,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1779,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1780,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1780,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1780,
+   "months": "V–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1780,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1781,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1781,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1782,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1782,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1782,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1784,
+   "months": "VIII–XII",
+   "note": "konec společného oddílu všech vsí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1785,
+   "place": "Třebovice",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1785,
+   "months": "XII",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1786,
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1787,
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1788,
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1790,
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1791,
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1792,
+   "months": "I–X",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1794,
+   "months": "XII",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1795,
+   "months": "II–XII",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1796,
+   "months": "III–XII",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1797,
+   "months": "I–VIII",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1800,
+   "months": "I–X",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1801,
+   "months": "I–X",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1802,
+   "months": "I–IV",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1804,
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1805,
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1806,
+   "months": "I–VIII",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1822,
+   "months": "IV",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1832,
+   "months": "IV",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1843,
+   "months": "I–VII",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1775,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1776,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1776,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1777,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1777,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1778,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1778,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1779,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1780,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1781,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1782,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1782,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1783,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1784,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1784,
+   "months": "I–XI",
+   "note": "konec společného oddílu všech vsí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1788,
+   "months": "IV–VIII",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1797,
+   "months": "I–XI",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1798,
+   "months": "I–II",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1799,
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1800,
+   "months": "II",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1801,
+   "months": "VII–XI",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1802,
+   "months": "I–IX",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1813,
+   "months": "VIII–X",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1814,
+   "months": "XI",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1815,
+   "months": "VI–VIII",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1816,
+   "months": "II–XI",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1817,
+   "months": "II",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1818,
+   "months": "VI–IX",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1818,
+   "months": "X",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1819,
+   "months": "II–XI",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1821,
+   "months": "II–X",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1822,
+   "months": "IX–XI",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1823,
+   "months": "VII–X",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1824,
+   "months": "V–X",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1825,
+   "months": "II–VIII",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1827,
+   "months": "I",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1828,
+   "months": "VI–X",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1829,
+   "months": "II–XI",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1833,
+   "months": "X",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1834,
+   "months": "I",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1835,
+   "months": "I–VII",
+   "place": "Třebovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1781,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1782,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Do roku 1784 celá fara, od roku 1785 jen Třebovice. V knize jsou i rejstříky.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

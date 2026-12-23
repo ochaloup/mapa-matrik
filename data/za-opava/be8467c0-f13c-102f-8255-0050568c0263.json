@@ -1,0 +1,162 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8467c0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be8467c0-f13c-102f-8255-0050568c0263",
+ "signature": "Hr III 4",
+ "parish": "Hrabyně",
+ "district": "Opava",
+ "places": [
+  "Hrabyně",
+  "Josefovice",
+  "Lhota",
+  "Smolkov"
+ ],
+ "place_codes": {
+  "Hrabyně": 46604,
+  "Josefovice": 46612,
+  "Lhota": 80993,
+  "Smolkov": 36501
+ },
+ "records": {
+  "N": "1808–1847"
+ },
+ "scans": 207,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1808,
+   "year_to": 1809,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1809,
+   "months": "III–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1817,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1829,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1822,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1823,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1832,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1833,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1833,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1834,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1834,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1835,
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1836,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1837,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1837,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1838,
+   "months": "II–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1844,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1847,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Roky se v knize vracejí, má tedy víc oddílů, nejspíš po obcích. Obec u bodů není ověřená.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

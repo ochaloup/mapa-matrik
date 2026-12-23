@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9648c8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be9648c8-f13c-102f-8255-0050568c0263",
+ "signature": "Ch II 10",
+ "parish": "Hněvotín",
+ "district": "Olomouc",
+ "places": [
+  "Topolany"
+ ],
+ "place_codes": {
+  "Topolany": 167762
+ },
+ "records": {
+  "N": "1818–1844",
+  "Z": "1818–1844",
+  "O": "1818–1844"
+ },
+ "scans": 104,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1827,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1829,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1838,
+   "year_to": 1839,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1829,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1830,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1830,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1831,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1831,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1833,
+   "months": "VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Sňatky jsou na začátku knihy, potom křty.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

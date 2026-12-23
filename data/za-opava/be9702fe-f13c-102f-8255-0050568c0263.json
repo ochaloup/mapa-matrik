@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9702fe-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be9702fe-f13c-102f-8255-0050568c0263",
+ "signature": "Č IV 10",
+ "parish": "Drahanovice",
+ "district": "Olomouc",
+ "places": [
+  "Drahanovice",
+  "Kníničky",
+  "Lhota pod Kosířem",
+  "Ludéřov",
+  "Střížov"
+ ],
+ "place_codes": {
+  "Drahanovice": 31470,
+  "Kníničky": 31488,
+  "Lhota pod Kosířem": 31496,
+  "Ludéřov": 31500,
+  "Střížov": 31518
+ },
+ "records": {
+  "O": "1789–1809"
+ },
+ "scans": 42,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1792,
+   "place": "Drahanovice",
+   "note": "sn. 4–9 = 1792–1802",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1802,
+   "place": "Drahanovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1790,
+   "months": "IX",
+   "place": "Střížov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1799,
+   "place": "Střížov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

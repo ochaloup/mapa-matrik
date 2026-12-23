@@ -11,10 +11,255 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1789,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1791,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1796,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1801,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1801,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1820,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1827,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1832,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1832,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1833,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1833,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1833,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1833,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1833,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1833,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1834,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1834,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1834,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1834,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1834,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1834,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1834,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1835,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1835,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1835,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1835,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1835,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1835,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1835,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1835,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1835,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1836,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1836,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
    "scan": 166,
    "type": "O",
    "year": 1839,
    "by": "schranka"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1839,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1842,
+   "months": "VI–VII",
+   "by": "ochaloup"
   },
   {
    "scan": 198,
@@ -27,6 +272,20 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Přerov",
+ "language": "němčina",
+ "order": "chronological",
+ "places": [
+  "Přerov"
+ ],
+ "scans": 272,
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

@@ -1,0 +1,175 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8478a0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be8478a0-f13c-102f-8255-0050568c0263",
+ "signature": "Hr V 8",
+ "parish": "Pustá Polom",
+ "district": "Opava",
+ "places": [
+  "Pustá Polom",
+  "Budišovice",
+  "Hlubočec",
+  "Kyjovice",
+  "Podvihov",
+  "Těškovice"
+ ],
+ "place_codes": {
+  "Pustá Polom": 136832,
+  "Budišovice": 15555,
+  "Hlubočec": 39501,
+  "Kyjovice": 78565,
+  "Podvihov": 124630,
+  "Těškovice": 166782
+ },
+ "records": {
+  "Z": "1795–1864"
+ },
+ "scans": 306,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1800,
+   "place": "Kyjovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1801,
+   "place": "Kyjovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1795,
+   "place": "Podvihov",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1796,
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1797,
+   "months": "I",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1797,
+   "months": "II–XII",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1798,
+   "months": "I–XII",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1799,
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1800,
+   "months": "I–VIII",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1801,
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1802,
+   "months": "V",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1813,
+   "months": "X",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1815,
+   "months": "II",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1816,
+   "months": "II",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1818,
+   "months": "II",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1822,
+   "months": "I",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1830,
+   "months": "II",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Pustá Polom sn. 1–79, Kyjovice od 80, Těškovice 131–180, Hlubočec od 181, Podvihov od 236, Budišovice do 305. Každý oddíl má na konci rejstřík.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -15,12 +15,33 @@
    "type": "O",
    "year": 1891,
    "by": "schranka"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1896,
+   "months": "VIII–IX",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Přerov",
+ "language": "němčina",
+ "order": "chronological",
+ "places": [
+  "Přerov"
+ ],
+ "scans": 390,
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

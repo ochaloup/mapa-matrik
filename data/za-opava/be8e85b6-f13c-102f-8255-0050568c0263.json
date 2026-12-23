@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8e85b6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be8e85b6-f13c-102f-8255-0050568c0263",
+ "signature": "Bi X 9",
+ "parish": "Polanka nad Odrou",
+ "district": "Ostrava-město",
+ "places": [
+  "Polanka nad Odrou"
+ ],
+ "place_codes": {
+  "Polanka nad Odrou": 414204
+ },
+ "records": {
+  "O": "1880–1911"
+ },
+ "scans": 261,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1896,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1899,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1900,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1900,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1900,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1900,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1900,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1900,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1900,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1901,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1901,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1904,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1906,
+   "months": "VI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

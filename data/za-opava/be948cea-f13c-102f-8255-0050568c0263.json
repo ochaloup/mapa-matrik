@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be948cea-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be948cea-f13c-102f-8255-0050568c0263",
+ "signature": "Př I 20",
+ "parish": "Přerov",
+ "district": "Přerov",
+ "places": [
+  "Přerov",
+  "Bochoř",
+  "Kozlovice",
+  "Újezdec",
+  "Želatovice"
+ ],
+ "place_codes": {
+  "Bochoř": 6726,
+  "Želatovice": 195804
+ },
+ "records": {
+  "O": "1718–1786"
+ },
+ "scans": 166,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1736,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1752,
+   "year_to": 1753,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1758,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1759,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1760,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1772,
+   "months": "VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo levé strany = 2 × snímek − 4.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

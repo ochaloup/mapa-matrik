@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be846860-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be846860-f13c-102f-8255-0050568c0263",
+ "signature": "Hr III 5",
+ "parish": "Hrabyně",
+ "district": "Opava",
+ "places": [
+  "Hrabyně"
+ ],
+ "place_codes": {
+  "Hrabyně": 46604
+ },
+ "records": {
+  "iN": "1808–1847"
+ },
+ "scans": 21,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 2,
+   "type": "iN",
+   "year": 1817,
+   "year_to": 1834,
+   "letters": "B",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků.",
+  "Rejstřík k narozeným celé fary, po písmenech a letech."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

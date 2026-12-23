@@ -1,0 +1,203 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005393980",
+ "url": "https://www.familysearch.org/search/film/005393980",
+ "signature": "FamilySearch DGS 005393980",
+ "parish": "Plesná",
+ "district": "Opava",
+ "places": [
+  "Plesná",
+  "Nová Plesná",
+  "Děhylov",
+  "Dobroslavice",
+  "Martinov",
+  "Pustkovec"
+ ],
+ "place_codes": {
+  "Děhylov": 25411,
+  "Dobroslavice": 27430,
+  "Plesná": 414093,
+  "Martinov": 115371,
+  "Pustkovec": 115304
+ },
+ "records": {
+  "O": "1780–1837"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1780,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1781,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1781,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1782,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1782,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1783,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1783,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1784,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1787,
+   "place": "Plesná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1805,
+   "year_to": 1809,
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1810,
+   "year_to": 1814,
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1815,
+   "year_to": 1819,
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1824,
+   "year_to": 1825,
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1836,
+   "year_to": 1837,
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1785,
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1792,
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1814,
+   "year_to": 1817,
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1789,
+   "place": "Martinov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1798,
+   "place": "Martinov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1803,
+   "year_to": 1805,
+   "place": "Martinov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1817,
+   "year_to": 1819,
+   "place": "Martinov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (Czech Republic, Church Books).",
+  "Prohlédnuta jen část snímků.",
+  "Sňatky 1780–1784 (snímky 3–6) jsou společné pro celou farnost a latinsky, dále německy po obcích."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

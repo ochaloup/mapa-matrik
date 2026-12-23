@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mesno-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/mesno-06",
+ "signature": "Mešno 06",
+ "parish": "Mešno",
+ "district": "Rokycany",
+ "places": [
+  "Mešno",
+  "Kakejcov",
+  "Kornatice",
+  "Nevid",
+  "Příkosice"
+ ],
+ "place_codes": {
+  "Mešno": 93521,
+  "Kakejcov": 93505,
+  "Kornatice": 93513,
+  "Nevid": 104329,
+  "Příkosice": 136018
+ },
+ "records": {
+  "iO": "1786–1949"
+ },
+ "scans": 41,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1787,
+   "year_to": 1868,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "year": 1787,
+   "year_to": 1824,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "year": 1825,
+   "year_to": 1874,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1882,
+   "year_to": 1938,
+   "letters": "L",
+   "note": "konec přibližně",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík oddaných celé farnosti podle prvního písmene ženicha, dál podle data.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

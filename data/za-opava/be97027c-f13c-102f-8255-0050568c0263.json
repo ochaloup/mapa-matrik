@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be97027c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be97027c-f13c-102f-8255-0050568c0263",
+ "signature": "Č IV 11",
+ "parish": "Drahanovice",
+ "district": "Olomouc",
+ "places": [
+  "Drahanovice",
+  "Kníničky",
+  "Lhota pod Kosířem",
+  "Ludéřov",
+  "Střížov"
+ ],
+ "place_codes": {
+  "Drahanovice": 31470,
+  "Kníničky": 31488,
+  "Lhota pod Kosířem": 31496,
+  "Ludéřov": 31500,
+  "Střížov": 31518
+ },
+ "records": {
+  "O": "1810–1828"
+ },
+ "scans": 53,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1822,
+   "year_to": 1823,
+   "place": "Střížov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

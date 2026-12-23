@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be948948-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be948948-f13c-102f-8255-0050568c0263",
+ "signature": "Př I 28",
+ "parish": "Přerov",
+ "district": "Přerov",
+ "places": [
+  "Přerov"
+ ],
+ "place_codes": {},
+ "records": {
+  "Z": "1787–1834"
+ },
+ "scans": 276,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1794,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1800,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1806,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1809,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1809,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1818,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1825,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1826,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "year": 1827,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1830,
+   "months": "XII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

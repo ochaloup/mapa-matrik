@@ -1,0 +1,153 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0bbc8e56-e15b-47a1-8a2f-62b7113724ac",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0bbc8e56-e15b-47a1-8a2f-62b7113724ac",
+ "signature": "1768",
+ "parish": "Choltice",
+ "district": "Pardubice",
+ "places": [
+  "Choltice",
+  "Štěpánov",
+  "Klenovka",
+  "Valy"
+ ],
+ "place_codes": {
+  "Choltice": 52361,
+  "Štěpánov": 163406,
+  "Klenovka": 66133,
+  "Valy": 176761
+ },
+ "records": {
+  "Z": "1801–1829"
+ },
+ "scans": 65,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1801,
+   "months": "I–XI",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1802,
+   "months": "IV–XI",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1802,
+   "months": "XI",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1803,
+   "months": "I–VII",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1804,
+   "months": "III–XI",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1805,
+   "months": "I",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1805,
+   "months": "II–VII",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1806,
+   "months": "I–VI",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1806,
+   "months": "X–XII",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1807,
+   "months": "I–IV",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1808,
+   "months": "I–XI",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1822,
+   "months": "XII",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1823,
+   "months": "I–X",
+   "place": "Valy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1824,
+   "months": "II–XII",
+   "place": "Valy",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

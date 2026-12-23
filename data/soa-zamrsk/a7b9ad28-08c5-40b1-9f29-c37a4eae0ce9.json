@@ -1,0 +1,229 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a7b9ad28-08c5-40b1-9f29-c37a4eae0ce9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a7b9ad28-08c5-40b1-9f29-c37a4eae0ce9",
+ "signature": "1413",
+ "parish": "Jezbořice",
+ "district": "Pardubice",
+ "places": [
+  "Jezbořice",
+  "Barchov",
+  "Veselí",
+  "Jeníkovice",
+  "Čepí",
+  "Klešice"
+ ],
+ "place_codes": {
+  "Jezbořice": 59374,
+  "Barchov": 906,
+  "Veselí": 180645,
+  "Jeníkovice": 58378,
+  "Čepí": 19585,
+  "Klešice": 66168
+ },
+ "records": {
+  "N": "1796–1844"
+ },
+ "language": "němčina, čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1808,
+   "months": "XII",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1809,
+   "months": "I–VIII",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1809,
+   "months": "VI–XI",
+   "place": "Barchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1810,
+   "months": "II",
+   "place": "Barchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1826,
+   "months": "XII",
+   "place": "Barchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1827,
+   "months": "I–VI",
+   "place": "Barchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1839,
+   "months": "IV–V",
+   "place": "Barchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1819,
+   "months": "XII",
+   "place": "Jeníkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1820,
+   "months": "I–VIII",
+   "place": "Jeníkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1827,
+   "months": "X",
+   "place": "Jeníkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1828,
+   "months": "I–VI",
+   "place": "Jeníkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1802,
+   "months": "II–VIII",
+   "place": "Jeníkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1812,
+   "months": "VI–IX",
+   "place": "Jeníkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1813,
+   "months": "II–V",
+   "place": "Jeníkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1801,
+   "months": "II–VIII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1802,
+   "months": "I–VI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1809,
+   "months": "II–X",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1810,
+   "months": "II–XI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1810,
+   "months": "XII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1811,
+   "months": "II–VIII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1812,
+   "months": "I",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1816,
+   "months": "IX–XII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1817,
+   "months": "I",
+   "place": "Čepí",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Každá ves má vlastní oddíl, Barchov a Veselí mají oddíl společný.",
+  "V oddílu Jeníkovice jsou starší léta (1802, 1812) až za mladšími (1819, 1827).",
+  "Číslo folia = snímek − 3 (od snímku 80 do 200)."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

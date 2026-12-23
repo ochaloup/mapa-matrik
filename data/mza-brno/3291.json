@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3291",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3291",
+ "signature": "430",
+ "parish": "Křtiny",
+ "district": "Blansko",
+ "places": [
+  "Křtiny",
+  "Březina",
+  "Bukovina",
+  "Habrůvka",
+  "Bukovinka",
+  "Proseč"
+ ],
+ "place_codes": {
+  "Křtiny": 76732,
+  "Bukovina": 16071,
+  "Habrůvka": 36455,
+  "Bukovinka": 16110
+ },
+ "records": {
+  "O": "1784–1845"
+ },
+ "scans": 262,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1823,
+   "months": "VIII–X",
+   "place": "Křtiny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1824,
+   "months": "I–III",
+   "place": "Křtiny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1824,
+   "months": "VIII–X",
+   "place": "Křtiny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1828,
+   "months": "II",
+   "place": "Křtiny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1829,
+   "months": "XI",
+   "place": "Křtiny",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Křtiny sn. 1–53, Březina sn. 55–87, Bukovina sn. 88–137, Habrůvka sn. 139–186, Bukovinka sn. 187–224, Proseč sn. 226–261. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

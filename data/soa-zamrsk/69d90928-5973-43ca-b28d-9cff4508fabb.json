@@ -1,0 +1,244 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "69d90928-5973-43ca-b28d-9cff4508fabb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/69d90928-5973-43ca-b28d-9cff4508fabb",
+ "signature": "R 18-14",
+ "parish": "evangelická fara Telecí",
+ "district": "Svitavy",
+ "places": [
+  "Telecí",
+  "Březiny",
+  "Sádek",
+  "Pustá Rybná",
+  "Lačnov"
+ ],
+ "place_codes": {
+  "Telecí": 165701,
+  "Březiny": 14231,
+  "Sádek": 145840,
+  "Pustá Rybná": 136891
+ },
+ "records": {
+  "Z": "1861–1900",
+  "iZ": "1861–1900"
+ },
+ "scans": 347,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1861,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1862,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1865,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1867,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1868,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1868,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1869,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1869,
+   "months": "IX–XII",
+   "note": "dole dodatečný zápis z března 1869",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1870,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1872,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1874,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1877,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1881,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1881,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1884,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1890,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "iZ",
+   "year": 1890,
+   "year_to": 1891,
+   "letters": "A-Ž",
+   "note": "rejstřík po letech",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 328,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1900,
+   "letters": "A, B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 329,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1900,
+   "letters": "B, C, Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 330,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1900,
+   "letters": "Č, D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 331,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1900,
+   "letters": "E, F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1900,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 333,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1900,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 335,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1900,
+   "letters": "Ch, J, K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 336,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1900,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 337,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1900,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 340,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1900,
+   "letters": "M, N, O, P",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Číslo strany = snímek − 3."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

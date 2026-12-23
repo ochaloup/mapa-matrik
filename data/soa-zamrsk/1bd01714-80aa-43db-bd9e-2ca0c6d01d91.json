@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1bd01714-80aa-43db-bd9e-2ca0c6d01d91",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1bd01714-80aa-43db-bd9e-2ca0c6d01d91",
+ "signature": "5511",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Kamenec u Poličky"
+ ],
+ "place_codes": {
+  "Kamenec u Poličky": 62413
+ },
+ "records": {
+  "N": "1877–1900"
+ },
+ "scans": 106,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1889,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1889,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1889,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1889,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1889,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1890,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1893,
+   "months": "V–VI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Archiv vede ves jako Starý Kamenec.",
+  "Číslo strany vpravo = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

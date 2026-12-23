@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "922d246b-34ea-4493-8ed1-6c93792bcc86",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/922d246b-34ea-4493-8ed1-6c93792bcc86",
+ "signature": "3124",
+ "parish": "Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171
+ },
+ "records": {
+  "N": "1883–1896"
+ },
+ "scans": 194,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1891,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1891,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1891,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1891,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1892,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1895,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1895,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1895,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1895,
+   "months": "VI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo strany vpravo = snímek − 5.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

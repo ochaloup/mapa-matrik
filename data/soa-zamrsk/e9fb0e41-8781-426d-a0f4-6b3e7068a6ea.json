@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e9fb0e41-8781-426d-a0f4-6b3e7068a6ea",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e9fb0e41-8781-426d-a0f4-6b3e7068a6ea",
+ "signature": "878",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Heřmanův Městec"
+ ],
+ "place_codes": {
+  "Heřmanův Městec": 38733
+ },
+ "records": {
+  "iN": "1760–1784",
+  "iO": "1760–1784",
+  "iZ": "1760–1784"
+ },
+ "scans": 187,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1771,
+   "year_to": 1784,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1784,
+   "letters": "Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1777,
+   "year_to": 1778,
+   "letters": "K",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1782,
+   "letters": "L",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1783,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "iN",
+   "year": 1760,
+   "year_to": 1768,
+   "letters": "P",
+   "note": "město i vsi",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iZ",
+   "year": 1771,
+   "year_to": 1784,
+   "letters": "K",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík města 1771–1784, dál i část starších let se vsemi. Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

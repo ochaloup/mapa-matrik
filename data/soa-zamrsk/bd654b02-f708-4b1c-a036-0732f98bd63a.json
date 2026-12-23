@@ -1,0 +1,360 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bd654b02-f708-4b1c-a036-0732f98bd63a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bd654b02-f708-4b1c-a036-0732f98bd63a",
+ "signature": "7943",
+ "parish": "Pardubice (československá)",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice"
+ ],
+ "place_codes": {},
+ "records": {
+  "O": "1924–1931"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1927,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1927,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1927,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1927,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1927,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1928,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1928,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1928,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1928,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1928,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1928,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1928,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1928,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1928,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1928,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1928,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1928,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1928,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1928,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1928,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1928,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1928,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1928,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1928,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1928,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1928,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1928,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1928,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1928,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1928,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1928,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1928,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1928,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1928,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1928,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1928,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1928,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1928,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1928,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1928,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1929,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1929,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1929,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1929,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1929,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "O",
+   "year": 1929,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1929,
+   "months": "VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Na snímku 152 je vložený úřední list. Kniha zahrnuje i zápisy z širokého okolí Pardubic, viz údaj archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

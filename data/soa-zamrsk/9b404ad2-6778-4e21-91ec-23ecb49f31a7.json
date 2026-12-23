@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9b404ad2-6778-4e21-91ec-23ecb49f31a7",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9b404ad2-6778-4e21-91ec-23ecb49f31a7",
+ "signature": "663",
+ "parish": "Horní Studenec",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Horní Studenec",
+  "Hudeč",
+  "Nový Studenec",
+  "Podmoklany",
+  "Rovný",
+  "Stružinec",
+  "Údavy",
+  "Zálesí"
+ ],
+ "place_codes": {
+  "Horní Studenec": 44351,
+  "Hudeč": 44369,
+  "Nový Studenec": 44377,
+  "Podmoklany": 44385,
+  "Rovný": 150151,
+  "Stružinec": 172570,
+  "Údavy": 172588,
+  "Zálesí": 409596
+ },
+ "records": {
+  "Z": "1781–1784"
+ },
+ "language": "latina, němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1781,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Údaj archivu uvádí i Odraneč a Sychrov."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

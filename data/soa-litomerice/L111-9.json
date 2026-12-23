@@ -1,0 +1,389 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L111-9",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L111/9",
+ "parish": "Osečná",
+ "district": "Liberec",
+ "places": [
+  "Osečná",
+  "Zábrdí",
+  "Lázně Kundratice"
+ ],
+ "place_codes": {
+  "Osečná": 112780,
+  "Zábrdí": 112798,
+  "Lázně Kundratice": 112771
+ },
+ "records": {
+  "O": "1784–1822"
+ },
+ "scans": 157,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1788,
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1795,
+   "months": "VII–XII",
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1796,
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1797,
+   "months": "I–II",
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1799,
+   "months": "VII–XII",
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1800,
+   "months": "I–IX",
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1804,
+   "months": "I–XII",
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1805,
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1806,
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1808,
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1809,
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1810,
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1811,
+   "months": "I–V",
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1815,
+   "months": "X–XII",
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1816,
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1817,
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1818,
+   "months": "I–IV",
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1821,
+   "months": "X–XII",
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1822,
+   "months": "I–V",
+   "place": "Osečná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1791,
+   "months": "X–XII",
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1792,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1793,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1794,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1795,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1796,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1797,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1798,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1799,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1800,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1801,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1802,
+   "months": "I–XI",
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1818,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1819,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1820,
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1821,
+   "months": "I–X",
+   "place": "Zábrdí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1799,
+   "months": "I–XII",
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1800,
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1801,
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1802,
+   "months": "I",
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1817,
+   "months": "II–XII",
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1818,
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1819,
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1820,
+   "months": "X–XII",
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1821,
+   "months": "I–IX",
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1821,
+   "months": "X–XII",
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1822,
+   "months": "I–VII",
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1822,
+   "months": "IX–XI",
+   "place": "Lázně Kundratice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Oddíl Zábrdí je společný s Vlachovými. Od sn. 50 převážně prázdné listy.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-18",
+ "signature": "Dýšina 18",
+ "parish": "Dýšina",
+ "district": "Plzeň-město",
+ "places": [
+  "Dýšina"
+ ],
+ "place_codes": {
+  "Dýšina": 34282
+ },
+ "records": {
+  "O": "1873–1893",
+  "iO": "1873–1893"
+ },
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 172,
+   "type": "iO",
+   "year": 1873,
+   "year_to": 1886,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "iO",
+   "year": 1886,
+   "year_to": 1893,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 174,
+   "type": "iO",
+   "year": 1873,
+   "year_to": 1893,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "iO",
+   "year": 1873,
+   "year_to": 1893,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "iO",
+   "year": 1873,
+   "year_to": 1889,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "iO",
+   "year": 1873,
+   "year_to": 1881,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "iO",
+   "year": 1873,
+   "year_to": 1893,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "iO",
+   "year": 1877,
+   "year_to": 1893,
+   "letters": "S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík je společný pro celou farnost.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

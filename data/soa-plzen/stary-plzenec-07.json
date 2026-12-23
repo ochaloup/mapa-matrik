@@ -36,6 +36,227 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 3,
+   "type": "N",
+   "year": 1782,
+   "months": "IX–X",
+   "note": "začátek knihy, všechny vsi dohromady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1782,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1783,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1784,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1784,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1810,
+   "months": "II–XII",
+   "place": "Lhůta",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1785,
+   "months": "VI–IX",
+   "place": "Mokrouše",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1786,
+   "months": "I–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1788,
+   "months": "VI–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1789,
+   "months": "VI–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1798,
+   "months": "VII–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1799,
+   "months": "III–X",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1805,
+   "months": "III–VIII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1806,
+   "months": "IV–IX",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1807,
+   "months": "II–III",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1808,
+   "months": "II–V",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1808,
+   "months": "V–X",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1808,
+   "months": "XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1809,
+   "months": "III–V",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1809,
+   "months": "VI–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1810,
+   "months": "V–X",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1811,
+   "months": "XI–XII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1812,
+   "months": "I",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1812,
+   "months": "I–IV",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1812,
+   "months": "IV–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 226,
+   "type": "N",
+   "year": 1786,
+   "months": "IV–X",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1786,
+   "months": "X",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1787,
+   "months": "I–II",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
    "scan": 241,
    "type": "N",
    "year": 1791,
@@ -54,6 +275,38 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 268,
+   "type": "N",
+   "year": 1797,
+   "months": "XI–XII",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 268,
+   "type": "N",
+   "year": 1798,
+   "months": "I–II",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1798,
+   "months": "IX–XII",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1799,
+   "months": "I",
+   "place": "Starý Plzenec",
+   "by": "ochaloup"
+  },
+  {
    "scan": 272,
    "type": "N",
    "year": 1797,
@@ -62,12 +315,92 @@
    "place": "Starý Plzenec",
    "note": "sn. 268 = str. 618–619 (1797); sn. 273 = str. 628 (X 1799 – III 1800), mezera X 1797 – IX 1799",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 296,
+   "type": "N",
+   "year": 1787,
+   "months": "XI–XII",
+   "place": "Šťáhlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 296,
+   "type": "N",
+   "year": 1788,
+   "months": "II–V",
+   "place": "Šťáhlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1789,
+   "months": "III–VI",
+   "place": "Šťáhlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 304,
+   "type": "N",
+   "year": 1790,
+   "months": "IV–VIII",
+   "place": "Šťáhlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 305,
+   "type": "N",
+   "year": 1790,
+   "months": "IX–XII",
+   "place": "Šťáhlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 305,
+   "type": "N",
+   "year": 1791,
+   "months": "III",
+   "place": "Šťáhlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 395,
+   "type": "N",
+   "year": 1786,
+   "months": "I–VI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 396,
+   "type": "N",
+   "year": 1786,
+   "months": "VI–XII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 400,
+   "type": "N",
+   "year": 1788,
+   "months": "IV–IX",
+   "place": "Tymákov",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "ondrnovy",
    "date": "2026-11-18"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "language": "čeština",
+ "notes": [
+  "Do konce roku 1784 jsou všechny vsi dohromady podle data, potom má každá ves vlastní oddíl."
  ]
 }

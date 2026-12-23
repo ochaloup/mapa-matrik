@@ -1,0 +1,187 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005387777",
+ "url": "https://www.familysearch.org/search/film/005387777",
+ "signature": "FamilySearch DGS 005387777",
+ "parish": "Stará Bělá",
+ "district": "Ostrava-město",
+ "places": [
+  "Stará Bělá"
+ ],
+ "place_codes": {
+  "Stará Bělá": 414191
+ },
+ "records": {
+  "Z": "1784–1837"
+ },
+ "scans": 63,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1808,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1808,
+   "months": "IV–XII",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1809,
+   "months": "I–III",
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1809,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1812,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1815,
+   "year_to": 1816,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1816,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1817,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1817,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1818,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1819,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1820,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1820,
+   "year_to": 1822,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1823,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1823,
+   "year_to": 1824,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1825,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1826,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1826,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1827,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1827,
+   "place": "Stará Bělá",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (Czech Republic, Church Books).",
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

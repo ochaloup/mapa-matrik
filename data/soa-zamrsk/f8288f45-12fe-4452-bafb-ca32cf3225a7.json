@@ -1,0 +1,236 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f8288f45-12fe-4452-bafb-ca32cf3225a7",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f8288f45-12fe-4452-bafb-ca32cf3225a7",
+ "signature": "949",
+ "parish": "Chrudim",
+ "district": "Chrudim",
+ "places": [
+  "Chrudim",
+  "Bylany",
+  "Dřenice",
+  "Kočí",
+  "Markovice",
+  "Orel",
+  "Sobětuchy",
+  "Topol",
+  "Trpišov",
+  "Třibřichy",
+  "Vestec",
+  "Vlčnov",
+  "Slatiňany",
+  "Škrovád"
+ ],
+ "place_codes": {
+  "Bylany": 16560,
+  "Dřenice": 32832,
+  "Kočí": 67636,
+  "Orel": 112089,
+  "Sobětuchy": 151963,
+  "Topol": 67644,
+  "Trpišov": 160717,
+  "Třibřichy": 32859,
+  "Vlčnov": 112097,
+  "Slatiňany": 149799,
+  "Škrovád": 149802
+ },
+ "records": {
+  "N": "1680–1715",
+  "O": "1680–1715",
+  "Z": "1680–1715"
+ },
+ "scans": 308,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1689,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1689,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1690,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1694,
+   "months": "I–IV",
+   "note": "vlevo vložený lístek přes sňatky 1692-1693",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1701,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1702,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1702,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1705,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1706,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1702,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1702,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1703,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1703,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1704,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1704,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1707,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1708,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1708,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1708,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1708,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1708,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1709,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1711,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1712,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1712,
+   "months": "I–IV",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty, sňatky a úmrtí mají vlastní oddíly s vlastním číslováním folií. V křtech je folio = snímek − 55.",
+  "U křtů na sn. 176–177 a 189–190 není rok na straně napsaný. Je odvozen z pořadí snímků mezi listopadem 1703 (sn. 184) a říjnem 1707 (sn. 207).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9b27bc6c-4329-4bf3-bc75-8bfe745db0a9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9b27bc6c-4329-4bf3-bc75-8bfe745db0a9",
+ "signature": "879",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Klešice",
+  "Kostelec u Heřmanova Městce",
+  "Rozhovice",
+  "Úherčice",
+  "Vyžice",
+  "Morašice"
+ ],
+ "place_codes": {
+  "Klešice": 66168,
+  "Kostelec u Heřmanova Městce": 70262,
+  "Rozhovice": 142247,
+  "Úherčice": 172791,
+  "Vyžice": 189031,
+  "Morašice": 98361
+ },
+ "records": {
+  "iN": "1784–1830",
+  "iO": "1784–1830",
+  "iZ": "1784–1830"
+ },
+ "scans": 158,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1804,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1792,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "year": 1799,
+   "year_to": 1802,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "iN",
+   "year": 1802,
+   "year_to": 1816,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1787,
+   "letters": "H",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iN",
+   "year": 1824,
+   "year_to": 1828,
+   "letters": "H",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1827,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "iN",
+   "year": 1796,
+   "year_to": 1802,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "iN",
+   "year": 1822,
+   "year_to": 1828,
+   "letters": "V, W",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "iZ",
+   "year": 1785,
+   "year_to": 1797,
+   "letters": "G",
+   "note": "začátek písmene, vlevo konec F 1827–1829",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1831,
+   "letters": "G, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "iZ",
+   "year": 1803,
+   "year_to": 1817,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "iZ",
+   "year": 1826,
+   "year_to": 1831,
+   "letters": "H",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "iZ",
+   "year": 1803,
+   "year_to": 1813,
+   "letters": "K",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstříky podle písmen, uvnitř písmene po letech. Rejstřík zemřelých pokračuje zápisy z roku 1831.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-23",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-23",
+ "signature": "Starý Plzenec 23",
+ "parish": "Starý Plzenec",
+ "district": "Plzeň-město",
+ "places": [
+  "Starý Plzenec"
+ ],
+ "place_codes": {
+  "Starý Plzenec": 155152
+ },
+ "records": {
+  "Z": "1816–1868"
+ },
+ "scans": 141,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1837,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1838,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1850,
+   "months": "IV–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1861,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1862,
+   "months": "I–II",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo levé strany = 2 × snímek − 4.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

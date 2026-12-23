@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9d8c7d8e-28f6-435b-abe4-cccf1c445079",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9d8c7d8e-28f6-435b-abe4-cccf1c445079",
+ "signature": "871",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Kostelec u Heřmanova Městce",
+  "Licomělice",
+  "Načešice",
+  "Slavkovice",
+  "Vyžice"
+ ],
+ "place_codes": {
+  "Kostelec u Heřmanova Městce": 70262,
+  "Licomělice": 101036,
+  "Načešice": 101044,
+  "Slavkovice": 189022,
+  "Vyžice": 189031
+ },
+ "records": {
+  "N": "1829–1843"
+ },
+ "scans": 415,
+ "language": "němčina, čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1839,
+   "place": "Kostelec u Heřmanova Městce",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1840,
+   "months": "I",
+   "place": "Kostelec u Heřmanova Městce",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1836,
+   "place": "Licomělice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1832,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1834,
+   "months": "VII–IX",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1836,
+   "months": "VI–VII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1836,
+   "months": "VIII–X",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1836,
+   "months": "XI–XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1837,
+   "months": "I–II",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1837,
+   "months": "V–VII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1837,
+   "months": "VII–XI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1837,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1838,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1838,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1838,
+   "months": "XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1839,
+   "months": "I–II",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1839,
+   "months": "III–V",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1839,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1840,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1840,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1841,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1841,
+   "place": "Načešice",
+   "note": "vlevo, pokračování na str. 561",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1829,
+   "place": "Slavkovice",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1830,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1840,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1841,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl. Křty z Načešic pokračují po sn. 82 na straně 561.",
+  "Strana vlevo = 2 × snímek + 6 (sn. 50–90).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

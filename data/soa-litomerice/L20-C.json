@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-C",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/C",
+ "parish": "Český Dub",
+ "district": "Liberec",
+ "places": [
+  "Český Dub"
+ ],
+ "place_codes": {},
+ "records": {
+  "iZ": "1825–1864"
+ },
+ "scans": 60,
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iZ",
+   "year": 1831,
+   "year_to": 1841,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iZ",
+   "year": 1842,
+   "year_to": 1847,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iZ",
+   "year": 1847,
+   "year_to": 1854,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iZ",
+   "year": 1854,
+   "year_to": 1858,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iZ",
+   "year": 1858,
+   "year_to": 1862,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iZ",
+   "year": 1862,
+   "year_to": 1864,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iZ",
+   "year": 1850,
+   "year_to": 1856,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1864,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "iZ",
+   "year": 1825,
+   "year_to": 1845,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iZ",
+   "year": 1845,
+   "year_to": 1862,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iZ",
+   "year": 1834,
+   "year_to": 1844,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1825,
+   "year_to": 1843,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "year": 1839,
+   "year_to": 1850,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "iZ",
+   "year": 1825,
+   "year_to": 1831,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "iZ",
+   "year": 1831,
+   "year_to": 1843,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iZ",
+   "year": 1843,
+   "year_to": 1850,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iZ",
+   "year": 1851,
+   "year_to": 1857,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "iZ",
+   "year": 1857,
+   "year_to": 1862,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iZ",
+   "year": 1863,
+   "year_to": 1864,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iZ",
+   "year": 1831,
+   "year_to": 1839,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iZ",
+   "year": 1847,
+   "year_to": 1851,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "iZ",
+   "year": 1856,
+   "year_to": 1858,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iZ",
+   "year": 1859,
+   "year_to": 1862,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "iZ",
+   "year": 1862,
+   "year_to": 1864,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "iZ",
+   "year": 1825,
+   "year_to": 1838,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iZ",
+   "year": 1839,
+   "year_to": 1851,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iZ",
+   "year": 1863,
+   "year_to": 1864,
+   "letters": "T",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Abecední rejstřík úmrtí; odkazuje na strany knihy L20/19.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8476a2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be8476a2-f13c-102f-8255-0050568c0263",
+ "signature": "Hr V 4",
+ "parish": "Pustá Polom",
+ "district": "Opava",
+ "places": [
+  "Pustá Polom",
+  "Budišovice",
+  "Hlubočec",
+  "Horní Lhota",
+  "Jakubčovice",
+  "Kyjovice",
+  "Podvihov",
+  "Těškovice"
+ ],
+ "place_codes": {
+  "Pustá Polom": 136832,
+  "Budišovice": 15555,
+  "Hlubočec": 39501,
+  "Jakubčovice": 56499,
+  "Kyjovice": 78565,
+  "Podvihov": 124630,
+  "Těškovice": 166782
+ },
+ "records": {
+  "Z": "1689–1795"
+ },
+ "scans": 227,
+ "language": "latina, němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1782,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1783,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1783,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1784,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "place": "Podvihov",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1785,
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1786,
+   "months": "VI",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1787,
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1788,
+   "months": "III",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1789,
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1789,
+   "months": "VII–XII",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1790,
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1792,
+   "months": "VIII",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Do roku 1783 celá fara po letech, od roku 1784 po obcích.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

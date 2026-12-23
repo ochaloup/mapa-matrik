@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83ecdc-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83ecdc-f13c-102f-8255-0050568c0263",
+ "signature": "Bi XVII 6",
+ "parish": "Krásné Pole",
+ "district": "Ostrava-město",
+ "places": [
+  "Čavisov",
+  "Dolní Lhota"
+ ],
+ "place_codes": {
+  "Čavisov": 18759,
+  "Dolní Lhota": 29548
+ },
+ "records": {
+  "O": "1784–1831"
+ },
+ "scans": 79,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1803,
+   "year_to": 1808,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1809,
+   "year_to": 1813,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha obsahuje i další obce, oddíly podle obcí nejsou ověřené.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

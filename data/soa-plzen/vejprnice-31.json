@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-31",
+ "signature": "Vejprnice 31",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Vejprnice"
+ ],
+ "place_codes": {
+  "Vejprnice": 177555
+ },
+ "records": {
+  "Z": "1885–1913"
+ },
+ "scans": 121,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1901,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1902,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1902,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1902,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1907,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1908,
+   "months": "I–III",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo folia = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

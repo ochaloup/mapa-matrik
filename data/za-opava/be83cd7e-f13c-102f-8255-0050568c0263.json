@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83cd7e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83cd7e-f13c-102f-8255-0050568c0263",
+ "signature": "Bi XI 5",
+ "parish": "Poruba",
+ "district": "Ostrava-město",
+ "places": [
+  "Poruba",
+  "Svinov",
+  "Vřesina"
+ ],
+ "place_codes": {
+  "Poruba": 414085,
+  "Svinov": 414212,
+  "Vřesina": 186686
+ },
+ "records": {
+  "N": "1785–1835"
+ },
+ "scans": 112,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1785,
+   "place": "Poruba",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1787,
+   "place": "Poruba",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1789,
+   "place": "Poruba",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1790,
+   "months": "I–II",
+   "place": "Poruba",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1792,
+   "place": "Poruba",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1812,
+   "months": "V",
+   "place": "Poruba",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1813,
+   "months": "X",
+   "place": "Poruba",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1816,
+   "months": "II",
+   "place": "Poruba",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1817,
+   "months": "XII",
+   "place": "Poruba",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1820,
+   "months": "IX",
+   "place": "Poruba",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Poruba sn. 1–37, Svinov od sn. 38. Rejstřík sn. 102–110. Číslo folia = 2 × snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

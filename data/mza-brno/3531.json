@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3531",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3531",
+ "signature": "694",
+ "parish": "Ostrov u Macochy",
+ "district": "Blansko",
+ "places": [
+  "Ostrov u Macochy"
+ ],
+ "place_codes": {
+  "Ostrov u Macochy": 116068
+ },
+ "records": {
+  "Z": "1785–1812"
+ },
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1786,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1787,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1787,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1788,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1788,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1789,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1789,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "76087f58-2d3d-4cdf-bfa7-77f52647112e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/76087f58-2d3d-4cdf-bfa7-77f52647112e",
+ "signature": "1472",
+ "parish": "Mikulovice",
+ "district": "Pardubice",
+ "places": [
+  "Mikulovice",
+  "Jezbořice",
+  "Lány na Důlku"
+ ],
+ "place_codes": {
+  "Mikulovice": 94374,
+  "Jezbořice": 59374,
+  "Lány na Důlku": 79073
+ },
+ "records": {
+  "iN": "1720–1791"
+ },
+ "scans": 235,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1731,
+   "year_to": 1734,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1767,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iN",
+   "year": 1775,
+   "year_to": 1785,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "year": 1720,
+   "year_to": 1735,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1735,
+   "year_to": 1744,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1761,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iN",
+   "year": 1761,
+   "year_to": 1778,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iN",
+   "year": 1743,
+   "year_to": 1747,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "iN",
+   "year": 1782,
+   "year_to": 1789,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "iN",
+   "year": 1720,
+   "year_to": 1722,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iN",
+   "year": 1722,
+   "year_to": 1725,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "iN",
+   "year": 1725,
+   "year_to": 1727,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "iN",
+   "year": 1727,
+   "year_to": 1729,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "year": 1729,
+   "year_to": 1732,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1734,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "iN",
+   "year": 1743,
+   "year_to": 1745,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1747,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "iN",
+   "year": 1747,
+   "year_to": 1749,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "iN",
+   "year": 1750,
+   "year_to": 1753,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "iN",
+   "year": 1753,
+   "year_to": 1756,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "iN",
+   "year": 1756,
+   "year_to": 1758,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "iN",
+   "year": 1758,
+   "year_to": 1760,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "iN",
+   "year": 1720,
+   "year_to": 1726,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "iN",
+   "year": 1743,
+   "year_to": 1748,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1771,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "iN",
+   "year": 1720,
+   "year_to": 1723,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "iN",
+   "year": 1734,
+   "year_to": 1739,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "iN",
+   "year": 1739,
+   "year_to": 1742,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "iN",
+   "year": 1743,
+   "year_to": 1744,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1748,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 171,
+   "type": "iN",
+   "year": 1748,
+   "year_to": 1752,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1755,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "iN",
+   "year": 1756,
+   "year_to": 1759,
+   "letters": "P",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů fary Mikulovice a filiálek Jezbořice a Lány na Důlku. Řazen podle písmen a uvnitř po letech, u zápisu jsou rodiče a ves.",
+  "Od roku 1756 je u zápisu uvedena i farnost (Mikulovice, nebo Jezbořice).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8cc8eee2-171a-495a-99e5-c4f013e8817b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8cc8eee2-171a-495a-99e5-c4f013e8817b",
+ "signature": "1673",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Borová",
+  "Kamenec u Poličky",
+  "Oldřiš",
+  "Sádek",
+  "Telecí",
+  "Jarošov",
+  "Makov"
+ ],
+ "place_codes": {
+  "Borová": 7722,
+  "Kamenec u Poličky": 62413,
+  "Oldřiš": 110094,
+  "Sádek": 145840,
+  "Telecí": 165701,
+  "Jarošov": 57541,
+  "Makov": 90000
+ },
+ "records": {
+  "Z": "1700–1767"
+ },
+ "scans": 220,
+ "language": "čeština, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1702,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1705,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1706,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1706,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1720,
+   "months": "IV–V",
+   "note": "rok podle rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1720,
+   "months": "V–VII",
+   "note": "rok podle rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1721,
+   "months": "I–III",
+   "note": "rok podle rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1721,
+   "months": "III–V",
+   "note": "rok podle rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1722,
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1725,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1726,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1730,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1731,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1736,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1737,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1737,
+   "months": "IV–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1737,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1738,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1738,
+   "months": "V–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1739,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1742,
+   "months": "V–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1745,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1746,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1746,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1746,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1747,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1747,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1747,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1748,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1750,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1751,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1751,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1752,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1752,
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1753,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1754,
+   "months": "IV–VI",
+   "note": "rok podle rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1756,
+   "months": "III–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1758,
+   "months": "II–IV",
+   "note": "rok podle rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1758,
+   "months": "IV–VIII",
+   "note": "rok podle rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1762,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1767,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1767,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1767,
+   "months": "VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi farnosti dohromady. Ves je na okraji nebo ji určuje hřbitov (sv. Michal = Polička, sv. Markéta = Borová, sv. Trojice = Sádek, sv. Máří Magdaléna = Telecí, sv. Bartoloměj = Rybná).",
+  "Rejstřík k rokům 1700–1762 je v samostatném sešitu 1689.",
+  "Na mnoha stranách rok v záhlaví chybí.",
+  "Rozsah let je podle údaje archivu, prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

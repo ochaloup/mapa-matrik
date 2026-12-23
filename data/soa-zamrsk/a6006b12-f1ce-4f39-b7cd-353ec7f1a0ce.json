@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a6006b12-f1ce-4f39-b7cd-353ec7f1a0ce",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a6006b12-f1ce-4f39-b7cd-353ec7f1a0ce",
+ "signature": "1545A",
+ "parish": "Rosice",
+ "district": "Pardubice",
+ "places": [
+  "Rosice",
+  "Rybitví",
+  "Trnová",
+  "Doubravice",
+  "Ohrazenice",
+  "Hrádek",
+  "Pohránov",
+  "Blatník",
+  "Blatníkovská Lhotka"
+ ],
+ "place_codes": {
+  "Rosice": 141208,
+  "Rybitví": 143855,
+  "Trnová": 117951,
+  "Doubravice": 147371,
+  "Ohrazenice": 109321,
+  "Hrádek": 47333,
+  "Pohránov": 153061
+ },
+ "records": {
+  "iO": "1837–1870"
+ },
+ "scans": 19,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1839,
+   "year_to": 1870,
+   "letters": "D, F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1840,
+   "year_to": 1864,
+   "letters": "G, H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1844,
+   "year_to": 1870,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1864,
+   "year_to": 1870,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1863,
+   "year_to": 1870,
+   "letters": "K",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "year": 1837,
+   "year_to": 1852,
+   "letters": "S, Š",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "year": 1870,
+   "letters": "R",
+   "note": "vpravo nahoře",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík podle ženichů.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

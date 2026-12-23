@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e0465861-1ed3-40eb-a140-eec2052e4edb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e0465861-1ed3-40eb-a140-eec2052e4edb",
+ "signature": "1654",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Horní Předměstí",
+  "Sádek"
+ ],
+ "place_codes": {
+  "Horní Předměstí": 125377,
+  "Sádek": 145840
+ },
+ "records": {
+  "N": "1784–1794"
+ },
+ "scans": 265,
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1786,
+   "months": "I–V",
+   "place": "Sádek",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každé místo má vlastní oddíl.",
+  "Číslo listu nahoře = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

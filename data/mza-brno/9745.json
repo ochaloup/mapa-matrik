@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9745",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9745",
+ "signature": "12055",
+ "parish": "Uherské Hradiště",
+ "district": "Uherské Hradiště",
+ "places": [
+  "Uherské Hradiště"
+ ],
+ "place_codes": {
+  "Uherské Hradiště": 412619
+ },
+ "records": {
+  "N": "1726–1772"
+ },
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1734,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1735,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1742,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 269,
+   "type": "N",
+   "year": 1761,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 304,
+   "type": "N",
+   "year": 1766,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1769,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 335,
+   "type": "N",
+   "year": 1770,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 345,
+   "type": "N",
+   "year": 1771,
+   "months": "V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

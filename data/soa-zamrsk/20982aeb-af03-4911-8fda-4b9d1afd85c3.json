@@ -1,0 +1,162 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "20982aeb-af03-4911-8fda-4b9d1afd85c3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/20982aeb-af03-4911-8fda-4b9d1afd85c3",
+ "signature": "4407",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Chrtníky"
+ ],
+ "place_codes": {
+  "Chrtníky": 52370
+ },
+ "records": {
+  "N": "1844–1887"
+ },
+ "scans": 100,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1844,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1844,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1845,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1845,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1845,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1846,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1846,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1846,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1847,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1847,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1847,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1847,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1848,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1848,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1849,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1849,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1849,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1849,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1850,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1850,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha jen pro Chrtníky. Číslo strany vpravo = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

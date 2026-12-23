@@ -1,0 +1,537 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8d8decef-b492-46f0-800a-ff2347711f2d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8d8decef-b492-46f0-800a-ff2347711f2d",
+ "signature": "2076",
+ "parish": "Ústí nad Orlicí",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Hylváty"
+ ],
+ "place_codes": {
+  "Hylváty": 175331
+ },
+ "records": {
+  "N": "1784–1823",
+  "O": "1784–1823",
+  "Z": "1784–1823"
+ },
+ "scans": 124,
+ "language": "němčina, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1794,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1797,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1798,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1800,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1801,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1823,
+   "months": "X–XII",
+   "note": "konec knihy narozených",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1787,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1788,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1813,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1814,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1815,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1816,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1817,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1818,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1819,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1819,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1820,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1820,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1821,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1821,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1822,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1787,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1797,
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1798,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1799,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1799,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1800,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1800,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1801,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1802,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1802,
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1803,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1803,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1804,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1805,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1805,
+   "months": "II–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1806,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1806,
+   "months": "IV–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1807,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1807,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1808,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1808,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1809,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1809,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1810,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1810,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1810,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1811,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1811,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1812,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1812,
+   "months": "V–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1813,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1813,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1814,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1815,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1815,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1816,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1816,
+   "months": "V–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1817,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1818,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1818,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1819,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1819,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1820,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1820,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1821,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1821,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1822,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1822,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1823,
+   "months": "II–XI",
+   "note": "konec knihy",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Na snímku 124 je jen úřední potvrzení o počtu listů, zápisy tam nejsou."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

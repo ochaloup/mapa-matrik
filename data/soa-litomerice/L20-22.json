@@ -1,0 +1,683 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-22",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/22",
+ "parish": "Bílá",
+ "district": "Liberec",
+ "places": [
+  "Bílá",
+  "Letařovice",
+  "Benešovice",
+  "Bohumileč",
+  "Březová",
+  "Chvalčovice",
+  "Dehtáry",
+  "Klamorna",
+  "Libíč",
+  "Loukovičky",
+  "Malčice",
+  "Podjestřábí",
+  "Hradčany",
+  "Všelibice",
+  "Trávníček",
+  "Vesec"
+ ],
+ "place_codes": {
+  "Bílá": 3883,
+  "Letařovice": 46663,
+  "Benešovice": 135721,
+  "Bohumileč": 82775,
+  "Březová": 187119,
+  "Chvalčovice": 46655,
+  "Klamorna": 408310,
+  "Libíč": 82783,
+  "Loukovičky": 22870,
+  "Malčice": 187135,
+  "Podjestřábí": 408522,
+  "Hradčany": 46647,
+  "Všelibice": 187151,
+  "Trávníček": 46671,
+  "Vesec": 119652,
+  "Dehtáry": 46639
+ },
+ "records": {
+  "N": "1784–1792",
+  "O": "1784–1792",
+  "Z": "1784–1792"
+ },
+ "scans": 231,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1787,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1792,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1792,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1788,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1785,
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1792,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1792,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1787,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1789,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1792,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1792,
+   "place": "Chvalčovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1791,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1791,
+   "place": "Klamorna",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1792,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1790,
+   "place": "Hradčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1787,
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1792,
+   "place": "Trávníček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1786,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1790,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1792,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1787,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1789,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1790,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1792,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1792,
+   "place": "Klamorna",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1788,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1791,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "place": "Hradčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1789,
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1787,
+   "place": "Trávníček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1790,
+   "place": "Trávníček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1792,
+   "letters": "A–H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1792,
+   "letters": "K–M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1792,
+   "letters": "N–R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1792,
+   "letters": "S–Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 228,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1792,
+   "letters": "H–M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 229,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1792,
+   "letters": "A–G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1792,
+   "letters": "N–S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 231,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1792,
+   "letters": "T–Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1789,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1792,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1792,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1788,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1791,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1792,
+   "place": "Chvalčovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1789,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1792,
+   "place": "Klamorna",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1788,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1792,
+   "place": "Loukovičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1787,
+   "place": "Malčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1791,
+   "place": "Podjestřábí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "place": "Hradčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1789,
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1792,
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1790,
+   "place": "Trávníček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1792,
+   "place": "Trávníček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1791,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1791,
+   "place": "Loukovičky",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl: sňatky sn. 3–40, křty sn. 50–152, úmrtí sn. 160–226. Rejstřík křtů sn. 154–158, rejstřík úmrtí sn. 228–231.",
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

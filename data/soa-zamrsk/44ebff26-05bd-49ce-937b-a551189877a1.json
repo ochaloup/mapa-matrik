@@ -1,0 +1,224 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "44ebff26-05bd-49ce-937b-a551189877a1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/44ebff26-05bd-49ce-937b-a551189877a1",
+ "signature": "1496",
+ "parish": "Pardubice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice",
+  "Třebosice",
+  "Blato",
+  "Dřenice",
+  "Dubany",
+  "Popkovice",
+  "Rosice",
+  "Hrádek",
+  "Ohrazenice",
+  "Svítkov"
+ ],
+ "place_codes": {
+  "Třebosice": 155080,
+  "Blato": 94366,
+  "Dubany": 155063,
+  "Popkovice": 321311,
+  "Rosice": 141208,
+  "Hrádek": 47333,
+  "Ohrazenice": 109321,
+  "Svítkov": 118036
+ },
+ "records": {
+  "N": "1779–1784"
+ },
+ "scans": 72,
+ "language": "latina, němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1779,
+   "months": "I–III",
+   "note": "vpravo, začátek oddílu Třebosice a okolí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1779,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1779,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1780,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1780,
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1780,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1781,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1781,
+   "months": "IV–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1781,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1782,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1782,
+   "months": "III–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1782,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1783,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1783,
+   "months": "II–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1783,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1784,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1784,
+   "months": "III–IV",
+   "note": "vlevo, konec latinské části oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1779,
+   "months": "II–VII",
+   "note": "oddíl Rosice a okolí, rok podle pořadí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1780,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1783,
+   "months": "IV–VIII",
+   "note": "rok podle pořadí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1784,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1781,
+   "months": "I–VIII",
+   "note": "oddíl Pardubičky a okolí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1782,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1783,
+   "months": "I–V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha má čtyři oddíly za sebou: město Pardubice (do sn. 35), Třebosice a okolí (sn. 36–47), Rosice a okolí a Pardubičky a okolí. V oddílu jsou vsi dohromady po datu, ves je ve sloupci Locus.",
+  "V městském oddílu není na prohlédnutých snímcích (5, 15, 25, 35) napsaný rok, proto tu body chybí.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

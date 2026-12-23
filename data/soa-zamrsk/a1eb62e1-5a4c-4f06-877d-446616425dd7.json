@@ -1,0 +1,192 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a1eb62e1-5a4c-4f06-877d-446616425dd7",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a1eb62e1-5a4c-4f06-877d-446616425dd7",
+ "signature": "1375",
+ "parish": "Rohovládova Bělá",
+ "district": "Pardubice",
+ "places": [
+  "Rohovládova Bělá",
+  "Bukovka",
+  "Habřinka",
+  "Kasalice",
+  "Sopřeč",
+  "Vlčí Habřina",
+  "Voleč",
+  "Vyšehněvice",
+  "Žáravice"
+ ],
+ "place_codes": {
+  "Rohovládova Bělá": 140449,
+  "Bukovka": 16128,
+  "Habřinka": 410454,
+  "Kasalice": 64262,
+  "Sopřeč": 152455,
+  "Vlčí Habřina": 183695,
+  "Voleč": 184799,
+  "Vyšehněvice": 188476,
+  "Žáravice": 194590
+ },
+ "records": {
+  "N": "1716–1747",
+  "O": "1716–1747",
+  "Z": "1716–1747"
+ },
+ "language": "čeština, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1737,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1738,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1738,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1738,
+   "months": "IV–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1738,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1738,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1739,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1739,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1739,
+   "months": "IV–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1739,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1740,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1740,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1740,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1740,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1741,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1741,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1741,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1741,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1742,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Ves je ve druhém sloupci.",
+  "Číslo folia tužkou = snímek − 3."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

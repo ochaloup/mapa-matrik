@@ -1,0 +1,422 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mirosov-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/mirosov-18",
+ "signature": "Mirošov 18",
+ "parish": "Mirošov",
+ "district": "Rokycany",
+ "places": [
+  "Nová Huť",
+  "Dobřív"
+ ],
+ "place_codes": {
+  "Nová Huť": 47317,
+  "Dobřív": 28002
+ },
+ "records": {
+  "Z": "1832–1850",
+  "iZ": "1832–1850"
+ },
+ "scans": 319,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1833,
+   "months": "II–VI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1834,
+   "months": "II–V",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1834,
+   "months": "IX",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1835,
+   "months": "III–V",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1835,
+   "months": "V–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1836,
+   "months": "I–VII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1836,
+   "months": "VII–IX",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "year": 1836,
+   "months": "IX–X",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1836,
+   "months": "X–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1837,
+   "months": "II–III",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1837,
+   "months": "V–XI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1838,
+   "months": "I–III",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1838,
+   "months": "III–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1839,
+   "months": "I",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1839,
+   "months": "I–IV",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1839,
+   "months": "IX–XI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1840,
+   "months": "I–VI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1840,
+   "months": "VI–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1841,
+   "months": "I–VIII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1842,
+   "months": "III",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1842,
+   "months": "IV–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1843,
+   "months": "I",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1843,
+   "months": "III–X",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1844,
+   "months": "III–X",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 219,
+   "type": "Z",
+   "year": 1844,
+   "months": "XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 219,
+   "type": "Z",
+   "year": 1845,
+   "months": "III–VI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1845,
+   "months": "VI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1846,
+   "months": "V–VII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1848,
+   "months": "II–IV",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1848,
+   "months": "V–VI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1849,
+   "months": "I–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1849,
+   "months": "XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1850,
+   "months": "II–IX",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1850,
+   "months": "X",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1848,
+   "months": "VI–XI",
+   "place": "Dobřív",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1849,
+   "months": "I–III",
+   "place": "Dobřív",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "iZ",
+   "year": 1832,
+   "year_to": 1850,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 305,
+   "type": "iZ",
+   "year": 1832,
+   "year_to": 1846,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 306,
+   "type": "iZ",
+   "year": 1847,
+   "year_to": 1850,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 307,
+   "type": "iZ",
+   "year": 1832,
+   "year_to": 1841,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 308,
+   "type": "iZ",
+   "year": 1840,
+   "year_to": 1850,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 309,
+   "type": "iZ",
+   "year": 1832,
+   "year_to": 1845,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "iZ",
+   "year": 1833,
+   "year_to": 1847,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "iZ",
+   "year": 1845,
+   "year_to": 1850,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 311,
+   "type": "iZ",
+   "year": 1848,
+   "year_to": 1850,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 312,
+   "type": "iZ",
+   "year": 1832,
+   "year_to": 1845,
+   "letters": "U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 314,
+   "type": "iZ",
+   "year": 1832,
+   "year_to": 1836,
+   "letters": "W",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 315,
+   "type": "iZ",
+   "year": 1836,
+   "year_to": 1850,
+   "letters": "W",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Nová Huť je v knize česky nebo jako Dorf Neuhütten; dnešní název neověřen.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -7,7 +7,8 @@
  "signature": "Mirošov 14, Matrika oddaných Index oddaných",
  "parish": "Mirošov",
  "records": {
-  "O": "1839–1847"
+  "O": "1832–1859",
+  "iO": "1832–1859"
  },
  "points": [
   {
@@ -22,6 +23,172 @@
    "type": "O",
    "year": 1847,
    "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1857,
+   "months": "X–XI",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1858,
+   "months": "IV–VI",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 277,
+   "type": "iO",
+   "year": 1832,
+   "year_to": 1856,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 278,
+   "type": "iO",
+   "year": 1856,
+   "year_to": 1859,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 279,
+   "type": "iO",
+   "year": 1840,
+   "year_to": 1859,
+   "letters": "I–J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "iO",
+   "year": 1832,
+   "year_to": 1840,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 281,
+   "type": "iO",
+   "year": 1840,
+   "year_to": 1858,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 282,
+   "type": "iO",
+   "year": 1833,
+   "year_to": 1858,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 282,
+   "type": "iO",
+   "year": 1858,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 283,
+   "type": "iO",
+   "year": 1858,
+   "year_to": 1859,
+   "letters": "K,",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "iO",
+   "year": 1832,
+   "year_to": 1857,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 285,
+   "type": "iO",
+   "year": 1859,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 286,
+   "type": "iO",
+   "year": 1832,
+   "year_to": 1859,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 287,
+   "type": "iO",
+   "year": 1839,
+   "year_to": 1856,
+   "letters": "O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 288,
+   "type": "iO",
+   "year": 1832,
+   "year_to": 1848,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 289,
+   "type": "iO",
+   "year": 1849,
+   "year_to": 1859,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 291,
+   "type": "iO",
+   "year": 1833,
+   "year_to": 1859,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 292,
+   "type": "iO",
+   "year": 1832,
+   "year_to": 1856,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 296,
+   "type": "iO",
+   "year": 1832,
+   "year_to": 1859,
+   "letters": "U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 297,
+   "type": "iO",
+   "year": 1832,
+   "year_to": 1847,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 298,
+   "type": "iO",
+   "year": 1848,
+   "year_to": 1859,
+   "letters": "W",
+   "by": "ochaloup"
   }
  ],
  "sources": [
@@ -32,9 +199,22 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Snímek 2 je kopie snímku 281. Snímky 290 (Q) a 300 jsou bez zápisů.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "district": "Rokycany",
+ "language": "čeština, němčina",
+ "order": "chronological",
+ "places": [
+  "Mirošov"
+ ],
+ "scans": 303
 }

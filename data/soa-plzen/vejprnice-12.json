@@ -1,0 +1,195 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-12",
+ "signature": "Vejprnice 12",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Křimice",
+  "Vochov"
+ ],
+ "place_codes": {
+  "Vochov": 184420
+ },
+ "records": {
+  "O": "1828–1863"
+ },
+ "scans": 104,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1842,
+   "months": "II–X",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1847,
+   "months": "II–X",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1849,
+   "months": "II–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1849,
+   "months": "IX–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1850,
+   "months": "I",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1850,
+   "months": "I–II",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1850,
+   "months": "II–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1850,
+   "months": "IX",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1850,
+   "months": "X–XI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1851,
+   "months": "II–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1851,
+   "months": "III–XI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1852,
+   "months": "II",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1852,
+   "months": "V–XI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1853,
+   "months": "V",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1853,
+   "months": "VIII–X",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1853,
+   "months": "XI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1854,
+   "months": "II",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1854,
+   "months": "VI–VII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1855,
+   "months": "VI–XI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1856,
+   "months": "I",
+   "place": "Křimice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo strany = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "21521de0-ddb8-41db-ab97-24295b93491c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/21521de0-ddb8-41db-ab97-24295b93491c",
+ "signature": "1852",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Raškovice",
+  "Horní Raškovice",
+  "Chrtníky",
+  "Jedousov",
+  "Lepějovice",
+  "Stojice",
+  "Svinčany",
+  "Veselí",
+  "Choltice",
+  "Valy"
+ ],
+ "place_codes": {
+  "Dolní Raškovice": 160822,
+  "Horní Raškovice": 160831,
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Stojice": 155586,
+  "Svinčany": 160857,
+  "Veselí": 180645,
+  "Choltice": 52361,
+  "Valy": 176761
+ },
+ "records": {
+  "N": "1785–1794",
+  "O": "1784–1794",
+  "Z": "1785–1794"
+ },
+ "scans": 20,
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1784,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1784,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1784,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1785,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1786,
+   "months": "V–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1790,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1787,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1792,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1793,
+   "months": "IV–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1794,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1784,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Snímky 4–6: oddaní celé farnosti od května do listopadu 1784, u zápisu je ves. Jsou mezi nimi i zápisy z Choltic.",
+  "Od snímku 7 (rok 1785) je kniha podle titulu na snímku 3 jen pro Raškovice. Které z obou (Dolní, Horní), kniha na přečtených snímcích neuvádí."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

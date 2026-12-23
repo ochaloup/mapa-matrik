@@ -1,0 +1,135 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c6865786-3668-4bd8-8cea-d9223e04f053",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c6865786-3668-4bd8-8cea-d9223e04f053",
+ "signature": "1386",
+ "parish": "Lázně Bohdaneč",
+ "district": "Pardubice",
+ "places": [
+  "Lázně Bohdaneč",
+  "Rohovládova Bělá",
+  "Bukovka",
+  "Habřinka",
+  "Kasalice",
+  "Kasaličky",
+  "Sopřeč",
+  "Voleč",
+  "Vyšehněvice",
+  "Žáravice",
+  "Vlčí Habřina",
+  "Živanice",
+  "Přelovice",
+  "Neratov",
+  "Opočínek",
+  "Černá u Bohdanče"
+ ],
+ "place_codes": {
+  "Lázně Bohdaneč": 6173,
+  "Rohovládova Bělá": 140449,
+  "Bukovka": 16128,
+  "Habřinka": 410454,
+  "Kasalice": 64262,
+  "Kasaličky": 64271,
+  "Sopřeč": 152455,
+  "Voleč": 184799,
+  "Vyšehněvice": 188476,
+  "Žáravice": 194590,
+  "Vlčí Habřina": 183695,
+  "Živanice": 197335,
+  "Přelovice": 134643,
+  "Neratov": 197319,
+  "Opočínek": 79081,
+  "Černá u Bohdanče": 143847
+ },
+ "records": {
+  "O": "1771–1784"
+ },
+ "scans": 56,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "year": 1771,
+   "note": "štítek archivu s rozsahem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1771,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1771,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1771,
+   "months": "V–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1771,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1772,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1772,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1772,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1772,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1773,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi dohromady podle data, ves a číslo domu mají vlastní sloupec.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

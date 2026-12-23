@@ -11,6 +11,111 @@
  },
  "points": [
   {
+   "scan": 100,
+   "type": "N",
+   "year": 1798,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1798,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1799,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1799,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1799,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1799,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1799,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1800,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1800,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1800,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1800,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1801,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1802,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1803,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1803,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
    "scan": 203,
    "type": "N",
    "year": 1813,
@@ -21,6 +126,21 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Přerov",
+ "language": "němčina",
+ "order": "chronological",
+ "places": [
+  "Přerov"
+ ],
+ "scans": 319,
+ "notes": [
+  "Číslo folia = číslo snímku.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

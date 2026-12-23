@@ -1,0 +1,197 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8fb84429-e75c-4fe2-b857-1746b5819bd8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8fb84429-e75c-4fe2-b857-1746b5819bd8",
+ "signature": "1942",
+ "parish": "Brandýs nad Orlicí",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Brandýs nad Orlicí"
+ ],
+ "place_codes": {
+  "Brandýs nad Orlicí": 9270
+ },
+ "records": {
+  "iN": "1703–1806"
+ },
+ "scans": 126,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1703,
+   "year_to": 1711,
+   "letters": "C, Č, Ch",
+   "note": "vpravo, jiná kniha",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1717,
+   "year_to": 1741,
+   "letters": "C, Č, Ch",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1761,
+   "year_to": 1765,
+   "letters": "H",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iN",
+   "year": 1703,
+   "year_to": 1711,
+   "letters": "J",
+   "note": "vpravo, oddíl Od roku 1703",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1760,
+   "letters": "J",
+   "note": "vlevo, konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "year": 1747,
+   "year_to": 1758,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "iN",
+   "year": 1761,
+   "year_to": 1768,
+   "letters": "N",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "iN",
+   "year": 1782,
+   "year_to": 1795,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "iN",
+   "year": 1711,
+   "year_to": 1735,
+   "letters": "N",
+   "note": "vpravo dole, oddíl Od roku 1711",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "iN",
+   "year": 1796,
+   "year_to": 1804,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "iN",
+   "year": 1703,
+   "year_to": 1709,
+   "letters": "N",
+   "note": "vlevo dole, oddíl Od roku 1703",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "iN",
+   "year": 1735,
+   "year_to": 1760,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1792,
+   "letters": "O",
+   "note": "vpravo, celé písmeno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "iN",
+   "year": 1767,
+   "year_to": 1780,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1793,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "iN",
+   "year": 1761,
+   "year_to": 1765,
+   "letters": "V, W",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1771,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1779,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "iN",
+   "year": 1788,
+   "year_to": 1798,
+   "letters": "V, W",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík podle písmen, uvnitř písmene po letech. Uvádí dítě, rodiče, ves, datum, knihu a stranu.",
+  "Údaj archivu uvádí ještě řadu vsí farnosti.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

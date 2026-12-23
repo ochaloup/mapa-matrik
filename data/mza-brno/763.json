@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "763",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/763",
+ "signature": "9742",
+ "parish": "Smržice",
+ "district": "Prostějov",
+ "places": [
+  "Smržice"
+ ],
+ "place_codes": {
+  "Smržice": 151246
+ },
+ "records": {
+  "O": "1849–1908"
+ },
+ "scans": 249,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1895,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

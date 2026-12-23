@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mirosov-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/mirosov-15",
+ "signature": "Mirošov 15",
+ "parish": "Mirošov",
+ "district": "Rokycany",
+ "places": [
+  "Mirošov"
+ ],
+ "place_codes": {
+  "Mirošov": 95427
+ },
+ "records": {
+  "O": "1860–1871",
+  "iO": "1860–1871"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 306,
+   "type": "iO",
+   "year": 1860,
+   "year_to": 1871,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "iO",
+   "year": 1866,
+   "year_to": 1869,
+   "letters": "U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 311,
+   "type": "iO",
+   "year": 1860,
+   "year_to": 1871,
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 312,
+   "type": "iO",
+   "year": 1860,
+   "year_to": 1871,
+   "letters": "Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík je společný pro celou farnost, ves je u zápisu.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

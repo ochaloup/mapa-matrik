@@ -7,24 +7,117 @@
  "signature": "Rokycany 47, Matrika zemřelých Index zemřelých",
  "parish": "Rokycany",
  "records": {
-  "Z": "1904"
+  "Z": "1898–1913",
+  "iZ": "1894–1937"
  },
  "points": [
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1898,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1898,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1901,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
   {
    "scan": 72,
    "type": "Z",
    "year": 1904,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1907,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1913,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 252,
+   "type": "iZ",
+   "year": 1905,
+   "year_to": 1937,
+   "letters": "H,",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 256,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1912,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 257,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1928,
+   "letters": "K,",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 258,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1928,
+   "letters": "L,",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "iZ",
+   "year": 1895,
+   "year_to": 1922,
+   "letters": "O",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Vsi jsou zapsané společně, ves je u každého zápisu.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "chronological",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kamenný Újezd",
+  "Kocanda",
+  "Klabava"
  ]
 }

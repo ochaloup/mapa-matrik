@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3650",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3650",
+ "signature": "793",
+ "parish": "Sloup",
+ "district": "Blansko",
+ "places": [
+  "Sloup"
+ ],
+ "place_codes": {
+  "Sloup": 150665
+ },
+ "records": {
+  "Z": "1784–1851"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1785,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1795,
+   "place": "Němčice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

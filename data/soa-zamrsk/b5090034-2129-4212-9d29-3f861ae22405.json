@@ -1,0 +1,562 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b5090034-2129-4212-9d29-3f861ae22405",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b5090034-2129-4212-9d29-3f861ae22405",
+ "signature": "1767",
+ "parish": "Choltice",
+ "district": "Pardubice",
+ "places": [
+  "Choltice",
+  "Luhy"
+ ],
+ "place_codes": {
+  "Choltice": 52361
+ },
+ "records": {
+  "O": "1844–1867"
+ },
+ "scans": 69,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1844,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1844,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1845,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1845,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1845,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1845,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1846,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1846,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1846,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1847,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1847,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1848,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1848,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1848,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1848,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1849,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1849,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1849,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1849,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1850,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1850,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1850,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1850,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1851,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1851,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1851,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1851,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1851,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1851,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1852,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1852,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1852,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1853,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1853,
+   "months": "V–IX",
+   "note": "zářijový zápis je přeškrtnutý",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1853,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1854,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1854,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1854,
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1854,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1855,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1855,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1855,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1855,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1856,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1856,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1856,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1856,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1856,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1857,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1857,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1857,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1858,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1858,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1858,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1859,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1859,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1860,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1860,
+   "months": "V–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1861,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1861,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1862,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1862,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1863,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1863,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1863,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1863,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1863,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1864,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1864,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1865,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1865,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1865,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1867,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1867,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1867,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Na jedné dvoustraně jsou jen dva až pět sňatků. Titulní list je na snímku 3.",
+  "Za rok 1866 je na snímku 65 jen nadpis, žádná svatba zapsaná není.",
+  "Na snímku 69 je potvrzení o počtu listů z června 1856."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

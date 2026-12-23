@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b6103846-ff04-4aff-8d33-85669f276c79",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b6103846-ff04-4aff-8d33-85669f276c79",
+ "signature": "4404",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Stojice"
+ ],
+ "place_codes": {
+  "Stojice": 155586
+ },
+ "records": {
+  "N": "1844–1883"
+ },
+ "scans": 148,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1872,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1873,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1873,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1873,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1874,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1875,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1875,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1876,
+   "months": "II",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo strany vpravo = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

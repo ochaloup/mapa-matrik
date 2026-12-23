@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12673",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12673",
+ "signature": "100",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Horní Lhota"
+ ],
+ "place_codes": {
+  "Horní Lhota": 43273
+ },
+ "records": {
+  "Z": "1905–1949"
+ },
+ "scans": 43,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1912,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1913,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1921,
+   "months": "XII",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1924,
+   "months": "III",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1927,
+   "months": "VIII",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

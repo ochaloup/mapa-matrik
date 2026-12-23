@@ -1,0 +1,2039 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e8fb0bcc-4835-47cf-9b92-31aa813502de",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e8fb0bcc-4835-47cf-9b92-31aa813502de",
+ "signature": "R 8-8281",
+ "parish": "evangelická fara Horní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Jehnědí",
+  "Hrádek",
+  "Horky",
+  "Běstovice",
+  "Chotěšiny",
+  "Horní Jelení",
+  "Koldín",
+  "Malá Čermná",
+  "Nasavrky",
+  "Prochody",
+  "Seč",
+  "Skořenice",
+  "Voděrady",
+  "Volešná",
+  "Újezd u Chocně",
+  "České Heřmanice",
+  "Derflík"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Horky": 42111,
+  "Džbánov": 34339,
+  "Jehnědí": 58190,
+  "Hrádek": 58181,
+  "Voděrady": 184233,
+  "Skořenice": 148521,
+  "Nasavrky": 101648,
+  "České Heřmanice": 22560,
+  "Seč": 146480,
+  "Chotěšiny": 53104,
+  "Koldín": 68039,
+  "Běstovice": 3239,
+  "Újezd u Chocně": 173941,
+  "Prochody": 173932,
+  "Horní Jelení": 42986,
+  "Malá Čermná": 19780
+ },
+ "records": {
+  "N": "1783–1813",
+  "O": "1783–1813",
+  "Z": "1783–1813",
+  "iN": "1783–1813",
+  "iO": "1783–1813",
+  "iZ": "1783–1813"
+ },
+ "scans": 219,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1795,
+   "note": "vpravo jiná ves, název v nadpisu nejistý",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1784,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1785,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1785,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1786,
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1787,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1787,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1788,
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1789,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1789,
+   "months": "V–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1793,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1794,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1795,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1796,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1797,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1798,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1798,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1799,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1800,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1801,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1801,
+   "months": "XI–XII",
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1808,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1810,
+   "year_to": 1811,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1795,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1795,
+   "year_to": 1800,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1801,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1802,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1803,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1810,
+   "place": "Dolní Sloupnice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1811,
+   "place": "Dolní Sloupnice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1812,
+   "place": "Dolní Sloupnice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1813,
+   "place": "Dolní Sloupnice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "A, B, Č",
+   "note": "vpravo, začátek rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 201,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "Č, D, E, F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "F, H, Ch, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "L, M, N, O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "O, P, R, S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "S, T, V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "V, W, Z",
+   "note": "konec rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "iO",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "B-H",
+   "note": "začátek rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "iO",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "H-R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "iO",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "R, S, Š, T, V, Z",
+   "note": "vlevo, konec rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "iZ",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "A, B, Č, D",
+   "note": "vpravo, začátek rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "iZ",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "D, F, H, Ch, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "iZ",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "J, K, L, M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "iZ",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "M-R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "iZ",
+   "year": 1783,
+   "year_to": 1813,
+   "letters": "R, S, Š, T, V, Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1790,
+   "place": "Jehnědí",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1791,
+   "place": "Jehnědí",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1792,
+   "place": "Jehnědí",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1793,
+   "place": "Jehnědí",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1794,
+   "place": "Jehnědí",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1798,
+   "months": "II–III",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1807,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1808,
+   "place": "Jehnědí",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1809,
+   "place": "Jehnědí",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1810,
+   "place": "Jehnědí",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1811,
+   "place": "Jehnědí",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1802,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1804,
+   "place": "Horní Sloupnice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1790,
+   "place": "Dolní Sloupnice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1791,
+   "place": "Dolní Sloupnice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1791,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1792,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1793,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1794,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1796,
+   "months": "I–XI",
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1800,
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1801,
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1802,
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1804,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1805,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1806,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1807,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1808,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1809,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1809,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1810,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1811,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1811,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1812,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1813,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1790,
+   "place": "Jehnědí",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1791,
+   "place": "Jehnědí",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1792,
+   "place": "Jehnědí",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1793,
+   "place": "Jehnědí",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1793,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1794,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1795,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1796,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1797,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1797,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1798,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1799,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1790,
+   "place": "Džbánov",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1791,
+   "place": "Džbánov",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1792,
+   "place": "Džbánov",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1793,
+   "place": "Džbánov",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1794,
+   "place": "Džbánov",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1799,
+   "place": "Džbánov",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1810,
+   "place": "Džbánov",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1791,
+   "place": "Voděrady",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1792,
+   "place": "Voděrady",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1793,
+   "place": "Voděrady",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1794,
+   "place": "Voděrady",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1795,
+   "place": "Voděrady",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1796,
+   "place": "Voděrady",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1796,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1797,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1798,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1799,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1800,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1802,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1803,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1804,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1805,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1806,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1807,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1808,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1810,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1811,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1812,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1813,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1790,
+   "place": "Jehnědí",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1791,
+   "place": "Jehnědí",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1792,
+   "place": "Jehnědí",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1793,
+   "place": "Jehnědí",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1794,
+   "place": "Jehnědí",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1795,
+   "place": "Jehnědí",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1797,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1798,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1799,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1800,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1802,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1806,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1813,
+   "place": "Jehnědí",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1795,
+   "place": "Hrádek",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1797,
+   "place": "Hrádek",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1799,
+   "place": "Hrádek",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1802,
+   "place": "Hrádek",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1804,
+   "place": "Hrádek",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1810,
+   "place": "Hrádek",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1805,
+   "place": "České Heřmanice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1801,
+   "place": "Nasavrky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1796,
+   "place": "Skořenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1808,
+   "place": "Skořenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1801,
+   "place": "Seč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1808,
+   "place": "Seč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1793,
+   "place": "Volešná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1794,
+   "place": "Volešná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1806,
+   "place": "Volešná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1810,
+   "place": "Volešná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1812,
+   "place": "Volešná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1786,
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1787,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1788,
+   "months": "IV–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1789,
+   "months": "XI–XII",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1790,
+   "place": "Horní Sloupnice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1791,
+   "place": "Horní Sloupnice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1797,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1798,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1799,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1799,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1800,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1801,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1802,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1803,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1804,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1805,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1808,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1809,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1810,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1810,
+   "months": "I–XI",
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1810,
+   "place": "Horní Sloupnice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1811,
+   "place": "Horní Sloupnice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1790,
+   "place": "Dolní Sloupnice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1791,
+   "place": "Dolní Sloupnice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1792,
+   "place": "Dolní Sloupnice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1808,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1809,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1810,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1812,
+   "place": "Džbánov",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1813,
+   "place": "Džbánov",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1790,
+   "place": "Voděrady",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1791,
+   "place": "Voděrady",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1792,
+   "place": "Voděrady",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1793,
+   "place": "Voděrady",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1810,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1811,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1812,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1813,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1813,
+   "months": "III–IV",
+   "place": "Voděrady",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1790,
+   "place": "Hrádek",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1792,
+   "place": "Hrádek",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1796,
+   "place": "Hrádek",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1797,
+   "place": "Hrádek",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1798,
+   "place": "Hrádek",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1800,
+   "place": "Hrádek",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1800,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1801,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1802,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1804,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1805,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1806,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1808,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1810,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1811,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1798,
+   "place": "Chotěšiny",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1801,
+   "place": "Chotěšiny",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1804,
+   "place": "Chotěšiny",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1806,
+   "place": "Chotěšiny",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1807,
+   "place": "Chotěšiny",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1808,
+   "place": "Chotěšiny",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1804,
+   "place": "Nasavrky",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1807,
+   "place": "Nasavrky",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1811,
+   "place": "Nasavrky",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1802,
+   "place": "Koldín",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1803,
+   "place": "Koldín",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1793,
+   "place": "Skořenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1794,
+   "place": "Skořenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1797,
+   "place": "Skořenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1798,
+   "place": "Skořenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1799,
+   "place": "Skořenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1802,
+   "place": "Skořenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1804,
+   "place": "Skořenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1807,
+   "place": "Skořenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1808,
+   "place": "Skořenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1814,
+   "place": "Běstovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1805,
+   "place": "Újezd u Chocně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1806,
+   "place": "Újezd u Chocně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1807,
+   "place": "Újezd u Chocně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1809,
+   "place": "Újezd u Chocně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1812,
+   "place": "Újezd u Chocně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1813,
+   "place": "Újezd u Chocně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1790,
+   "place": "Prochody",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1791,
+   "place": "Prochody",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1793,
+   "place": "Prochody",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1794,
+   "place": "Prochody",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1796,
+   "place": "Prochody",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1797,
+   "place": "Prochody",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1805,
+   "place": "Prochody",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1810,
+   "place": "Prochody",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1796,
+   "place": "České Heřmanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1798,
+   "place": "České Heřmanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1799,
+   "place": "České Heřmanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1800,
+   "place": "České Heřmanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1805,
+   "place": "České Heřmanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1798,
+   "place": "Horní Jelení",
+   "note": "i Dolní Jelení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1806,
+   "place": "Horní Jelení",
+   "note": "i Dolní Jelení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1809,
+   "place": "Horní Jelení",
+   "note": "i Dolní Jelení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1810,
+   "place": "Horní Jelení",
+   "note": "i Dolní Jelení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1811,
+   "place": "Malá Čermná",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1812,
+   "place": "Malá Čermná",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1793,
+   "place": "Volešná",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1795,
+   "place": "Volešná",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1796,
+   "place": "Volešná",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1799,
+   "place": "Volešná",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1800,
+   "place": "Volešná",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1812,
+   "place": "Volešná",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1811,
+   "place": "Horní Jelení",
+   "note": "vlevo, i Dolní Jelení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1799,
+   "year_to": 1811,
+   "place": "Derflík",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Do konce roku 1789 společně, od roku 1790 má každá ves vlastní oddíl.",
+  "Rejstříky na konci knihy jsou jen seznamy jmen se stranou, bez let.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Snímky 16, 17 a 22: soupis evangelických rodin podle obcí (Sloupnice, Voděrady, Džbánov) s věkem a číslem domu.",
+  "Snímky 215–217 jsou vložený dotazník z roku 1943. Na snímku 217 je seznam všech obcí s čísly stran a lety pro tuto knihu (I) i pro R 8-8282 (II).",
+  "Na snímku 66 je poškozený list, na snímku 196 soupis představených sboru z roku 1783."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

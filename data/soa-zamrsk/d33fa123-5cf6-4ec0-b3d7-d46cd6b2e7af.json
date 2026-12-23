@@ -1,0 +1,176 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d33fa123-5cf6-4ec0-b3d7-d46cd6b2e7af",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d33fa123-5cf6-4ec0-b3d7-d46cd6b2e7af",
+ "signature": "1520",
+ "parish": "Pardubice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice",
+  "Zelené Předměstí",
+  "Bílé Předměstí",
+  "Svítkov"
+ ],
+ "place_codes": {
+  "Zelené Předměstí": 490351,
+  "Bílé Předměstí": 490334,
+  "Svítkov": 118036
+ },
+ "records": {
+  "O": "1808–1836"
+ },
+ "scans": 168,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1831,
+   "months": "VIII–XI",
+   "place": "Zelené Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1834,
+   "months": "V–VIII",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1816,
+   "months": "I–VII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1817,
+   "months": "V–XI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1818,
+   "months": "IV–VI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1818,
+   "months": "VI–IX",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1819,
+   "months": "I–XI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1820,
+   "months": "I",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1820,
+   "months": "I–VI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1821,
+   "months": "I–VIII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1822,
+   "months": "V–IX",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1823,
+   "months": "IV",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1823,
+   "months": "V–VI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1826,
+   "months": "XI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1827,
+   "months": "I–II",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1827,
+   "months": "V–X",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1828,
+   "months": "II–XI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každé místo má vlastní oddíl.",
+  "Číslo strany vpravo = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

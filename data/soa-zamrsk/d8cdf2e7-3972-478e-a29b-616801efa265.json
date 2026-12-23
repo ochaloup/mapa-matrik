@@ -25,79 +25,82 @@
   "Z": "1706–1780"
  },
  "notes": [
-  "Oddaní fol. 1–~135 na sn. ~4–140 (fol. N ≈ sn. N+4), za nimi křtění; rejstříky v sign. 529A (N) a 529C (O)."
+  "Oddaní fol. 1–~135 na sn. ~4–140 (fol. N ≈ sn. N+4), za nimi křtění; rejstříky v sign. 529A (N) a 529C (O).",
+  "Zemřelí jsou až za křty; na snímku 518 je rok 1708, na snímku 681 rok 1774.",
+  "Snímky 11 a 12 ukazují tutéž dvojstranu, jednou s vloženým lístkem.",
+  "Na snímcích 611 a 612 (zemřelí, březen až květen) rok není; podle pořadí jde o léta 1755–1765.",
+  "Měsíce u bodů od ochaloup jsou od prvního do posledního na snímku."
  ],
  "points": [
   {
-   "scan": 31,
-   "type": "O",
-   "year": 1725,
-   "months": "II",
-   "page": "fol. 27",
-   "by": "xrojar-byte"
+   "scan": 170,
+   "type": "N",
+   "year": 1709,
+   "months": "IV–VII",
+   "by": "ochaloup"
   },
   {
-   "scan": 42,
-   "type": "O",
-   "year": 1733,
-   "months": "X",
-   "by": "pe-pan"
+   "scan": 190,
+   "type": "N",
+   "year": 1713,
+   "months": "III–VII",
+   "by": "ochaloup"
   },
   {
-   "scan": 56,
-   "type": "O",
-   "year": 1749,
+   "scan": 194,
+   "type": "N",
+   "year": 1714,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1715,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1716,
    "months": "I",
-   "by": "pe-pan"
+   "by": "ochaloup"
   },
   {
-   "scan": 62,
-   "type": "O",
-   "year": 1751,
-   "months": "II",
-   "page": "fol. 58",
-   "place": "Čeradice",
-   "by": "xrojar-byte"
+   "scan": 198,
+   "type": "N",
+   "year": 1716,
+   "months": "II–VI",
+   "by": "ochaloup"
   },
   {
-   "scan": 73,
-   "type": "O",
-   "year": 1755,
-   "months": "IX",
-   "page": "fol. 69",
-   "place": "Litětiny",
-   "by": "xrojar-byte"
+   "scan": 200,
+   "type": "N",
+   "year": 1716,
+   "months": "XI–XII",
+   "by": "ochaloup"
   },
   {
-   "scan": 122,
-   "type": "O",
-   "year": 1772,
-   "months": "VI",
-   "page": "fol. 118",
-   "place": "Litětiny",
-   "by": "xrojar-byte"
+   "scan": 200,
+   "type": "N",
+   "year": 1717,
+   "months": "I–III",
+   "by": "ochaloup"
   },
   {
-   "scan": 128,
-   "type": "O",
-   "year": 1776,
-   "months": "II",
-   "page": "fol. 124",
-   "by": "xrojar-byte"
+   "scan": 201,
+   "type": "N",
+   "year": 1717,
+   "months": "III–VI",
+   "by": "ochaloup"
   },
   {
-   "scan": 130,
-   "type": "O",
-   "year": 1777,
-   "months": "II",
-   "by": "pe-pan"
-  },
-  {
-   "scan": 133,
-   "type": "O",
-   "year": 1778,
-   "months": "II",
-   "by": "pe-pan"
+   "scan": 202,
+   "type": "N",
+   "year": 1717,
+   "months": "VII–XI",
+   "by": "ochaloup"
   },
   {
    "scan": 261,
@@ -116,11 +119,81 @@
    "by": "xrojar-byte"
   },
   {
+   "scan": 275,
+   "type": "N",
+   "year": 1741,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 276,
+   "type": "N",
+   "year": 1741,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 277,
+   "type": "N",
+   "year": 1741,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 277,
+   "type": "N",
+   "year": 1742,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1743,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1745,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
    "scan": 299,
    "type": "N",
    "year": 1748,
    "months": "VIII",
    "by": "xrojar-byte"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1748,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 301,
+   "type": "N",
+   "year": 1748,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 301,
+   "type": "N",
+   "year": 1749,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 302,
+   "type": "N",
+   "year": 1749,
+   "months": "II–III",
+   "by": "ochaloup"
   },
   {
    "scan": 303,
@@ -137,6 +210,13 @@
    "page": "fol. 319",
    "place": "Čeradice",
    "by": "xrojar-byte"
+  },
+  {
+   "scan": 340,
+   "type": "N",
+   "year": 1756,
+   "months": "VIII–X",
+   "by": "ochaloup"
   },
   {
    "scan": 367,
@@ -176,6 +256,450 @@
    "months": "VII",
    "place": "Horní Roveň",
    "by": "xrojar-byte"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1706,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1707,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1707,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1707,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1708,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1708,
+   "months": "I–IX",
+   "note": "na snímku je vložený lístek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1708,
+   "months": "I–IX",
+   "note": "táž dvojstrana jako snímek 11",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1708,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1709,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1709,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1709,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1710,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1723,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1724,
+   "months": "II–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1725,
+   "months": "II",
+   "page": "fol. 27",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1733,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1734,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1735,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1735,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1736,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1737,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1738,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1739,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1749,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1751,
+   "months": "II",
+   "page": "fol. 58",
+   "place": "Čeradice",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1755,
+   "months": "IX",
+   "page": "fol. 69",
+   "place": "Litětiny",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1764,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1765,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1772,
+   "months": "VI",
+   "page": "fol. 118",
+   "place": "Litětiny",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1776,
+   "months": "II",
+   "page": "fol. 124",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1777,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1778,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 518,
+   "type": "Z",
+   "year": 1708,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 518,
+   "type": "Z",
+   "year": 1709,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 522,
+   "type": "Z",
+   "year": 1710,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 522,
+   "type": "Z",
+   "year": 1711,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 529,
+   "type": "Z",
+   "year": 1714,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 529,
+   "type": "Z",
+   "year": 1715,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 546,
+   "type": "Z",
+   "year": 1725,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 546,
+   "type": "Z",
+   "year": 1726,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 550,
+   "type": "Z",
+   "year": 1728,
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 551,
+   "type": "Z",
+   "year": 1729,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 555,
+   "type": "Z",
+   "year": 1731,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 555,
+   "type": "Z",
+   "year": 1732,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 556,
+   "type": "Z",
+   "year": 1732,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 557,
+   "type": "Z",
+   "year": 1732,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 557,
+   "type": "Z",
+   "year": 1733,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 562,
+   "type": "Z",
+   "year": 1737,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 564,
+   "type": "Z",
+   "year": 1738,
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 564,
+   "type": "Z",
+   "year": 1739,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 565,
+   "type": "Z",
+   "year": 1739,
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 565,
+   "type": "Z",
+   "year": 1740,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 591,
+   "type": "Z",
+   "year": 1750,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 591,
+   "type": "Z",
+   "year": 1751,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 602,
+   "type": "Z",
+   "year": 1755,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 603,
+   "type": "Z",
+   "year": 1755,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 642,
+   "type": "Z",
+   "year": 1765,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 642,
+   "type": "Z",
+   "year": 1766,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 675,
+   "type": "Z",
+   "year": 1773,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 676,
+   "type": "Z",
+   "year": 1773,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 680,
+   "type": "Z",
+   "year": 1774,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 681,
+   "type": "Z",
+   "year": 1774,
+   "months": "X–XII",
+   "by": "ochaloup"
   }
  ],
  "sources": [
@@ -190,6 +714,13 @@
   {
    "by": "xrojar-byte",
    "date": "2026-12-10"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
- ]
+ ],
+ "language": "čeština",
+ "order": "chronological",
+ "scans": 706
 }

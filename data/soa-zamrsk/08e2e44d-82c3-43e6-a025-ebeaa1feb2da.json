@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "08e2e44d-82c3-43e6-a025-ebeaa1feb2da",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/08e2e44d-82c3-43e6-a025-ebeaa1feb2da",
+ "signature": "R 2-12",
+ "parish": "evangelická fara Bučina",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Bučina"
+ ],
+ "place_codes": {
+  "Bučina": 15156
+ },
+ "records": {
+  "Z": "1882–1888",
+  "iZ": "1882–1888"
+ },
+ "scans": 53,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1888,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "iZ",
+   "year": 1883,
+   "letters": "A-Ž",
+   "note": "konec roku, vpravo předtištěný rok 1884 bez jmen",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi dohromady podle data. Rejstřík je na konci knihy po jednotlivých letech.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

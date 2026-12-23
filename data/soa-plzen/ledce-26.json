@@ -1,0 +1,173 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "ledce-26",
+ "url": "https://www.portafontium.eu/register/soap-pn/ledce-26",
+ "signature": "Ledce 26",
+ "parish": "Ledce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Ledce"
+ ],
+ "place_codes": {
+  "Ledce": 79634
+ },
+ "records": {
+  "iN": "1693–1769",
+  "iO": "1693–1804",
+  "iZ": "1693–1761"
+ },
+ "scans": 19,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1693,
+   "year_to": 1704,
+   "letters": "M–Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1769,
+   "letters": "A–D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1769,
+   "letters": "D–K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1769,
+   "letters": "K–S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1769,
+   "letters": "S–Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1693,
+   "year_to": 1704,
+   "letters": "B–Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1704,
+   "year_to": 1730,
+   "letters": "A–R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1704,
+   "year_to": 1730,
+   "letters": "R–Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iO",
+   "year": 1730,
+   "year_to": 1760,
+   "letters": "A–K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iO",
+   "year": 1730,
+   "year_to": 1760,
+   "letters": "K–Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1760,
+   "year_to": 1804,
+   "letters": "A–J",
+   "note": "snímek 16 je táž strana s vloženým lístkem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iZ",
+   "year": 1693,
+   "year_to": 1704,
+   "letters": "B–Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iZ",
+   "year": 1704,
+   "year_to": 1730,
+   "letters": "A–K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iZ",
+   "year": 1704,
+   "year_to": 1730,
+   "letters": "K–R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iZ",
+   "year": 1730,
+   "year_to": 1761,
+   "letters": "A–H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iZ",
+   "year": 1730,
+   "year_to": 1761,
+   "letters": "H–P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iZ",
+   "year": 1730,
+   "year_to": 1761,
+   "letters": "P–Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík farnosti sepsaný roku 1858, čísla jsou strany v matrikách.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

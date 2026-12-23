@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "28ddbae6-6553-4b4b-a392-6dc5c5a24fff",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/28ddbae6-6553-4b4b-a392-6dc5c5a24fff",
+ "signature": "1677",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Sádek",
+  "Kamenec u Poličky"
+ ],
+ "place_codes": {
+  "Sádek": 145840,
+  "Kamenec u Poličky": 62413
+ },
+ "records": {
+  "Z": "1834–1836",
+  "iZ": "1834–1836"
+ },
+ "scans": 67,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1834,
+   "note": "titul",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1834,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1834,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1835,
+   "months": "VI–VIII",
+   "note": "Polička město a obě předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iZ",
+   "year": 1834,
+   "year_to": 1836,
+   "letters": "L, M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iZ",
+   "year": 1834,
+   "letters": "N, O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "iZ",
+   "year": 1834,
+   "year_to": 1836,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iZ",
+   "year": 1834,
+   "year_to": 1836,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "iZ",
+   "year": 1834,
+   "year_to": 1836,
+   "letters": "T",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík je na konci knihy.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

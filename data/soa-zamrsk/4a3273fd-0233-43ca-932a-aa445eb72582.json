@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4a3273fd-0233-43ca-932a-aa445eb72582",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4a3273fd-0233-43ca-932a-aa445eb72582",
+ "signature": "951",
+ "parish": "Chrudim",
+ "district": "Chrudim",
+ "places": [
+  "Chrudim",
+  "Bylany",
+  "Dřenice",
+  "Kočí",
+  "Markovice",
+  "Orel",
+  "Sobětuchy",
+  "Topol",
+  "Trpišov",
+  "Třibřichy",
+  "Vestec",
+  "Vlčnov",
+  "Slatiňany",
+  "Škrovád"
+ ],
+ "place_codes": {
+  "Bylany": 16560,
+  "Dřenice": 32832,
+  "Kočí": 67636,
+  "Orel": 112089,
+  "Sobětuchy": 151963,
+  "Topol": 67644,
+  "Trpišov": 160717,
+  "Třibřichy": 32859,
+  "Vlčnov": 112097,
+  "Slatiňany": 149799,
+  "Škrovád": 149802
+ },
+ "records": {
+  "N": "1735–1750",
+  "O": "1735–1750",
+  "Z": "1735–1750"
+ },
+ "scans": 356,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1739,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1739,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1740,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1740,
+   "months": "IV–V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty a úmrtí mají vlastní číslování folií. V křtech je folio = snímek − 63, v úmrtích snímek − 207.",
+  "Křty na sn. 170 (září a říjen) a 200 (listopad a prosinec) nemají na straně napsaný rok, proto tu body chybí.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

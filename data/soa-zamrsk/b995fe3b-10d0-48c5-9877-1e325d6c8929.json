@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b995fe3b-10d0-48c5-9877-1e325d6c8929",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b995fe3b-10d0-48c5-9877-1e325d6c8929",
+ "signature": "1265",
+ "parish": "Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Dolní Sloupnice",
+  "Horní Sloupnice",
+  "Džbánov",
+  "Vlčkov"
+ ],
+ "place_codes": {
+  "Dolní Sloupnice": 30171,
+  "Horní Sloupnice": 44121,
+  "Vlčkov": 183831
+ },
+ "records": {
+  "N": "1748–1780",
+  "O": "1759–1797",
+  "Z": "1759–1800"
+ },
+ "scans": 353,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1761,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1764,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1767,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1768,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1768,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1768,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1769,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1769,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1770,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1770,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1770,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1772,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1773,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1760,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1760,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1761,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1761,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1764,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1775,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1785,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1790,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1791,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1768,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1782,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1799,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1800,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty, sňatky a úmrtí mají vlastní oddíly.",
+  "Číslo folia vpravo nahoře = snímek − 5 (sn. 153–290).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

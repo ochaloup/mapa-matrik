@@ -1,0 +1,617 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5836377d-3eb8-444c-9258-949f3aa19d87",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5836377d-3eb8-444c-9258-949f3aa19d87",
+ "signature": "1542",
+ "parish": "Rosice",
+ "district": "Pardubice",
+ "places": [
+  "Rosice",
+  "Svítkov",
+  "Trnová",
+  "Doubravice",
+  "Ohrazenice",
+  "Hrádek",
+  "Pohránov",
+  "Rybitví",
+  "Blatník"
+ ],
+ "place_codes": {
+  "Rosice": 141208,
+  "Svítkov": 118036,
+  "Trnová": 117951,
+  "Doubravice": 147371,
+  "Ohrazenice": 109321,
+  "Hrádek": 47333,
+  "Pohránov": 153061,
+  "Rybitví": 143855
+ },
+ "records": {
+  "O": "1784–1833"
+ },
+ "scans": 91,
+ "language": "čeština, latina, němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1784,
+   "note": "titul",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "title",
+   "year": 1784,
+   "note": "seznam vsí s čísly folií",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1784,
+   "months": "XI",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1785,
+   "months": "V–XI",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1786,
+   "months": "II–XII",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1787,
+   "months": "V–X",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1788,
+   "months": "I–XI",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1789,
+   "months": "V–X",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1790,
+   "months": "II–VII",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1792,
+   "months": "X–XI",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1793,
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1794,
+   "months": "I",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1800,
+   "months": "XI",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1801,
+   "months": "X–XI",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1826,
+   "months": "I–VIII",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1828,
+   "months": "I–V",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1829,
+   "months": "II–III",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1830,
+   "months": "II–IX",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1832,
+   "months": "V",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1833,
+   "months": "VI",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1833,
+   "months": "VI–X",
+   "place": "Rosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1833,
+   "months": "V",
+   "place": "Rosice",
+   "note": "židovský zápis",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1784,
+   "months": "XI",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1786,
+   "months": "I–XI",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1790,
+   "months": "II–VII",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1795,
+   "months": "IX",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1796,
+   "months": "I–IV",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1806,
+   "months": "V",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1808,
+   "months": "I",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1809,
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1811,
+   "months": "V",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1812,
+   "months": "I",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1824,
+   "months": "II–XI",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1825,
+   "months": "II",
+   "place": "Trnová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1796,
+   "months": "IX",
+   "place": "Doubravice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1799,
+   "months": "V–VIII",
+   "place": "Doubravice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1800,
+   "place": "Doubravice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1820,
+   "months": "VI–IX",
+   "place": "Doubravice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1825,
+   "months": "I–VIII",
+   "place": "Doubravice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1802,
+   "months": "IX",
+   "place": "Ohrazenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1803,
+   "place": "Ohrazenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1806,
+   "place": "Ohrazenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1807,
+   "months": "IV–VII",
+   "place": "Ohrazenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1827,
+   "months": "XI",
+   "place": "Ohrazenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1829,
+   "months": "II",
+   "place": "Ohrazenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1796,
+   "months": "IV",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1797,
+   "months": "V",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1799,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1804,
+   "months": "VIII",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1805,
+   "months": "VII",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1806,
+   "months": "VII–VIII",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1808,
+   "months": "V",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1817,
+   "months": "IV–VI",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1818,
+   "months": "I",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1819,
+   "months": "VI",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1820,
+   "months": "II",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1826,
+   "months": "XI",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1827,
+   "months": "V–VI",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1796,
+   "months": "V",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1798,
+   "months": "I–VII",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1799,
+   "months": "II",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1811,
+   "months": "X–XII",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1812,
+   "months": "X",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1813,
+   "months": "I–II",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1819,
+   "months": "VI–VIII",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1821,
+   "months": "II–XI",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1823,
+   "months": "I–XI",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1824,
+   "months": "VII–XI",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1825,
+   "months": "V",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1826,
+   "months": "IV",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "blank",
+   "year": 1826,
+   "note": "ověřovací doložka na konci knihy",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly podle vsí. Hrádek a Pohránov mají společný oddíl (zde pod Hrádkem), Rybitví, Blatníkovská Lhotka a Blatník také (zde pod Rybitvím). Oddíly Srnojedy a Krchleby jsou podle popisu archivu prázdné.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "dfd18b9f-db90-448a-aa1c-b6bad7921c1a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/dfd18b9f-db90-448a-aa1c-b6bad7921c1a",
+ "signature": "1418",
+ "parish": "Jezbořice",
+ "district": "Pardubice",
+ "places": [
+  "Jezbořice",
+  "Čepí",
+  "Barchov",
+  "Klešice",
+  "Staré Čívice"
+ ],
+ "place_codes": {
+  "Jezbořice": 59374,
+  "Čepí": 19585,
+  "Barchov": 906,
+  "Staré Čívice": 154172
+ },
+ "records": {
+  "Z": "1784–1800"
+ },
+ "scans": 51,
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–XII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1786,
+   "months": "III–XII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1787,
+   "months": "III–X",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1788,
+   "months": "II–VIII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1789,
+   "months": "II–IX",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1790,
+   "months": "I–II",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1790,
+   "months": "II–IX",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1791,
+   "months": "VIII–X",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1792,
+   "months": "I–XII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1792,
+   "months": "XII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1793,
+   "months": "II–XI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1794,
+   "months": "X–XII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1795,
+   "months": "IV–VI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1795,
+   "months": "VII–IX",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1796,
+   "months": "II–IV",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1797,
+   "months": "V–VIII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1798,
+   "months": "IV–XI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1799,
+   "months": "I–IV",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1799,
+   "months": "VII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1800,
+   "months": "I–XI",
+   "place": "Čepí",
+   "note": "vlevo, konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1785,
+   "months": "VII–XI",
+   "note": "ves není na straně napsaná, podle pořadí asi Čívice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1786,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1784,
+   "months": "X–XII",
+   "place": "Jezbořice",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–III",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1789,
+   "months": "XII",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1790,
+   "months": "I–IX",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–V",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl, vsi jsou podle abecedy.",
+  "Oddíl Čepí: strana vpravo = snímek + 13.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

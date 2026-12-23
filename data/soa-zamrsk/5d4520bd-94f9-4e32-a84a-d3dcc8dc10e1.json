@@ -1,0 +1,167 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5d4520bd-94f9-4e32-a84a-d3dcc8dc10e1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5d4520bd-94f9-4e32-a84a-d3dcc8dc10e1",
+ "signature": "8245",
+ "parish": "Třebosice",
+ "district": "Pardubice",
+ "places": [
+  "Třebosice",
+  "Staré Jesenčany",
+  "Starý Mateřov",
+  "Popkovice",
+  "Blato",
+  "Dubany",
+  "Dřenice"
+ ],
+ "place_codes": {
+  "Třebosice": 155080,
+  "Staré Jesenčany": 154415,
+  "Starý Mateřov": 155071,
+  "Popkovice": 321311,
+  "Blato": 94366,
+  "Dubany": 155063,
+  "Dřenice": 32832
+ },
+ "records": {
+  "iN": "1784–1897"
+ },
+ "scans": 60,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1790,
+   "letters": "H",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "year": 1790,
+   "year_to": 1802,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1803,
+   "year_to": 1813,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iN",
+   "year": 1813,
+   "year_to": 1828,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "year": 1828,
+   "year_to": 1840,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "iN",
+   "year": 1841,
+   "year_to": 1856,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1869,
+   "year_to": 1879,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1807,
+   "year_to": 1852,
+   "letters": "I, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1823,
+   "year_to": 1830,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iN",
+   "year": 1838,
+   "year_to": 1845,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "year": 1846,
+   "year_to": 1856,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "iN",
+   "year": 1856,
+   "year_to": 1862,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "iN",
+   "year": 1867,
+   "year_to": 1874,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iN",
+   "year": 1880,
+   "year_to": 1889,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1894,
+   "year_to": 1897,
+   "letters": "K",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

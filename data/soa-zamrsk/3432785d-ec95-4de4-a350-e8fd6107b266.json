@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3432785d-ec95-4de4-a350-e8fd6107b266",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3432785d-ec95-4de4-a350-e8fd6107b266",
+ "signature": "1586",
+ "parish": "Borová",
+ "district": "Svitavy",
+ "places": [
+  "Borová",
+  "Oldřiš"
+ ],
+ "place_codes": {
+  "Borová": 7722,
+  "Oldřiš": 110094
+ },
+ "records": {
+  "N": "1800–1833"
+ },
+ "scans": 381,
+ "language": "němčina, čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1803,
+   "months": "I–IV",
+   "place": "Oldřiš",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1810,
+   "months": "I–VIII",
+   "place": "Oldřiš",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1817,
+   "months": "IX–XII",
+   "place": "Oldřiš",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1818,
+   "months": "I",
+   "place": "Oldřiš",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1822,
+   "months": "IV–VII",
+   "place": "Oldřiš",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl. Borová je na začátku (nejméně do sn. 60), pak Oldřiš.",
+  "V oddílu Oldřiš: strana vpravo = snímek − 69.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

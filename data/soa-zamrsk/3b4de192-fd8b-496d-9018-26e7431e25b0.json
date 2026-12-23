@@ -1,0 +1,308 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3b4de192-fd8b-496d-9018-26e7431e25b0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3b4de192-fd8b-496d-9018-26e7431e25b0",
+ "signature": "4405",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Lepějovice",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Veselí": 180645
+ },
+ "records": {
+  "N": "1844–1892"
+ },
+ "scans": 146,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1870,
+   "months": "XI",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1871,
+   "months": "III–IV",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1871,
+   "months": "VI–XI",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1871,
+   "months": "XII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1872,
+   "months": "I–IV",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1872,
+   "months": "VI–IX",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1872,
+   "months": "IX–XII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1873,
+   "months": "I–VII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1873,
+   "months": "VII–XII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1874,
+   "months": "I–IV",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1874,
+   "months": "VI–X",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1874,
+   "months": "XII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1875,
+   "months": "I–III",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1875,
+   "months": "III–VI",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1875,
+   "months": "VIII–XI",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1875,
+   "months": "XI–XII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1876,
+   "months": "I–III",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1876,
+   "months": "IV–IX",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1876,
+   "months": "IX–XII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1877,
+   "months": "II",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1877,
+   "months": "II–V",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1877,
+   "months": "V–VIII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1877,
+   "months": "X–XII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1878,
+   "months": "I–II",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1878,
+   "months": "III–VI",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1878,
+   "months": "VI–IX",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1878,
+   "months": "X–XII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1879,
+   "months": "II",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1879,
+   "months": "II–V",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1879,
+   "months": "VI–VII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1879,
+   "months": "VIII–IX",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1879,
+   "months": "X–XI",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1879,
+   "months": "XI–XII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1880,
+   "months": "I–II",
+   "place": "Veselí",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Čísla stran: snímek = strana + 2.",
+  "Všechny prohlédnuté snímky (82–108) patří k vsi Veselí.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L41-10",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L41/10",
+ "parish": "Hodkovice nad Mohelkou",
+ "district": "Liberec",
+ "places": [
+  "Hodkovice nad Mohelkou",
+  "Bohdánkov",
+  "Jeřmanice",
+  "Pelíkovice",
+  "Petrašovice",
+  "Radoňovice",
+  "Radostín",
+  "Rydvaltice",
+  "Záskalí",
+  "Sedlejovice"
+ ],
+ "place_codes": {
+  "Hodkovice nad Mohelkou": 40347,
+  "Bohdánkov": 119628,
+  "Jeřmanice": 58581,
+  "Petrašovice": 119644,
+  "Radoňovice": 40355,
+  "Radostín": 138321,
+  "Záskalí": 40363,
+  "Sedlejovice": 138339
+ },
+ "records": {
+  "N": "1775–1829",
+  "Z": "1775–1829"
+ },
+ "language": "latina, němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1776,
+   "months": "I–II",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–III",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1789,
+   "months": "VI–VII",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1792,
+   "months": "XII",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1795,
+   "months": "X–XII",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1799,
+   "months": "I–IV",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1796,
+   "place": "Bohdánkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1786,
+   "months": "VI–XII",
+   "place": "Jeřmanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1798,
+   "place": "Pelíkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1798,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 301,
+   "type": "Z",
+   "year": 1798,
+   "months": "XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 301,
+   "type": "Z",
+   "year": 1799,
+   "months": "I–IV",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 303,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1788,
+   "place": "Radoňovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1790,
+   "place": "Radoňovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1792,
+   "place": "Radoňovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1791,
+   "place": "Radostín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1788,
+   "place": "Rydvaltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "place": "Záskalí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "Z",
+   "year": 1790,
+   "months": "X–XII",
+   "place": "Záskalí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–II",
+   "place": "Záskalí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 330,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1795,
+   "place": "Záskalí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1798,
+   "place": "Sedlejovice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Úmrtí do roku 1784 za celou farnost, potom oddíly po vsích. Od sn. asi 170 oddíl křtů (Taufmatrik) bez napsaného roku.",
+  "Na sn. 30 a 50 jsou úmrtí bez roku. Na sn. 250 je oddíl Gestržaby (?), listopad 1786; ves není určená.",
+  "Prohlédnuta jen část snímků; roky v records jsou z popisu archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

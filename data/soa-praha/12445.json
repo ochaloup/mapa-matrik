@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12445",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12445",
+ "signature": "Starý Kolín 21",
+ "parish": "Starý Kolín",
+ "district": "Kolín",
+ "places": [
+  "Starý Kolín"
+ ],
+ "place_codes": {
+  "Starý Kolín": 155055
+ },
+ "records": {
+  "N": "1859–1910"
+ },
+ "scans": 300,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 264,
+   "type": "N",
+   "year": 1904,
+   "months": "III",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

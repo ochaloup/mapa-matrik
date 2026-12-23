@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5660258f-c831-43fe-bf72-5d7376e279f6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5660258f-c831-43fe-bf72-5d7376e279f6",
+ "signature": "7584",
+ "parish": "Telecí",
+ "district": "Svitavy",
+ "places": [
+  "Telecí"
+ ],
+ "place_codes": {
+  "Telecí": 165701
+ },
+ "records": {
+  "N": "1857–1908"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1859,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1860,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1861,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1861,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1861,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1862,
+   "months": "III–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1862,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1862,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1863,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1863,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1863,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1864,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1864,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1865,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1865,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1865,
+   "months": "II–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1866,
+   "months": "I–V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Archiv uvádí i Landráty."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

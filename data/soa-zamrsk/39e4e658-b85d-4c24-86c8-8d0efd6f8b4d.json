@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "39e4e658-b85d-4c24-86c8-8d0efd6f8b4d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/39e4e658-b85d-4c24-86c8-8d0efd6f8b4d",
+ "signature": "7782",
+ "parish": "Skuteč",
+ "district": "Chrudim",
+ "places": [
+  "Skuteč"
+ ],
+ "place_codes": {
+  "Skuteč": 149161
+ },
+ "records": {
+  "O": "1902–1923"
+ },
+ "scans": 307,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 276,
+   "type": "O",
+   "year": 1922,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 277,
+   "type": "O",
+   "year": 1922,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 278,
+   "type": "O",
+   "year": 1922,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 279,
+   "type": "O",
+   "year": 1922,
+   "months": "II",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Snímky 279 a 280 zachycují tutéž dvoustranu, na každém leží jiná strana vloženého oznámení o sňatku.",
+  "Údaj archivu uvádí ještě řadu vsí farnosti.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

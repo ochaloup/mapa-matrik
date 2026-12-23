@@ -1,0 +1,332 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cb667a97-506b-4ed6-a0b8-e7d7b3b90bb2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cb667a97-506b-4ed6-a0b8-e7d7b3b90bb2",
+ "signature": "1534",
+ "parish": "Pardubice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice"
+ ],
+ "place_codes": {},
+ "records": {
+  "iN": "1633–1766"
+ },
+ "scans": 294,
+ "language": "latina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1736,
+   "year_to": 1747,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "iN",
+   "year": 1636,
+   "year_to": 1765,
+   "letters": "E",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "year": 1633,
+   "year_to": 1706,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "iN",
+   "year": 1729,
+   "year_to": 1744,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1760,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iN",
+   "year": 1665,
+   "year_to": 1678,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1709,
+   "year_to": 1713,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "iN",
+   "year": 1712,
+   "year_to": 1717,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iN",
+   "year": 1717,
+   "year_to": 1720,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "iN",
+   "year": 1728,
+   "year_to": 1733,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "iN",
+   "year": 1665,
+   "year_to": 1728,
+   "letters": "Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "iN",
+   "year": 1633,
+   "year_to": 1702,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "iN",
+   "year": 1710,
+   "year_to": 1717,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "iN",
+   "year": 1717,
+   "year_to": 1723,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "iN",
+   "year": 1723,
+   "year_to": 1729,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "iN",
+   "year": 1729,
+   "year_to": 1736,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "iN",
+   "year": 1736,
+   "year_to": 1741,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "iN",
+   "year": 1741,
+   "year_to": 1747,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "iN",
+   "year": 1747,
+   "year_to": 1753,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "iN",
+   "year": 1753,
+   "year_to": 1760,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "iN",
+   "year": 1761,
+   "year_to": 1766,
+   "letters": "N",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "iN",
+   "year": 1660,
+   "year_to": 1762,
+   "letters": "O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 174,
+   "type": "iN",
+   "year": 1675,
+   "year_to": 1690,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "iN",
+   "year": 1746,
+   "year_to": 1750,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 223,
+   "type": "iN",
+   "year": 1721,
+   "year_to": 1726,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 224,
+   "type": "iN",
+   "year": 1726,
+   "year_to": 1731,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 225,
+   "type": "iN",
+   "year": 1731,
+   "year_to": 1736,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 226,
+   "type": "iN",
+   "year": 1736,
+   "year_to": 1740,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 227,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1745,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 228,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1749,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 229,
+   "type": "iN",
+   "year": 1749,
+   "year_to": 1754,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 241,
+   "type": "iN",
+   "year": 1729,
+   "year_to": 1738,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 242,
+   "type": "iN",
+   "year": 1739,
+   "year_to": 1745,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 243,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1755,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 244,
+   "type": "iN",
+   "year": 1756,
+   "year_to": 1760,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "iN",
+   "year": 1760,
+   "year_to": 1764,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 246,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1766,
+   "letters": "Š",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Samostatný rejstřík křtů pardubické fary, podle písmen a uvnitř písmene po letech. U zápisu jsou i rodiče, ves, kniha a folio.",
+  "Písmena S (sn. 222–228 a dál) a Š (sn. 238–246) mají vlastní oddíly.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

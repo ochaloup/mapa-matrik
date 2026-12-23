@@ -7,7 +7,8 @@
  "signature": "Dýšina 11, Matrika oddaných Index oddaných",
  "parish": "Dýšina",
  "records": {
-  "O": "1859–1869"
+  "O": "1853–1872",
+  "iO": "1853–1872"
  },
  "points": [
   {
@@ -23,15 +24,100 @@
    "year": 1859,
    "months": "IX",
    "by": "pe-pan"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1871,
+   "months": "II",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1872,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1872,
+   "note": "nadpis Horomyslice a Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "iO",
+   "year": 1870,
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "iO",
+   "year": 1854,
+   "year_to": 1872,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1870,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1872,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1872,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1872,
+   "letters": "U",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Rejstřík je společný pro celou farnost.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Plzeň-město",
+ "language": "čeština",
+ "order": "by_village",
+ "places": [
+  "Dýšina",
+  "Hrádek"
+ ],
+ "scans": 213
 }

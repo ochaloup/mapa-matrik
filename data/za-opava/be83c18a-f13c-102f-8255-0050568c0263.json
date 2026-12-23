@@ -1,0 +1,497 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83c18a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83c18a-f13c-102f-8255-0050568c0263",
+ "signature": "Bi IX 4",
+ "parish": "Plesná",
+ "district": "Ostrava-město",
+ "places": [
+  "Plesná",
+  "Děhylov",
+  "Dobroslavice",
+  "Jilešovice",
+  "Martinov",
+  "Pustkovec"
+ ],
+ "place_codes": {
+  "Plesná": 414093,
+  "Martinov": 115371,
+  "Pustkovec": 115304
+ },
+ "records": {
+  "O": "1780–1837"
+ },
+ "scans": 97,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1836,
+   "months": "X–XI",
+   "place": "Plesná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1837,
+   "months": "I",
+   "place": "Plesná",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1815,
+   "months": "X",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1816,
+   "months": "II–XI",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1817,
+   "months": "VI",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1818,
+   "months": "I–IX",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1819,
+   "months": "V–VIII",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1820,
+   "months": "V–VIII",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1821,
+   "months": "II–XI",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1822,
+   "months": "IX",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1823,
+   "months": "VII–X",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1824,
+   "months": "II–XI",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1825,
+   "months": "I",
+   "place": "Dobroslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1786,
+   "months": "V",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1792,
+   "months": "I",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1793,
+   "months": "IV–XI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1794,
+   "months": "I–XI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1795,
+   "months": "I–V",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1796,
+   "months": "I–VIII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1797,
+   "months": "I",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1797,
+   "months": "V–VII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1798,
+   "months": "II",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1799,
+   "months": "I–VI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1800,
+   "months": "I–XI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1801,
+   "months": "VII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1805,
+   "months": "I–VIII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1806,
+   "months": "IV–VIII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1807,
+   "months": "I–VIII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1807,
+   "months": "VIII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1811,
+   "months": "II–XI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1813,
+   "months": "V–IX",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1814,
+   "months": "II–VIII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1814,
+   "months": "X",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1817,
+   "months": "I–V",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1818,
+   "months": "VIII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1820,
+   "months": "II–X",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1821,
+   "months": "I–VI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1822,
+   "months": "II–IX",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1823,
+   "months": "IV–XI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1824,
+   "months": "IX–XI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1825,
+   "months": "XI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1826,
+   "months": "VIII–XI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1832,
+   "months": "VII–VIII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1833,
+   "months": "I–X",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1834,
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1792,
+   "months": "I–V",
+   "place": "Pustkovec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1793,
+   "months": "I–VI",
+   "place": "Pustkovec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1794,
+   "months": "II–VIII",
+   "place": "Pustkovec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1795,
+   "months": "I–X",
+   "place": "Pustkovec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1797,
+   "months": "I–XI",
+   "place": "Pustkovec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1787,
+   "months": "XI",
+   "place": "Jilešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "place": "Jilešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1789,
+   "months": "IX",
+   "place": "Jilešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1791,
+   "months": "VI–VII",
+   "place": "Jilešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1792,
+   "months": "I–X",
+   "place": "Jilešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1793,
+   "months": "I–X",
+   "place": "Jilešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1790,
+   "months": "II",
+   "place": "Martinov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Do dubna 1784 společně pro celou faru, potom po obcích: Plesná od sn. 6, Nová Plesná od sn. 20, Dobroslavice od sn. 30, Děhylov sn. 47–55, Martinov kolem sn. 63.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

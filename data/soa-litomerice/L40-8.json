@@ -1,0 +1,264 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L40-8",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L40/8",
+ "parish": "Hlavice",
+ "district": "Liberec",
+ "places": [
+  "Hlavice",
+  "Vápno",
+  "Budíkov",
+  "Hrubý Lesnov",
+  "Malý Lesnov",
+  "Těšnov",
+  "Náhlov"
+ ],
+ "place_codes": {
+  "Hlavice": 38971,
+  "Vápno": 39012,
+  "Budíkov": 408514,
+  "Hrubý Lesnov": 38989,
+  "Těšnov": 17655,
+  "Náhlov": 318442
+ },
+ "records": {
+  "O": "1829–1860"
+ },
+ "scans": 230,
+ "language": "čeština, němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1848,
+   "months": "II–XII",
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1849,
+   "months": "I",
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1849,
+   "months": "II–XII",
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1850,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1851,
+   "months": "I–V",
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1851,
+   "months": "VII–XII",
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1852,
+   "months": "I–VII",
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1840,
+   "months": "XI–XII",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1841,
+   "months": "I–IX",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1843,
+   "months": "XI–XII",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1844,
+   "months": "I–XI",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1845,
+   "months": "I–V",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1845,
+   "months": "II–XII",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1846,
+   "months": "I–II",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1856,
+   "months": "V–XI",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1829,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1830,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1831,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1832,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1833,
+   "months": "I–VI",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1843,
+   "months": "XI–XII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1844,
+   "months": "I–XI",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1852,
+   "months": "VI–XII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1853,
+   "months": "I–X",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1839,
+   "months": "IX–XI",
+   "place": "Malý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1853,
+   "months": "X–XII",
+   "place": "Těšnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1854,
+   "months": "I–XI",
+   "place": "Těšnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "O",
+   "year": 1837,
+   "months": "I–X",
+   "place": "Náhlov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Vápno je společně s Končinou.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

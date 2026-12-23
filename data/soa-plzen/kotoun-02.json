@@ -7,7 +7,7 @@
  "signature": "Kotouň 02",
  "parish": "Kotouň",
  "records": {
-  "N": "1681–1734",
+  "N": "1713–1726",
   "O": "1681–1734",
   "Z": "1681–1734"
  },
@@ -398,10 +398,88 @@
    "by": "pe-pan"
   },
   {
+   "scan": 60,
+   "type": "N",
+   "year": 1713,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1714,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
    "scan": 80,
    "type": "N",
    "year": 1724,
    "year_to": 1725,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1725,
+   "months": "IX–XII",
+   "note": "vpravo, pokračování křtů za oddanými",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1726,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1726,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1727,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1729,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1730,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1731,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1733,
+   "months": "I–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1734,
+   "months": "X",
    "by": "pe-pan"
   },
   {
@@ -608,58 +686,50 @@
    "by": "pe-pan"
   },
   {
+   "scan": 110,
+   "type": "O",
+   "year": 1726,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1727,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1727,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1728,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1728,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1729,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
    "scan": 113,
    "type": "O",
    "year": 1729,
-   "months": "X",
-   "by": "pe-pan"
-  },
-  {
-   "scan": 121,
-   "type": "N",
-   "year": 1726,
-   "months": "III",
-   "by": "pe-pan"
-  },
-  {
-   "scan": 123,
-   "type": "N",
-   "year": 1727,
-   "months": "XII",
-   "by": "pe-pan"
-  },
-  {
-   "scan": 127,
-   "type": "N",
-   "year": 1729,
-   "months": "VII",
-   "by": "pe-pan"
-  },
-  {
-   "scan": 129,
-   "type": "N",
-   "year": 1730,
-   "months": "II",
-   "by": "pe-pan"
-  },
-  {
-   "scan": 132,
-   "type": "N",
-   "year": 1731,
-   "months": "IV",
-   "by": "pe-pan"
-  },
-  {
-   "scan": 137,
-   "type": "N",
-   "year": 1733,
-   "months": "I–IV",
-   "by": "pe-pan"
-  },
-  {
-   "scan": 142,
-   "type": "N",
-   "year": 1734,
    "months": "X",
    "by": "pe-pan"
   },
@@ -899,6 +969,21 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Plzeň-jih",
+ "language": "čeština",
+ "order": "mixed",
+ "places": [
+  "Kotouň"
+ ],
+ "scans": 187,
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Křty od září 1725 pokračují až na snímku 120, za oddanými."
  ]
 }

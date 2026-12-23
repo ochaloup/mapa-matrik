@@ -86,15 +86,185 @@
    "year": 1806,
    "months": "III",
    "by": "pe-pan"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1796,
+   "months": "X–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1797,
+   "months": "I",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 340,
+   "type": "N",
+   "year": 1804,
+   "months": "XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 340,
+   "type": "N",
+   "year": 1805,
+   "months": "I–IV",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "N",
+   "year": 1797,
+   "months": "X–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "N",
+   "year": 1798,
+   "months": "I–V",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 353,
+   "type": "N",
+   "year": 1801,
+   "months": "IX–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 353,
+   "type": "N",
+   "year": 1802,
+   "months": "I–IV",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1803,
+   "months": "IV–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 356,
+   "type": "N",
+   "year": 1803,
+   "months": "X–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 356,
+   "type": "N",
+   "year": 1804,
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 356,
+   "type": "N",
+   "year": 1805,
+   "months": "I–VI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 357,
+   "type": "N",
+   "year": 1805,
+   "months": "IX–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 357,
+   "type": "N",
+   "year": 1806,
+   "months": "I–V",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 358,
+   "type": "N",
+   "year": 1806,
+   "months": "VI–XI",
+   "place": "Kocanda",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 366,
+   "type": "N",
+   "year": 1797,
+   "months": "IX–XII",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 367,
+   "type": "N",
+   "year": 1798,
+   "months": "I–II",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 368,
+   "type": "N",
+   "year": 1798,
+   "months": "II–VII",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 369,
+   "type": "N",
+   "year": 1798,
+   "months": "IX–XI",
+   "place": "Klabava",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Ves nadepsaná Augezd je dnešní Kamenný Újezd.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Rokycany",
+ "language": "němčina",
+ "order": "by_village",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kamenný Újezd",
+  "Kocanda",
+  "Klabava"
  ]
 }

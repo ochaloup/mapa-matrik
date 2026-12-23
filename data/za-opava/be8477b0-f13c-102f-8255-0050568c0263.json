@@ -1,0 +1,138 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8477b0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be8477b0-f13c-102f-8255-0050568c0263",
+ "signature": "Hr V 6",
+ "parish": "Pustá Polom",
+ "district": "Opava",
+ "places": [
+  "Pustá Polom",
+  "Budišovice",
+  "Hlubočec",
+  "Podvihov",
+  "Těškovice"
+ ],
+ "place_codes": {
+  "Pustá Polom": 136832,
+  "Budišovice": 15555,
+  "Hlubočec": 39501,
+  "Podvihov": 124630,
+  "Těškovice": 166782
+ },
+ "records": {
+  "N": "1806–1873"
+ },
+ "scans": 261,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1806,
+   "place": "Budišovice",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1806,
+   "months": "X",
+   "place": "Podvihov",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1809,
+   "months": "II",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1809,
+   "months": "X",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1811,
+   "months": "III",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1812,
+   "months": "VII",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1815,
+   "months": "III",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1815,
+   "year_to": 1816,
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1817,
+   "year_to": 1818,
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1818,
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1819,
+   "months": "X",
+   "place": "Podvihov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1866,
+   "year_to": 1867,
+   "place": "Podvihov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Asi do roku 1858 po obcích, potom po letech s oddíly A–E.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

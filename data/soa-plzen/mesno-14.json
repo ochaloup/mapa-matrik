@@ -1,0 +1,164 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mesno-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/mesno-14",
+ "signature": "Mešno 14",
+ "parish": "Mešno",
+ "district": "Rokycany",
+ "places": [
+  "Kakejcov",
+  "Kornatice",
+  "Mešno",
+  "Nevid",
+  "Příkosice"
+ ],
+ "place_codes": {
+  "Kakejcov": 93505,
+  "Kornatice": 93513,
+  "Mešno": 93521,
+  "Nevid": 104329,
+  "Příkosice": 136018
+ },
+ "records": {
+  "Z": "1893–1950"
+ },
+ "scans": 129,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1899,
+   "months": "II–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1900,
+   "months": "I–VII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1900,
+   "months": "VII–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1901,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1902,
+   "months": "I–II",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1902,
+   "months": "VI–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1903,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1904,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1905,
+   "months": "I–III",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1905,
+   "months": "VI–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1906,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1907,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1908,
+   "months": "I",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1908,
+   "months": "I–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1909,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1910,
+   "months": "I–IV",
+   "place": "Nevid",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíl Nevid jsou listy 137–164.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

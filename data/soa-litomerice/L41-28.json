@@ -1,0 +1,289 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L41-28",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L41/28",
+ "parish": "Hodkovice nad Mohelkou",
+ "district": "Liberec",
+ "places": [
+  "Petrašovice",
+  "Třtí"
+ ],
+ "place_codes": {
+  "Petrašovice": 119644,
+  "Třtí": 138347
+ },
+ "records": {
+  "O": "1800–1835"
+ },
+ "scans": 48,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1815,
+   "months": "X–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1816,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1817,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1818,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1819,
+   "months": "I–V",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1820,
+   "months": "VIII–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1821,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1822,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1823,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1824,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1825,
+   "months": "I–XI",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1826,
+   "months": "I–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1827,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1828,
+   "months": "I–XI",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1829,
+   "months": "II–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1830,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1831,
+   "months": "I",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1831,
+   "months": "II–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1832,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1833,
+   "months": "I–II",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1833,
+   "months": "II–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1834,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1835,
+   "months": "I–VI",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1826,
+   "months": "V–XII",
+   "place": "Třtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1827,
+   "place": "Třtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1828,
+   "place": "Třtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1829,
+   "place": "Třtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1830,
+   "place": "Třtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1831,
+   "place": "Třtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1832,
+   "place": "Třtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1833,
+   "place": "Třtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1834,
+   "place": "Třtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1835,
+   "months": "I–II",
+   "place": "Třtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "year": 1800,
+   "year_to": 1835,
+   "letters": "A–B",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Třtí má nadpis Gemeinde Wetterstein (v knize L41/7 na sn. 200 je nadpis Trztj oder Wetterstein). Rejstřík ženichů je novější opis.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e30b98e3-15a8-4d02-b1d0-40fb3f7f1c83",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e30b98e3-15a8-4d02-b1d0-40fb3f7f1c83",
+ "signature": "3187",
+ "parish": "Lanškroun",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Lanškroun"
+ ],
+ "place_codes": {},
+ "records": {
+  "Z": "1845–1877"
+ },
+ "scans": 579,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1846,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1846,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1855,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 359,
+   "type": "Z",
+   "year": 1864,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1864,
+   "months": "VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo strany vpravo = snímek − 5 na začátku knihy, − 6 kolem sn. 186 a − 7 kolem sn. 360.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

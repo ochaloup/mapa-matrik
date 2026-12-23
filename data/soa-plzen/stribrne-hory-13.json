@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stribrne-hory-13",
+ "url": "https://www.portafontium.eu/register/soap-pn/stribrne-hory-13",
+ "signature": "Stříbrné Hory 13",
+ "parish": "Stříbrné Hory",
+ "district": "Klatovy",
+ "places": [
+  "Stříbrné Hory"
+ ],
+ "place_codes": {
+  "Stříbrné Hory": 406091
+ },
+ "records": {
+  "iN": "1839–1897"
+ },
+ "language": "čeština, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1847,
+   "year_to": 1897,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1839,
+   "year_to": 1893,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1847,
+   "year_to": 1897,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1866,
+   "year_to": 1896,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1851,
+   "year_to": 1883,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1840,
+   "year_to": 1865,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1858,
+   "year_to": 1896,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1885,
+   "year_to": 1896,
+   "letters": "M",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

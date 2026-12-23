@@ -1,0 +1,372 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "631ad5a3-1d45-4aaf-85d9-c4c2f1f8ab48",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/631ad5a3-1d45-4aaf-85d9-c4c2f1f8ab48",
+ "signature": "1831",
+ "parish": "Přelouč",
+ "district": "Pardubice",
+ "places": [
+  "Přelouč",
+  "Benešovice",
+  "Břehy",
+  "Jankovice",
+  "Kozašice",
+  "Lhota",
+  "Lohenice"
+ ],
+ "place_codes": {
+  "Přelouč": 410519,
+  "Benešovice": 9873,
+  "Břehy": 13773,
+  "Jankovice": 56804,
+  "Kozašice": 56812,
+  "Lhota": 81116,
+  "Lohenice": 86401
+ },
+ "records": {
+  "iN": "1773–1799",
+  "iO": "1773–1799",
+  "iZ": "1773–1799"
+ },
+ "scans": 104,
+ "language": "latina, němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 2,
+   "type": "title",
+   "year": 1773,
+   "note": "titul a seznam vsí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1799,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1788,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1795,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "year": 1763,
+   "year_to": 1773,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "year": 1773,
+   "letters": "K",
+   "note": "vpravo dole",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "iN",
+   "year": 1773,
+   "year_to": 1777,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1777,
+   "year_to": 1780,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1780,
+   "year_to": 1784,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1788,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "year": 1788,
+   "year_to": 1799,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1795,
+   "year_to": 1799,
+   "letters": "K",
+   "note": "vlevo nahoře",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1773,
+   "year_to": 1781,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "year": 1781,
+   "year_to": 1793,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1793,
+   "year_to": 1799,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1773,
+   "year_to": 1774,
+   "letters": "M",
+   "note": "vpravo dole",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "year": 1782,
+   "year_to": 1790,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1799,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1799,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1773,
+   "year_to": 1775,
+   "letters": "T",
+   "note": "vpravo dole",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1799,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1797,
+   "letters": "U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "iN",
+   "year": 1754,
+   "year_to": 1764,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iN",
+   "year": 1793,
+   "year_to": 1799,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iO",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "iO",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iO",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "iO",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "iO",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "iO",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "iO",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "iO",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "iO",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "iZ",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "iZ",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "iZ",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "iZ",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "iZ",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "iZ",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "iZ",
+   "year": 1773,
+   "year_to": 1799,
+   "letters": "R",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Samostatný rejstřík ke třem druhům knih: křty, od sn. 62 (nebo dřív) sňatky, od sn. 86 (nebo dřív) úmrtí.",
+  "Rejstřík sňatků a úmrtí uvádí jen strany, ne roky. U těchto bodů je proto rozsah celé knihy.",
+  "V křtech jsou u písmen H a W i starší zápisy (1754–1773).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

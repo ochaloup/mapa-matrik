@@ -1,0 +1,161 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d0ca39c1-adfd-4374-9c8d-b1f462b842fb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d0ca39c1-adfd-4374-9c8d-b1f462b842fb",
+ "signature": "8373",
+ "parish": "Pardubice (československá)",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice"
+ ],
+ "place_codes": {},
+ "records": {
+  "Z": "1935–1942"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1941,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1941,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1941,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1941,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1941,
+   "months": "XII",
+   "note": "konec roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1942,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1942,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1942,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1942,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1942,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1942,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1942,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1936,
+   "months": "III–IX",
+   "note": "začátek oddílu mrtvě narozených",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1936,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1937,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 201,
+   "type": "Z",
+   "year": 1937,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 201,
+   "type": "Z",
+   "year": 1938,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1938,
+   "months": "II–VII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Číslo strany = snímek − 4.",
+  "Na konci knihy (snímky 199–202) je zvláštní oddíl mrtvě narozených dětí 1936–1938.",
+  "Kniha zahrnuje i zápisy z širokého okolí Pardubic, viz údaj archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

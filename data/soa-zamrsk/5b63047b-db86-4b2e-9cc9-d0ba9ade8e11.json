@@ -1,0 +1,149 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5b63047b-db86-4b2e-9cc9-d0ba9ade8e11",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5b63047b-db86-4b2e-9cc9-d0ba9ade8e11",
+ "signature": "442",
+ "parish": "Dašice",
+ "district": "Pardubice",
+ "places": [
+  "Dašice",
+  "Hostovice",
+  "Komárov",
+  "Kostěnice",
+  "Lány u Dašic",
+  "Mnětice",
+  "Moravanský",
+  "Prachovice",
+  "Štětín",
+  "Velké Koloděje",
+  "Velkolánské",
+  "Zminný"
+ ],
+ "place_codes": {
+  "Dašice": 24791,
+  "Hostovice": 45993,
+  "Kostěnice": 70572,
+  "Lány u Dašic": 79103,
+  "Mnětice": 19984,
+  "Moravanský": 98477,
+  "Prachovice": 24805,
+  "Velké Koloděje": 179043,
+  "Velkolánské": 410462,
+  "Zminný": 193381
+ },
+ "records": {
+  "iO": "1731–1785",
+  "iZ": "1731–1785"
+ },
+ "scans": 52,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1731,
+   "year_to": 1784,
+   "letters": "B, C, Č, Ch",
+   "note": "vlevo konec B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1731,
+   "year_to": 1784,
+   "letters": "C, Č, Ch, D",
+   "note": "vlevo konec C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1731,
+   "year_to": 1784,
+   "letters": "E, F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1731,
+   "year_to": 1783,
+   "letters": "G, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1757,
+   "year_to": 1783,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1764,
+   "year_to": 1784,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iZ",
+   "year": 1767,
+   "year_to": 1784,
+   "letters": "C, Č, Ch",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iZ",
+   "year": 1731,
+   "year_to": 1781,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1781,
+   "year_to": 1784,
+   "letters": "D",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1758,
+   "year_to": 1783,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iZ",
+   "year": 1731,
+   "year_to": 1784,
+   "letters": "F, G",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Nejdřív rejstřík oddaných, potom zemřelých. Uvnitř písmene po letech.",
+  "U písmen jsou i dodatečné zápisy z let 1711–1762.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

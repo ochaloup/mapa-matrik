@@ -1,0 +1,252 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6431b04e-247c-4a19-b65a-34fd7f25f6b0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6431b04e-247c-4a19-b65a-34fd7f25f6b0",
+ "signature": "1770",
+ "parish": "Choltice",
+ "district": "Pardubice",
+ "places": [
+  "Choltice",
+  "Klenovka",
+  "Štěpánov",
+  "Valy"
+ ],
+ "place_codes": {
+  "Choltice": 52361,
+  "Klenovka": 66133,
+  "Štěpánov": 163406,
+  "Valy": 176761
+ },
+ "records": {
+  "iN": "1786–1829",
+  "iO": "1786–1829",
+  "iZ": "1786–1829"
+ },
+ "scans": 101,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "H",
+   "note": "dodatek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "iZ",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iZ",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "iZ",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "iZ",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "iZ",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "iZ",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "iZ",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "K, L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "iZ",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "iZ",
+   "year": 1786,
+   "year_to": 1829,
+   "letters": "U, V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Pořadí oddílů: křty, sňatky, úmrtí.",
+  "Rejstřík neuvádí roky, proto mají body rozsah celé knihy.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

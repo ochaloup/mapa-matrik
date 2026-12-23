@@ -1,0 +1,139 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bb4daf4e-a404-4587-a19f-52eb9d456aad",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bb4daf4e-a404-4587-a19f-52eb9d456aad",
+ "signature": "R 18-9",
+ "parish": "evangelická fara Telecí",
+ "district": "Svitavy",
+ "places": [
+  "Telecí",
+  "Březiny",
+  "Sádek",
+  "Pustá Rybná",
+  "Lačnov",
+  "Polička"
+ ],
+ "place_codes": {
+  "Telecí": 165701,
+  "Březiny": 14231,
+  "Sádek": 145840,
+  "Pustá Rybná": 136891
+ },
+ "records": {
+  "O": "1815–1852",
+  "iO": "1815–1852"
+ },
+ "scans": 212,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1815,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1819,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1820,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1822,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1823,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1823,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1830,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1833,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1834,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "iO",
+   "year": 1815,
+   "year_to": 1852,
+   "letters": "A, B",
+   "note": "vpravo, začátek rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 203,
+   "type": "iO",
+   "year": 1815,
+   "year_to": 1852,
+   "letters": "C, D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "iO",
+   "year": 1815,
+   "year_to": 1852,
+   "letters": "D, E, F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "iO",
+   "year": 1815,
+   "year_to": 1852,
+   "letters": "F, H, J",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo strany = snímek − 3.",
+  "Rejstřík ženichů na konci knihy.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

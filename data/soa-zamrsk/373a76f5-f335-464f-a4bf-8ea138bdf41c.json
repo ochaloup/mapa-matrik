@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "373a76f5-f335-464f-a4bf-8ea138bdf41c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/373a76f5-f335-464f-a4bf-8ea138bdf41c",
+ "signature": "1451C",
+ "parish": "Lány na Důlku",
+ "district": "Pardubice",
+ "places": [
+  "Lány na Důlku",
+  "Staré Čívice",
+  "Opočínek",
+  "Bezděkov"
+ ],
+ "place_codes": {
+  "Lány na Důlku": 79073,
+  "Staré Čívice": 154172,
+  "Opočínek": 79081,
+  "Bezděkov": 3573
+ },
+ "records": {
+  "iZ": "1788–1892"
+ },
+ "scans": 58,
+ "language": "čeština, latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 12,
+   "type": "iZ",
+   "year": 1817,
+   "year_to": 1870,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iZ",
+   "year": 1788,
+   "year_to": 1822,
+   "letters": "G, J",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1853,
+   "letters": "G, J",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iZ",
+   "year": 1788,
+   "year_to": 1822,
+   "letters": "H",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík zemřelých podle písmen, uvnitř písmene po letech.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

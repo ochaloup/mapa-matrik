@@ -1,0 +1,325 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a019d3a1-ee88-4bed-a8c5-ceca54a25895",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a019d3a1-ee88-4bed-a8c5-ceca54a25895",
+ "signature": "4413",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Lepějovice",
+  "Veselí",
+  "Chrtníky",
+  "Jedousov"
+ ],
+ "place_codes": {
+  "Veselí": 180645,
+  "Chrtníky": 52370,
+  "Jedousov": 58122
+ },
+ "records": {
+  "O": "1851–1880"
+ },
+ "scans": 85,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1851,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1854,
+   "months": "X",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1855,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1861,
+   "months": "II–IV",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1863,
+   "months": "IV–VI",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1863,
+   "months": "VIII–XI",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1865,
+   "months": "VIII–X",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1866,
+   "months": "I",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1867,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1868,
+   "months": "IV–VI",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1868,
+   "months": "VI–VII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1869,
+   "months": "I–VIII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1871,
+   "months": "XI",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1872,
+   "months": "I–II",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1858,
+   "months": "VIII–IX",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1859,
+   "months": "III",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1860,
+   "months": "II–X",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1860,
+   "months": "X",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1861,
+   "months": "XI",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1862,
+   "months": "II–V",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1863,
+   "months": "I–VIII",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1864,
+   "months": "V",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1864,
+   "months": "V–X",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1865,
+   "months": "VI",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1865,
+   "months": "VIII",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1866,
+   "months": "V",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1867,
+   "months": "II–VII",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1867,
+   "months": "X",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1868,
+   "months": "I",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1870,
+   "months": "IV",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1870,
+   "months": "VII–VIII",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1871,
+   "months": "II–X",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1871,
+   "months": "XI",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1872,
+   "months": "I–IV",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1872,
+   "months": "IX",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1873,
+   "months": "II–XI",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Číslo strany vlevo = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "97f85b84-2f89-43ce-879c-a674563ad15e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/97f85b84-2f89-43ce-879c-a674563ad15e",
+ "signature": "1816",
+ "parish": "Přelouč",
+ "district": "Pardubice",
+ "places": [
+  "Přelouč",
+  "Benešovice",
+  "Břehy",
+  "Jankovice",
+  "Kozašice",
+  "Lhota",
+  "Lohenice",
+  "Mokošín",
+  "Semín",
+  "Škudly",
+  "Výrov"
+ ],
+ "place_codes": {
+  "Přelouč": 410519,
+  "Benešovice": 9873,
+  "Břehy": 13773,
+  "Jankovice": 56804,
+  "Kozašice": 56812,
+  "Lhota": 81116,
+  "Lohenice": 86401,
+  "Mokošín": 98183,
+  "Semín": 147311,
+  "Škudly": 81124
+ },
+ "records": {
+  "O": "1773–1784"
+ },
+ "scans": 35,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1776,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1779,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1780,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1780,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1780,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1780,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1780,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1781,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1781,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1781,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1781,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1782,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1782,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1782,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1782,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1783,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1783,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1783,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1783,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1784,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1784,
+   "months": "II",
+   "note": "konec knihy",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Strana vlevo = 2 × snímek − 6. Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

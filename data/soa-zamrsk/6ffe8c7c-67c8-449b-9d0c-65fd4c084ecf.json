@@ -1,0 +1,351 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6ffe8c7c-67c8-449b-9d0c-65fd4c084ecf",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6ffe8c7c-67c8-449b-9d0c-65fd4c084ecf",
+ "signature": "1868",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Raškovice",
+  "Horní Raškovice",
+  "Chrtníky",
+  "Jedousov",
+  "Ledec",
+  "Lepějovice",
+  "Stojice",
+  "Svinčany",
+  "Svojšice",
+  "Veselí",
+  "Choltice",
+  "Klenovka",
+  "Luhy",
+  "Medenice",
+  "Štěpánov",
+  "Valy",
+  "Brloh",
+  "Horecký Dvůr",
+  "Krasnice",
+  "Lipoltice",
+  "Litošice",
+  "Loděnice",
+  "Pelechov",
+  "Poběžovice u Přelouče",
+  "Podvrdy",
+  "Seník",
+  "Sovoluská Lhota",
+  "Tupesy",
+  "Urbanice"
+ ],
+ "place_codes": {
+  "Dolní Raškovice": 160822,
+  "Horní Raškovice": 160831,
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Ledec": 79707,
+  "Stojice": 155586,
+  "Svinčany": 160857,
+  "Svojšice": 161403,
+  "Veselí": 180645,
+  "Choltice": 52361,
+  "Klenovka": 66133,
+  "Štěpánov": 163406,
+  "Valy": 176761,
+  "Brloh": 9881,
+  "Krasnice": 85847,
+  "Lipoltice": 84336,
+  "Litošice": 85855,
+  "Loděnice": 58131,
+  "Pelechov": 84344,
+  "Poběžovice u Přelouče": 122904,
+  "Seník": 56821,
+  "Sovoluská Lhota": 84352,
+  "Tupesy": 171549,
+  "Urbanice": 174688
+ },
+ "records": {
+  "O": "1772–1784"
+ },
+ "scans": 42,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "title",
+   "year": 1772,
+   "note": "titulní list",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1772,
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1772,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1773,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1773,
+   "months": "V–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1774,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1774,
+   "months": "V–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1775,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1775,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1776,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1776,
+   "months": "V–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1777,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1777,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1778,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1778,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1779,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1779,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1779,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1779,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1780,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1780,
+   "months": "IV–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1780,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1780,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1781,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1781,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1781,
+   "months": "VI–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1781,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1782,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1782,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1782,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1783,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1783,
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1783,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1783,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1784,
+   "months": "II",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Měsíce podle hlaviček stran a nadpisů; rozsah je od prvního do posledního měsíce, který na snímku začíná.",
+  "Číslo snímku = (lichá strana + 7) / 2 od strany 5. Snímky 3–5: výkaz farnosti za rok 1771 a titulní list."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

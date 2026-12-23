@@ -1,0 +1,629 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "87cf4143-db54-420e-95e7-c77fb851c857",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/87cf4143-db54-420e-95e7-c77fb851c857",
+ "signature": "1676",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Horní Předměstí",
+  "Dolní Předměstí",
+  "Jelínek",
+  "Sádek",
+  "Starý Kamenec",
+  "Nový Kamenec"
+ ],
+ "place_codes": {
+  "Horní Předměstí": 125377,
+  "Dolní Předměstí": 125369,
+  "Jelínek": 320862,
+  "Sádek": 145840
+ },
+ "records": {
+  "Z": "1799–1833"
+ },
+ "scans": 480,
+ "language": "čeština, němčina, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1833,
+   "months": "VIII–X",
+   "place": "Horní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1805,
+   "months": "V–IX",
+   "place": "Dolní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1810,
+   "months": "V–X",
+   "place": "Dolní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1810,
+   "months": "XI–XII",
+   "place": "Dolní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1811,
+   "months": "I–VII",
+   "place": "Dolní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1811,
+   "months": "VII–XI",
+   "place": "Dolní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1812,
+   "months": "I–II",
+   "place": "Dolní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 297,
+   "type": "Z",
+   "year": 1813,
+   "months": "XI–XII",
+   "place": "Dolní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 297,
+   "type": "Z",
+   "year": 1814,
+   "months": "I–III",
+   "place": "Dolní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1799,
+   "months": "XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1800,
+   "months": "I–II",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 361,
+   "type": "Z",
+   "year": 1800,
+   "months": "II–VIII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 362,
+   "type": "Z",
+   "year": 1800,
+   "months": "IX–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 362,
+   "type": "Z",
+   "year": 1801,
+   "months": "I–III",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 363,
+   "type": "Z",
+   "year": 1801,
+   "months": "IV–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 363,
+   "type": "Z",
+   "year": 1802,
+   "months": "III–VI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 364,
+   "type": "Z",
+   "year": 1802,
+   "months": "VII–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 364,
+   "type": "Z",
+   "year": 1803,
+   "months": "II–IV",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 365,
+   "type": "Z",
+   "year": 1803,
+   "months": "IV–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 365,
+   "type": "Z",
+   "year": 1804,
+   "months": "II–III",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 366,
+   "type": "Z",
+   "year": 1804,
+   "months": "IV–XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1805,
+   "months": "I–V",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1805,
+   "months": "VI–X",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 369,
+   "type": "Z",
+   "year": 1805,
+   "months": "X–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 369,
+   "type": "Z",
+   "year": 1806,
+   "months": "I–III",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 370,
+   "type": "Z",
+   "year": 1806,
+   "months": "III–VII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 371,
+   "type": "Z",
+   "year": 1806,
+   "months": "VIII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 371,
+   "type": "Z",
+   "year": 1807,
+   "months": "I–III",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1807,
+   "months": "IV–X",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 373,
+   "type": "Z",
+   "year": 1807,
+   "months": "X–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 373,
+   "type": "Z",
+   "year": 1808,
+   "months": "I–VII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 374,
+   "type": "Z",
+   "year": 1808,
+   "months": "VIII–X",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 374,
+   "type": "Z",
+   "year": 1809,
+   "months": "I–VII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 375,
+   "type": "Z",
+   "year": 1809,
+   "months": "IX–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 376,
+   "type": "Z",
+   "year": 1810,
+   "months": "I–III",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 377,
+   "type": "Z",
+   "year": 1810,
+   "months": "IV–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 378,
+   "type": "Z",
+   "year": 1811,
+   "months": "I–XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 378,
+   "type": "Z",
+   "year": 1812,
+   "months": "II–III",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 379,
+   "type": "Z",
+   "year": 1812,
+   "months": "IV–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 379,
+   "type": "Z",
+   "year": 1813,
+   "months": "I",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 380,
+   "type": "Z",
+   "year": 1813,
+   "months": "III–IX",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 381,
+   "type": "Z",
+   "year": 1813,
+   "months": "XI–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 381,
+   "type": "Z",
+   "year": 1814,
+   "months": "II–IV",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 382,
+   "type": "Z",
+   "year": 1814,
+   "months": "IV–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 382,
+   "type": "Z",
+   "year": 1815,
+   "months": "III–IV",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 383,
+   "type": "Z",
+   "year": 1815,
+   "months": "IV–XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 383,
+   "type": "Z",
+   "year": 1816,
+   "months": "II–IV",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 384,
+   "type": "Z",
+   "year": 1816,
+   "months": "V–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 385,
+   "type": "Z",
+   "year": 1817,
+   "months": "I–V",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 386,
+   "type": "Z",
+   "year": 1817,
+   "months": "V–XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 387,
+   "type": "Z",
+   "year": 1817,
+   "months": "XI–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 387,
+   "type": "Z",
+   "year": 1818,
+   "months": "I–V",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 388,
+   "type": "Z",
+   "year": 1818,
+   "months": "VI–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 388,
+   "type": "Z",
+   "year": 1819,
+   "months": "II",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 389,
+   "type": "Z",
+   "year": 1819,
+   "months": "V–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 390,
+   "type": "Z",
+   "year": 1820,
+   "months": "I–V",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 391,
+   "type": "Z",
+   "year": 1820,
+   "months": "V–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 392,
+   "type": "Z",
+   "year": 1821,
+   "months": "II–X",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 393,
+   "type": "Z",
+   "year": 1822,
+   "months": "I–VI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 394,
+   "type": "Z",
+   "year": 1822,
+   "months": "VIII–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 394,
+   "type": "Z",
+   "year": 1823,
+   "months": "I–II",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 395,
+   "type": "Z",
+   "year": 1823,
+   "months": "II–V",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 402,
+   "type": "Z",
+   "year": 1826,
+   "months": "VIII–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 402,
+   "type": "Z",
+   "year": 1827,
+   "months": "I",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 433,
+   "type": "Z",
+   "year": 1816,
+   "months": "VIII–XII",
+   "place": "Starý Kamenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 434,
+   "type": "Z",
+   "year": 1817,
+   "months": "III–VII",
+   "place": "Starý Kamenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 436,
+   "type": "Z",
+   "year": 1818,
+   "months": "III–VI",
+   "place": "Starý Kamenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 439,
+   "type": "Z",
+   "year": 1819,
+   "months": "IX–XII",
+   "place": "Starý Kamenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 439,
+   "type": "Z",
+   "year": 1820,
+   "months": "II–IX",
+   "place": "Starý Kamenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 444,
+   "type": "Z",
+   "year": 1824,
+   "months": "I–VI",
+   "place": "Starý Kamenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 451,
+   "type": "Z",
+   "year": 1827,
+   "months": "XII",
+   "place": "Starý Kamenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 451,
+   "type": "Z",
+   "year": 1828,
+   "months": "II–VI",
+   "place": "Starý Kamenec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 455,
+   "type": "Z",
+   "year": 1831,
+   "months": "I–V",
+   "place": "Starý Kamenec",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá obec má v knize vlastní oddíl. Horní Předměstí končí na snímku 280, Dolní Předměstí začíná na snímku 281 a Sádek na snímku 360.",
+  "Číslo strany je vpravo nahoře a s číslem snímku se rozchází: snímek 280 má stranu 278, snímek 360 stranu 369, snímek 402 stranu 411 a snímek 433 stranu 460.",
+  "Snímky 281 a 282 zachycují tutéž dvoustranu, pokaždé má na jiném místě lištu přes text.",
+  "V oddílech jsou i zemřelí helvetského vyznání, které pohřbíval pastor z Telecího."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "02d1eac8-b19f-48f2-b0fa-eebb5be0a049",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/02d1eac8-b19f-48f2-b0fa-eebb5be0a049",
+ "signature": "865",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Kostelec u Heřmanova Městce",
+  "Licomělice",
+  "Načešice",
+  "Slavkovice",
+  "Vyžice",
+  "Sušice"
+ ],
+ "place_codes": {
+  "Kostelec u Heřmanova Městce": 70262,
+  "Licomělice": 101036,
+  "Načešice": 101044,
+  "Slavkovice": 189022,
+  "Vyžice": 189031,
+  "Sušice": 93904
+ },
+ "records": {
+  "N": "1784–1799",
+  "O": "1784–1799",
+  "Z": "1784–1799"
+ },
+ "scans": 78,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1785,
+   "months": "I",
+   "place": "Načešice",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1786,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1787,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1787,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1788,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1789,
+   "months": "II",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1790,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1791,
+   "months": "II–IX",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1792,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1794,
+   "months": "IX",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1795,
+   "months": "I–XI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1796,
+   "months": "I–XI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1797,
+   "months": "I",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1797,
+   "months": "II",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1798,
+   "months": "I–IX",
+   "place": "Načešice",
+   "note": "vlevo, konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1784,
+   "months": "XI",
+   "place": "Vyžice",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1785,
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1788,
+   "months": "IV–XI",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1791,
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1792,
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1792,
+   "months": "IX",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1798,
+   "place": "Vyžice",
+   "note": "vlevo, konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1797,
+   "months": "I–XII",
+   "place": "Kostelec u Heřmanova Městce",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1798,
+   "months": "I–XII",
+   "place": "Kostelec u Heřmanova Městce",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1799,
+   "months": "II–X",
+   "place": "Kostelec u Heřmanova Městce",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1785,
+   "months": "VII–X",
+   "place": "Licomělice",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1786,
+   "place": "Licomělice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1787,
+   "place": "Licomělice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1788,
+   "place": "Licomělice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1789,
+   "place": "Licomělice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1790,
+   "place": "Licomělice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–IX",
+   "place": "Načešice",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1786,
+   "months": "III–IX",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1787,
+   "months": "I",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1787,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1788,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1789,
+   "months": "II–XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1790,
+   "months": "I–XI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1786,
+   "months": "VII",
+   "place": "Sušice",
+   "note": "vpravo, celá ves",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1787,
+   "months": "V–VII",
+   "place": "Sušice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1788,
+   "months": "IV–V",
+   "place": "Sušice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1784,
+   "months": "IX–X",
+   "place": "Vyžice",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1785,
+   "months": "III",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1786,
+   "months": "II–III",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1787,
+   "months": "I–XII",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1788,
+   "months": "IV",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1788,
+   "months": "VII–VIII",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1789,
+   "months": "VII–XII",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1790,
+   "months": "I–XII",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–XI",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1792,
+   "months": "IV–VII",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1793,
+   "months": "VI",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1795,
+   "months": "XI",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1796,
+   "months": "I",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1797,
+   "months": "IV–IX",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1798,
+   "months": "III",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1799,
+   "place": "Vyžice",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty, sňatky a úmrtí mají v knize vlastní části, v každé je oddíl po vsích.",
+  "V oddílu Načešice je i Vlastějov.",
+  "Na sn. 57 je jen úřední poznámka z roku 1792.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

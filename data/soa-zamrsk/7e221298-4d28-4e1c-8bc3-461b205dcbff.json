@@ -1,0 +1,367 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7e221298-4d28-4e1c-8bc3-461b205dcbff",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7e221298-4d28-4e1c-8bc3-461b205dcbff",
+ "signature": "1452",
+ "parish": "Mikulovice",
+ "district": "Pardubice",
+ "places": [
+  "Mikulovice",
+  "Blato",
+  "Dražkovice",
+  "Jezbořice",
+  "Ostřešany",
+  "Tuněchody",
+  "Lány na Důlku"
+ ],
+ "place_codes": {
+  "Mikulovice": 94374,
+  "Blato": 94366,
+  "Dražkovice": 32255,
+  "Jezbořice": 59374,
+  "Ostřešany": 116327,
+  "Lány na Důlku": 79073
+ },
+ "records": {
+  "N": "1720–1737",
+  "O": "1730–1737",
+  "Z": "1736"
+ },
+ "scans": 192,
+ "language": "čeština, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1730,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1731,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1731,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1731,
+   "months": "IV–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1731,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1732,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1732,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1732,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1732,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1732,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1733,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1733,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1733,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1733,
+   "months": "VI–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1733,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1734,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1734,
+   "months": "II–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1734,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1735,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1735,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1735,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1720,
+   "months": "I–III",
+   "note": "vpravo, začátek křtů",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1735,
+   "months": "VIII–IX",
+   "note": "vlevo, pokračování sňatků na sn. 144",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1720,
+   "months": "III–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1723,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1724,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1724,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1726,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1727,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1729,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1730,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1737,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1737,
+   "months": "V",
+   "note": "konec křtů, červen 1737 je podle poznámky zapsán jinde",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1735,
+   "months": "X",
+   "note": "vpravo dole",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1735,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1735,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1736,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1736,
+   "months": "IV–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1736,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1737,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1737,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1737,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1737,
+   "months": "X–XI",
+   "note": "konec sňatků",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1736,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1736,
+   "months": "V–XII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Sňatky jsou ve dvou kusech: do sn. 40 (září 1735) a od sn. 144 (říjen 1735). Křty jsou mezi nimi, úmrtí na konci.",
+  "Ves je na okraji. Kniha zahrnuje i vsi farnosti Jezbořice a další.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

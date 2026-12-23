@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7aaa2c0a-7dbd-42fd-98c3-044f3dd312c3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7aaa2c0a-7dbd-42fd-98c3-044f3dd312c3",
+ "signature": "1214",
+ "parish": "České Heřmanice",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "České Heřmanice",
+  "Borová",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Horky",
+  "Chotěšiny",
+  "Netřeby",
+  "Tisová",
+  "Voděrady",
+  "Vračovice"
+ ],
+ "place_codes": {
+  "České Heřmanice": 22560,
+  "Borová": 22551,
+  "Chotěšiny": 53104,
+  "Netřeby": 22578,
+  "Tisová": 167266,
+  "Voděrady": 184233,
+  "Vračovice": 185213
+ },
+ "records": {
+  "N": "1773–1784",
+  "O": "1773–1784",
+  "Z": "1773–1784"
+ },
+ "scans": 105,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1780,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1780,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1780,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1778,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1778,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1779,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1779,
+   "months": "V–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1777,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1779,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1779,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1780,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1780,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1780,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1781,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1781,
+   "months": "II–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1781,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1781,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1782,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1782,
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1783,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1784,
+   "months": "I–IV",
+   "note": "konec zemřelých katolíků",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1782,
+   "months": "I–IX",
+   "note": "zemřelí nekatolíci (helvetské a augsburské vyznání)",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1782,
+   "months": "X–XII",
+   "note": "nekatolíci",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–XI",
+   "note": "nekatolíci",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1784,
+   "months": "I",
+   "note": "nekatolíci",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1784,
+   "months": "III–V",
+   "note": "nekatolíci, konec knihy",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty, sňatky a úmrtí mají vlastní oddíly. Zemřelí nekatolíci od roku 1782 jsou zvlášť na konci (od sn. 100).",
+  "Strana vlevo: křty = 2 × snímek − 10, sňatky = 2 × snímek − 13, úmrtí = 2 × snímek − 17.",
+  "Úmrtí na sn. 79 (srpen až říjen) nemají na straně napsaný rok.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

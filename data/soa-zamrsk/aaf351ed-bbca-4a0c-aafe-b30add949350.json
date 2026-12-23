@@ -1,0 +1,151 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "aaf351ed-bbca-4a0c-aafe-b30add949350",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/aaf351ed-bbca-4a0c-aafe-b30add949350",
+ "signature": "R 8-14",
+ "parish": "evangelická fara Horní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Vlčkov",
+  "Končiny"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Vlčkov": 183831
+ },
+ "records": {
+  "O": "1888–1910",
+  "iO": "1888–1910"
+ },
+ "scans": 144,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1894,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1898,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1898,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1898,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1899,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1899,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1899,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1899,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1899,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1899,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1899,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1900,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "iO",
+   "year": 1888,
+   "year_to": 1890,
+   "letters": "A-Ž",
+   "note": "na vloženém listu rok 1910",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "iO",
+   "year": 1891,
+   "year_to": 1896,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "iO",
+   "year": 1896,
+   "year_to": 1905,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík po letech, uvnitř roku podle ženicha.",
+  "Číslo strany = snímek − 4.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

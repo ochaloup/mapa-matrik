@@ -1,0 +1,148 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5d7e2e36-ff6d-4bcf-a567-8060c249dc31",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5d7e2e36-ff6d-4bcf-a567-8060c249dc31",
+ "signature": "1817",
+ "parish": "Přelouč",
+ "district": "Pardubice",
+ "places": [
+  "Přelouč",
+  "Benešovice",
+  "Břehy",
+  "Jankovice",
+  "Kozašice",
+  "Lhota",
+  "Lohenice",
+  "Mokošín",
+  "Semín",
+  "Škudly",
+  "Výrov"
+ ],
+ "place_codes": {
+  "Přelouč": 410519,
+  "Benešovice": 9873,
+  "Břehy": 13773,
+  "Jankovice": 56804,
+  "Kozašice": 56812,
+  "Lhota": 81116,
+  "Lohenice": 86401,
+  "Mokošín": 98183,
+  "Semín": 147311,
+  "Škudly": 81124
+ },
+ "records": {
+  "O": "1784–1785"
+ },
+ "scans": 12,
+ "language": "němčina, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1784,
+   "months": "V–XI",
+   "place": "Přelouč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1785,
+   "months": "I",
+   "place": "Přelouč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1785,
+   "months": "II–VIII",
+   "place": "Přelouč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1785,
+   "months": "IX–XI",
+   "place": "Přelouč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1785,
+   "months": "X",
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1785,
+   "months": "I–XI",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1785,
+   "months": "IV",
+   "place": "Lohenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1785,
+   "months": "IX–XI",
+   "place": "Mokošín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1784,
+   "months": "VI–IX",
+   "place": "Semín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1785,
+   "months": "I–V",
+   "place": "Semín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1784,
+   "months": "V–VI",
+   "place": "Škudly",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1785,
+   "months": "I–II",
+   "place": "Škudly",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní stranu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

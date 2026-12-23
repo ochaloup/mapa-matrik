@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7f80039f-f8c0-44cc-9c42-121c24c459ef",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7f80039f-f8c0-44cc-9c42-121c24c459ef",
+ "signature": "2718",
+ "parish": "Džbánov",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Džbánov"
+ ],
+ "place_codes": {},
+ "records": {
+  "Z": "1876–1949"
+ },
+ "scans": 112,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1881,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1882,
+   "months": "I–IV",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha jen pro Džbánov u Vysokého Mýta.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

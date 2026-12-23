@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c067f58b-23bd-4fd7-a164-5f6c30e506d4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c067f58b-23bd-4fd7-a164-5f6c30e506d4",
+ "signature": "1535",
+ "parish": "Pardubice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice",
+  "Rosice",
+  "Třebosice"
+ ],
+ "place_codes": {
+  "Rosice": 141208,
+  "Třebosice": 155080
+ },
+ "records": {
+  "iN": "1766–1784"
+ },
+ "scans": 47,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1778,
+   "letters": "H, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1778,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1778,
+   "letters": "G, K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1774,
+   "year_to": 1778,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1778,
+   "letters": "M, N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1778,
+   "letters": "N, O, P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1776,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1778,
+   "letters": "P, R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1778,
+   "letters": "R, Ř, S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1768,
+   "year_to": 1773,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iN",
+   "year": 1773,
+   "year_to": 1778,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1768,
+   "year_to": 1778,
+   "letters": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1778,
+   "letters": "Z, Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1779,
+   "year_to": 1783,
+   "letters": "Ch, J, K",
+   "note": "samostatný rejstřík filiálního obvodu Rosice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů podle písmen, uvnitř písmene po letech. U jména je ves a strana matriky.",
+  "Druhý oddíl na konci je pro Rosice.",
+  "Strana vlevo = 2 × snímek − 6 (sn. 8–25).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

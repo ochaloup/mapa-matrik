@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ea646056-6a10-43cc-98f3-ae05a919b5ce",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ea646056-6a10-43cc-98f3-ae05a919b5ce",
+ "signature": "2638",
+ "parish": "Třebosice",
+ "district": "Pardubice",
+ "places": [
+  "Třebosice",
+  "Staré Jesenčany",
+  "Starý Mateřov",
+  "Popkovice",
+  "Blato",
+  "Dubany",
+  "Dřenice"
+ ],
+ "place_codes": {
+  "Třebosice": 155080,
+  "Staré Jesenčany": 154415,
+  "Starý Mateřov": 155071,
+  "Popkovice": 321311,
+  "Blato": 94366,
+  "Dubany": 155063
+ },
+ "records": {
+  "Z": "1859–1905"
+ },
+ "scans": 184,
+ "language": "čeština, němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1900,
+   "months": "II–IX",
+   "place": "Starý Mateřov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1901,
+   "months": "I–XII",
+   "place": "Starý Mateřov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1869,
+   "year_to": 1872,
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1875,
+   "year_to": 1878,
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1879,
+   "year_to": 1881,
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1890,
+   "months": "V",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1891,
+   "months": "I–XI",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1892,
+   "months": "III–VIII",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

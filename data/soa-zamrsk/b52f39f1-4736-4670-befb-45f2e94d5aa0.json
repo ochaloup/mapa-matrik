@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b52f39f1-4736-4670-befb-45f2e94d5aa0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b52f39f1-4736-4670-befb-45f2e94d5aa0",
+ "signature": "8379",
+ "parish": "Pardubice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice",
+  "Rosice",
+  "Třebosice"
+ ],
+ "place_codes": {
+  "Rosice": 141208,
+  "Třebosice": 155080
+ },
+ "records": {
+  "iN": "1702–1766"
+ },
+ "scans": 17,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 3,
+   "type": "iN",
+   "year": 1702,
+   "year_to": 1766,
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1702,
+   "year_to": 1717,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1717,
+   "year_to": 1750,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1750,
+   "year_to": 1766,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1702,
+   "year_to": 1727,
+   "letters": "C, Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1727,
+   "year_to": 1766,
+   "letters": "C, Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1702,
+   "year_to": 1736,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1736,
+   "year_to": 1766,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iN",
+   "year": 1703,
+   "year_to": 1766,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1703,
+   "year_to": 1745,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1765,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1705,
+   "year_to": 1766,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1702,
+   "year_to": 1710,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1702,
+   "year_to": 1732,
+   "letters": "I, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1766,
+   "letters": "I, J",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů, jen písmena A až J. Uvnitř písmene po letech, u jména je ves a folio.",
+  "Nemanželské děti (Spurii) a pokračování roku 1766 jsou na konci písmene.",
+  "Písmeno H končí rokem 1710."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

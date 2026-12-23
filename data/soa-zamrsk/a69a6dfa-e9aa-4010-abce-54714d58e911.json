@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a69a6dfa-e9aa-4010-abce-54714d58e911",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a69a6dfa-e9aa-4010-abce-54714d58e911",
+ "signature": "1666",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Horní Předměstí",
+  "Sádek",
+  "Kamenec u Poličky"
+ ],
+ "place_codes": {
+  "Horní Předměstí": 125377,
+  "Sádek": 145840,
+  "Kamenec u Poličky": 62413
+ },
+ "records": {
+  "O": "1806–1833"
+ },
+ "scans": 234,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1820,
+   "months": "IV–IX",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1826,
+   "months": "VII–X",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1830,
+   "months": "XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1831,
+   "months": "I",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1831,
+   "months": "I–VI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1825,
+   "months": "X–XI",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1826,
+   "months": "I",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1826,
+   "months": "II–IX",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každé místo má vlastní oddíl.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

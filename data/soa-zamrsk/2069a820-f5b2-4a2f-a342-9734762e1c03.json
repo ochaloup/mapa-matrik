@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2069a820-f5b2-4a2f-a342-9734762e1c03",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2069a820-f5b2-4a2f-a342-9734762e1c03",
+ "signature": "744",
+ "parish": "Libice nad Doubravou",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Libice nad Doubravou",
+  "Horní Studenec"
+ ],
+ "place_codes": {
+  "Libice nad Doubravou": 82741,
+  "Horní Studenec": 44351
+ },
+ "records": {
+  "iN": "1655–1784"
+ },
+ "scans": 123,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1655,
+   "year_to": 1667,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1679,
+   "year_to": 1690,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1691,
+   "year_to": 1736,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1661,
+   "year_to": 1668,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1679,
+   "year_to": 1686,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1774,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "year": 1655,
+   "year_to": 1668,
+   "letters": "N",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "year": 1679,
+   "year_to": 1683,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "iN",
+   "year": 1683,
+   "year_to": 1705,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1752,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "iN",
+   "year": 1679,
+   "year_to": 1706,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "iN",
+   "year": 1719,
+   "year_to": 1741,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "iN",
+   "year": 1780,
+   "year_to": 1784,
+   "letters": "Š",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "iN",
+   "year": 1655,
+   "year_to": 1698,
+   "letters": "T",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "iN",
+   "year": 1700,
+   "year_to": 1758,
+   "letters": "T",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů podle písmen, uvnitř písmene po letech. U jména je den, rok, strana matriky a ves.",
+  "Na snímcích 13, 60 a 70 na sebe navazují dvě matriky, první končí 1667 nebo 1668 a druhá začíná 1679.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

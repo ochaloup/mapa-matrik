@@ -1,0 +1,834 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "81a42ec8-e87d-427b-9dc3-9ee37ecbe371",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/81a42ec8-e87d-427b-9dc3-9ee37ecbe371",
+ "signature": "876",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Kostelec u Heřmanova Městce",
+  "Licomělice",
+  "Načešice",
+  "Slavkovice",
+  "Vlastějov",
+  "Vyžice",
+  "Morašice",
+  "Chotěnice",
+  "Janovice",
+  "Zdechovice",
+  "Doubrava",
+  "Rozhovice",
+  "Čejkovice",
+  "Stolany"
+ ],
+ "place_codes": {
+  "Kostelec u Heřmanova Městce": 70262,
+  "Licomělice": 101036,
+  "Načešice": 101044,
+  "Slavkovice": 189022,
+  "Vyžice": 189031,
+  "Morašice": 98361,
+  "Chotěnice": 38741,
+  "Janovice": 98353,
+  "Rozhovice": 142247,
+  "Čejkovice": 97039,
+  "Stolany": 151971
+ },
+ "records": {
+  "Z": "1812–1867"
+ },
+ "scans": 379,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "–71",
+   "type": "Z",
+   "years": "–1867",
+   "places": [
+    "Licomělice"
+   ]
+  },
+  {
+   "scans": "72–90",
+   "type": "Z",
+   "years": "1834–1867",
+   "places": [
+    "Načešice"
+   ]
+  },
+  {
+   "scans": "90–95",
+   "type": "Z",
+   "years": "1834–1866",
+   "places": [
+    "Slavkovice"
+   ]
+  },
+  {
+   "scans": "95–",
+   "type": "Z",
+   "years": "1834–",
+   "places": [
+    "Vyžice"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1864,
+   "months": "III–XII",
+   "place": "Licomělice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1865,
+   "months": "V–XII",
+   "place": "Licomělice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1866,
+   "months": "III–X",
+   "place": "Licomělice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1867,
+   "months": "I",
+   "place": "Licomělice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1867,
+   "months": "IV–VIII",
+   "place": "Licomělice",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1861,
+   "months": "V–XII",
+   "place": "Načešice",
+   "note": "pokračování ze snímku 90",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1862,
+   "months": "I–II",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1862,
+   "place": "Načešice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1863,
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1864,
+   "months": "II–V",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1864,
+   "months": "V–XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1865,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1866,
+   "months": "I",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1866,
+   "months": "I–VI",
+   "place": "Načešice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1834,
+   "months": "I–IV",
+   "place": "Načešice",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1834,
+   "months": "V–XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1835,
+   "months": "I–VIII",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1835,
+   "months": "VIII–XI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1836,
+   "months": "II–XI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1837,
+   "months": "VII–VIII",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1837,
+   "months": "VIII–XI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1838,
+   "months": "I–XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1839,
+   "months": "I–II",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1839,
+   "months": "II–IX",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1840,
+   "months": "IV–XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1841,
+   "months": "I–XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1842,
+   "months": "II",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1842,
+   "months": "III–XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1843,
+   "months": "I–X",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1843,
+   "months": "XI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1844,
+   "months": "II–IX",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1844,
+   "months": "X–XI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1845,
+   "months": "III–VIII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1846,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1847,
+   "months": "I–V",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1847,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1848,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1849,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1850,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1851,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1852,
+   "months": "III",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1852,
+   "months": "V–VI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1853,
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1854,
+   "months": "I",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1854,
+   "months": "I–XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1855,
+   "months": "III–X",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1855,
+   "months": "XI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1856,
+   "months": "II–XI",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1857,
+   "months": "III–V",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1857,
+   "months": "X–XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1858,
+   "months": "III–VIII",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1858,
+   "months": "XII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1859,
+   "months": "I–VIII",
+   "place": "Načešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1860,
+   "months": "I–IV",
+   "place": "Načešice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1860,
+   "months": "IV–VIII",
+   "place": "Načešice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1861,
+   "place": "Načešice",
+   "note": "vlevo, pokračuje na snímku 72",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1834,
+   "months": "III–IV",
+   "place": "Slavkovice",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1835,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1837,
+   "months": "I",
+   "place": "Slavkovice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1837,
+   "months": "III",
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1838,
+   "months": "XII",
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1839,
+   "months": "II–X",
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1840,
+   "months": "II",
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1841,
+   "months": "II–XII",
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1842,
+   "months": "I",
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1843,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1844,
+   "place": "Slavkovice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1846,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1847,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1848,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1849,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1850,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1851,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1852,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1856,
+   "place": "Slavkovice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1857,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1858,
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1859,
+   "place": "Slavkovice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1860,
+   "place": "Slavkovice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1861,
+   "place": "Slavkovice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1862,
+   "place": "Slavkovice",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1864,
+   "months": "I–III",
+   "place": "Slavkovice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1865,
+   "months": "I–VII",
+   "place": "Slavkovice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1865,
+   "months": "VII–VIII",
+   "place": "Slavkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1866,
+   "months": "I–XII",
+   "place": "Slavkovice",
+   "note": "konec oddílu, rok 1867 je podle poznámky na straně 278",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1834,
+   "months": "II–X",
+   "place": "Vyžice",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1835,
+   "months": "I",
+   "place": "Vyžice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1835,
+   "months": "VI–X",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1836,
+   "months": "I–VIII",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1837,
+   "months": "II–XII",
+   "place": "Vyžice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1838,
+   "months": "I",
+   "place": "Vyžice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha má od roku 1834 oddíl pro každou ves. Ve vsi jdou úmrtí podle času.",
+  "Načešice začínají na snímku 75 vpravo a jdou do snímku 90. Roky 1861–1866 jsou zapsány před začátkem oddílu, na snímcích 72–75. Odkazuje na to poznámka „Vide pag. 77“ na snímku 90.",
+  "U Slavkovic odkazuje poznámka na snímku 95 pro rok 1867 na stranu 278.",
+  "Rok 1834 až do roku 1843 je německy, potom převážně česky.",
+  "Přečteny jsou jen snímky 70–96."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

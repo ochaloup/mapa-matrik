@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3bbcd41f-580f-4719-a1ab-cd74790d75a2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3bbcd41f-580f-4719-a1ab-cd74790d75a2",
+ "signature": "6591",
+ "parish": "Třebosice",
+ "district": "Pardubice",
+ "places": [
+  "Popkovice"
+ ],
+ "place_codes": {
+  "Popkovice": 321311
+ },
+ "records": {
+  "N": "1867–1913"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1873,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1874,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1877,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1878,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1879,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1879,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1880,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1880,
+   "months": "II–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1881,
+   "months": "I–VI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Číslo folia vpravo nahoře = snímek − 4 u snímků 20–25, snímek − 6 u snímku 15."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

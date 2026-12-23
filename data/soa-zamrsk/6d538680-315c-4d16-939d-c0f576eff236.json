@@ -1,0 +1,168 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6d538680-315c-4d16-939d-c0f576eff236",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6d538680-315c-4d16-939d-c0f576eff236",
+ "signature": "1421",
+ "parish": "Jezbořice",
+ "district": "Pardubice",
+ "places": [
+  "Jezbořice",
+  "Barchov",
+  "Jeníkovice",
+  "Čepí",
+  "Klešice"
+ ],
+ "place_codes": {
+  "Jezbořice": 59374,
+  "Barchov": 906,
+  "Jeníkovice": 58378,
+  "Čepí": 19585
+ },
+ "records": {
+  "iN": "1784–1835",
+  "iO": "1784–1835",
+  "iZ": "1784–1835"
+ },
+ "scans": 65,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1824,
+   "letters": "D",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1820,
+   "letters": "G",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1787,
+   "year_to": 1834,
+   "letters": "F",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1805,
+   "letters": "H",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1792,
+   "year_to": 1815,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1810,
+   "year_to": 1835,
+   "letters": "N",
+   "note": "vlevo, konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1829,
+   "letters": "Z",
+   "note": "vpravo, celé písmeno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1835,
+   "letters": "F",
+   "note": "vlevo konec D 1831–1835",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1798,
+   "letters": "K",
+   "note": "začátek písmene, vlevo konec H 1815–1835",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1834,
+   "letters": "L",
+   "note": "vpravo, celé písmeno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "year": 1785,
+   "year_to": 1835,
+   "letters": "R",
+   "note": "vlevo konec předchozího písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iZ",
+   "year": 1802,
+   "year_to": 1833,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iO",
+   "year": 1785,
+   "year_to": 1831,
+   "letters": "F",
+   "note": "celé písmeno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1785,
+   "year_to": 1830,
+   "letters": "R",
+   "note": "celé písmeno",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstříky podle písmen, uvnitř písmene po letech.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

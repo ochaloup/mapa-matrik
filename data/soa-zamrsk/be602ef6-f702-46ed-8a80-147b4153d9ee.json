@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "be602ef6-f702-46ed-8a80-147b4153d9ee",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/be602ef6-f702-46ed-8a80-147b4153d9ee",
+ "signature": "855",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Heřmanův Městec",
+  "Kostelec u Heřmanova Městce",
+  "Licomělice",
+  "Načešice",
+  "Rozhovice",
+  "Vyžice",
+  "Morašice"
+ ],
+ "place_codes": {
+  "Heřmanův Městec": 38733,
+  "Kostelec u Heřmanova Městce": 70262,
+  "Licomělice": 101036,
+  "Načešice": 101044,
+  "Rozhovice": 142247,
+  "Vyžice": 189031,
+  "Morašice": 98361
+ },
+ "records": {
+  "N": "1690–1710",
+  "O": "1691–1708",
+  "Z": "1692–1708"
+ },
+ "scans": 233,
+ "language": "čeština, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1697,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1697,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1697,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1698,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuté snímky 100, 102, 103 a 106 jsou také křty, rok na nich ale není napsaný. Proto tu body chybí.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

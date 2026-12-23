@@ -1,0 +1,203 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2b8f247a-d917-4fc6-900c-fcfdf1ebe919",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2b8f247a-d917-4fc6-900c-fcfdf1ebe919",
+ "signature": "440",
+ "parish": "Dašice",
+ "district": "Pardubice",
+ "places": [
+  "Dašice",
+  "Hostovice",
+  "Komárov",
+  "Kostěnice",
+  "Lány u Dašic",
+  "Mnětice",
+  "Moravanský",
+  "Prachovice",
+  "Štětín",
+  "Velké Koloděje",
+  "Velkolánské",
+  "Zminný"
+ ],
+ "place_codes": {
+  "Dašice": 24791,
+  "Hostovice": 45993,
+  "Kostěnice": 70572,
+  "Lány u Dašic": 79103,
+  "Mnětice": 19984,
+  "Moravanský": 98477,
+  "Prachovice": 24805,
+  "Velké Koloděje": 179043,
+  "Velkolánské": 410462,
+  "Zminný": 193381
+ },
+ "records": {
+  "iN": "1711–1784"
+ },
+ "scans": 43,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1772,
+   "year_to": 1784,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1711,
+   "year_to": 1745,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1711,
+   "year_to": 1745,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1784,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1780,
+   "year_to": 1783,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1711,
+   "year_to": 1758,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iN",
+   "year": 1758,
+   "year_to": 1784,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iN",
+   "year": 1711,
+   "year_to": 1751,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1756,
+   "year_to": 1764,
+   "letters": "H",
+   "note": "dole na okraji doplňky ze starších let",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1764,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1776,
+   "year_to": 1784,
+   "letters": "M",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1711,
+   "year_to": 1779,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "iN",
+   "year": 1722,
+   "year_to": 1740,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1741,
+   "year_to": 1758,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "year": 1759,
+   "year_to": 1775,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1775,
+   "year_to": 1784,
+   "letters": "S, Š",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1711,
+   "year_to": 1749,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "year": 1750,
+   "year_to": 1784,
+   "letters": "T",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů podle písmen, uvnitř písmene po letech. U jména je ves a list matriky.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

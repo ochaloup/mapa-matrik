@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8cafe8e7-bea5-4489-818b-e2444e1218c6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8cafe8e7-bea5-4489-818b-e2444e1218c6",
+ "signature": "746",
+ "parish": "Libice nad Doubravou",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Libice nad Doubravou"
+ ],
+ "place_codes": {
+  "Libice nad Doubravou": 82741
+ },
+ "records": {
+  "iO": "1679–1834"
+ },
+ "scans": 66,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1807,
+   "year_to": 1834,
+   "letters": "B",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1680,
+   "year_to": 1718,
+   "letters": "C, Č",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1720,
+   "year_to": 1766,
+   "letters": "C, Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iO",
+   "year": 1826,
+   "year_to": 1834,
+   "letters": "M",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "iO",
+   "year": 1680,
+   "year_to": 1713,
+   "letters": "N",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iO",
+   "year": 1679,
+   "year_to": 1690,
+   "letters": "S, Š",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "iO",
+   "year": 1794,
+   "year_to": 1828,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iO",
+   "year": 1829,
+   "year_to": 1834,
+   "letters": "S, Š",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iO",
+   "year": 1679,
+   "year_to": 1740,
+   "letters": "T",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "iO",
+   "year": 1741,
+   "year_to": 1834,
+   "letters": "T",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík oddaných podle ženicha, uvnitř písmene po letech. U zápisu je datum, kniha, strana a ves.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

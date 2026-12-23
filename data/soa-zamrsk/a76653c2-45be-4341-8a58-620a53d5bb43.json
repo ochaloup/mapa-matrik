@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a76653c2-45be-4341-8a58-620a53d5bb43",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a76653c2-45be-4341-8a58-620a53d5bb43",
+ "signature": "1757",
+ "parish": "Choltice",
+ "district": "Pardubice",
+ "places": [
+  "Choltice"
+ ],
+ "place_codes": {
+  "Choltice": 52361
+ },
+ "records": {
+  "N": "1786–1795",
+  "O": "1786–1795",
+  "Z": "1786–1795"
+ },
+ "scans": 63,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1786,
+   "months": "VIII–X",
+   "place": "Choltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1786,
+   "months": "XI",
+   "place": "Choltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1787,
+   "months": "I–III",
+   "place": "Choltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1787,
+   "months": "VIII–XI",
+   "place": "Choltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1787,
+   "months": "XI–XII",
+   "place": "Choltice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo strany = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5823ff52-8cfb-4fda-88f4-eb82bc5b258a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5823ff52-8cfb-4fda-88f4-eb82bc5b258a",
+ "signature": "R 8-8",
+ "parish": "evangelická fara Horní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Jehnědí"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171
+ },
+ "records": {
+  "O": "1878–1887"
+ },
+ "scans": 68,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1882,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1885,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1887,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iO",
+   "year": 1878,
+   "year_to": 1887,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi dohromady podle data.",
+  "Číslo strany vlevo = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

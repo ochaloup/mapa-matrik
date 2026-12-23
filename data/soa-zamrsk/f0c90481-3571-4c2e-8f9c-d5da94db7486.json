@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f0c90481-3571-4c2e-8f9c-d5da94db7486",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f0c90481-3571-4c2e-8f9c-d5da94db7486",
+ "signature": "953",
+ "parish": "Chrudim",
+ "district": "Chrudim",
+ "places": [
+  "Chrudim",
+  "Bylany",
+  "Dřenice",
+  "Kočí",
+  "Markovice",
+  "Orel",
+  "Sobětuchy",
+  "Topol",
+  "Trpišov",
+  "Třibřichy",
+  "Vestec",
+  "Vlčnov",
+  "Slatiňany",
+  "Škrovád"
+ ],
+ "place_codes": {
+  "Bylany": 16560,
+  "Dřenice": 32832,
+  "Kočí": 67636,
+  "Orel": 112089,
+  "Sobětuchy": 151963,
+  "Topol": 67644,
+  "Trpišov": 160717,
+  "Třibřichy": 32859,
+  "Vlčnov": 112097,
+  "Slatiňany": 149799,
+  "Škrovád": 149802
+ },
+ "records": {
+  "N": "1757–1772",
+  "O": "1757–1772",
+  "Z": "1757–1772"
+ },
+ "scans": 556,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1760,
+   "months": "IV",
+   "note": "vlevo i dodatečný zápis z roku 1749",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1762,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1763,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1758,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1759,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 511,
+   "type": "Z",
+   "year": 1771,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 512,
+   "type": "Z",
+   "year": 1771,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 552,
+   "type": "Z",
+   "year": 1772,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 553,
+   "type": "Z",
+   "year": 1772,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty, sňatky a úmrtí mají vlastní oddíly s vlastním číslováním folií. V křtech je folio = snímek − 3, v úmrtích snímek − 325.",
+  "Sňatky na sn. 300 (květen až červenec) a úmrtí na sn. 420 (srpen až říjen) nemají na straně napsaný rok, proto tu body chybí.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

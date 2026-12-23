@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "57372ce6-ff34-442a-82e6-54a260719363",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/57372ce6-ff34-442a-82e6-54a260719363",
+ "signature": "1148",
+ "parish": "Lanškroun",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Lanškroun"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1859–1867"
+ },
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1865,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1866,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 302,
+   "type": "N",
+   "year": 1866,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 303,
+   "type": "N",
+   "year": 1866,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 304,
+   "type": "N",
+   "year": 1866,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 306,
+   "type": "N",
+   "year": 1866,
+   "months": "IV",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Vnitřní Město, Ostrovské a Žichlínské Předměstí jsou zapsané společně.",
+  "Číslo strany (Pag.) = snímek − 3."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

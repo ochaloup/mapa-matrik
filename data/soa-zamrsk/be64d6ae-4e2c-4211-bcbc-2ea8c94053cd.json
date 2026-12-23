@@ -1,0 +1,202 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "be64d6ae-4e2c-4211-bcbc-2ea8c94053cd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/be64d6ae-4e2c-4211-bcbc-2ea8c94053cd",
+ "signature": "1499",
+ "parish": "Pardubice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice",
+  "Zelené Předměstí",
+  "Bílé Předměstí",
+  "Svítkov"
+ ],
+ "place_codes": {
+  "Zelené Předměstí": 490351,
+  "Bílé Předměstí": 490334,
+  "Svítkov": 118036
+ },
+ "records": {
+  "N": "1798–1807"
+ },
+ "scans": 167,
+ "language": "čeština, němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1800,
+   "months": "II–III",
+   "place": "Zelené Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1800,
+   "months": "II–VII",
+   "place": "Zelené Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1802,
+   "months": "IV–VI",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1807,
+   "months": "III–V",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1798,
+   "months": "XII",
+   "place": "Svítkov",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1799,
+   "months": "I–VII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1799,
+   "months": "VII–XII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1800,
+   "months": "II–IX",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1800,
+   "months": "X–XII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1801,
+   "months": "III–XI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1802,
+   "months": "I–XI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1803,
+   "months": "II–XI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1804,
+   "months": "III–IV",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1804,
+   "months": "VI–XII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1805,
+   "months": "I–III",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1805,
+   "months": "III",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1806,
+   "months": "I–X",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1806,
+   "months": "XI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1807,
+   "months": "I–IV",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1807,
+   "months": "IV–XII",
+   "place": "Svítkov",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každé místo má vlastní oddíl. Archiv uvádí i Jesničánky a na fol. 52 židovské zápisy z roku 1865.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

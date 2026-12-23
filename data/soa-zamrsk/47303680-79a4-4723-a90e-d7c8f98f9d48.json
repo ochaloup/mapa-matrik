@@ -1,0 +1,163 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "47303680-79a4-4723-a90e-d7c8f98f9d48",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/47303680-79a4-4723-a90e-d7c8f98f9d48",
+ "signature": "1882",
+ "parish": "Turkovice",
+ "district": "Pardubice",
+ "places": [
+  "Turkovice",
+  "Hošťalovice",
+  "Březinka",
+  "Bílý Kámen",
+  "Licomělice",
+  "Holotín"
+ ],
+ "place_codes": {
+  "Turkovice": 171590,
+  "Holotín": 155578
+ },
+ "records": {
+  "N": "1784–1859"
+ },
+ "scans": 209,
+ "language": "latina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1858,
+   "months": "I–VII",
+   "place": "Licomělice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1859,
+   "months": "VI–VIII",
+   "place": "Licomělice",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1793,
+   "place": "Holotín",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1793,
+   "year_to": 1797,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1801,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1801,
+   "year_to": 1804,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1805,
+   "year_to": 1809,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1809,
+   "year_to": 1811,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1815,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1816,
+   "year_to": 1818,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1818,
+   "year_to": 1821,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1821,
+   "year_to": 1824,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1824,
+   "year_to": 1825,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1826,
+   "year_to": 1829,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1829,
+   "year_to": 1830,
+   "place": "Holotín",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

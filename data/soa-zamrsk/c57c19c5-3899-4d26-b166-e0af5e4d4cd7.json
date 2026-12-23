@@ -14,10 +14,23 @@
  "scans": 228,
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1723,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
    "scan": 10,
    "type": "N",
    "year": 1724,
    "by": "vmachek"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1727,
+   "by": "ochaloup"
   },
   {
    "scan": 35,
@@ -162,16 +175,128 @@
    "by": "vmachek"
   },
   {
+   "scan": 78,
+   "type": "N",
+   "year": 1756,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1757,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1757,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1757,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1758,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1759,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1759,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1760,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1761,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1762,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
    "scan": 90,
    "type": "N",
    "year": 1762,
    "by": "vmachek"
   },
   {
+   "scan": 92,
+   "type": "N",
+   "year": 1763,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1764,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1765,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
    "scan": 100,
    "type": "N",
    "year": 1765,
    "by": "vmachek"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1766,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1766,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1767,
+   "months": "II–IV",
+   "by": "ochaloup"
   },
   {
    "scan": 110,
@@ -184,6 +309,19 @@
    "type": "O",
    "year": 1724,
    "by": "vmachek"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1723,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1725,
+   "by": "ochaloup"
   },
   {
    "scan": 125,
@@ -216,6 +354,13 @@
    "by": "vmachek"
   },
   {
+   "scan": 130,
+   "type": "O",
+   "year": 1734,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
    "scan": 131,
    "type": "O",
    "year": 1735,
@@ -246,6 +391,34 @@
    "by": "vmachek"
   },
   {
+   "scan": 146,
+   "type": "O",
+   "year": 1754,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1755,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1755,
+   "months": "V–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1756,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
    "scan": 151,
    "type": "O",
    "year": 1759,
@@ -262,6 +435,13 @@
    "type": "O",
    "year": 1763,
    "by": "vmachek"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1762,
+   "months": "X–XI",
+   "by": "ochaloup"
   },
   {
    "scan": 156,
@@ -306,6 +486,89 @@
    "type": "blank",
    "note": "pag. 80 prázdná, pag. 81 seznam absolvovaných z kacířství 1745",
    "by": "vmachek"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1723,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1724,
+   "months": "II–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1725,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1746,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1750,
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1751,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1756,
+   "months": "IV–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1757,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1764,
+   "months": "V–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1765,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1765,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1770,
+   "months": "II–VII",
+   "by": "ochaloup"
   }
  ],
  "sources": [
@@ -320,6 +583,21 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
+ ],
+ "district": "Havlíčkův Brod",
+ "language": "latina, čeština",
+ "order": "chronological",
+ "notes": [
+  "Křty na sn. 15 a úmrtí na sn. 188 nemají na straně napsaný rok.",
+  "Úmrtí na sn. 195: rok podle návaznosti."
  ]
 }

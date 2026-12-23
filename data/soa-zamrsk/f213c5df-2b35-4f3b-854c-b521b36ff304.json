@@ -1,0 +1,320 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f213c5df-2b35-4f3b-854c-b521b36ff304",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f213c5df-2b35-4f3b-854c-b521b36ff304",
+ "signature": "1928",
+ "parish": "České Heřmanice",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "České Heřmanice",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Horky",
+  "Chotěšiny",
+  "Netřeby",
+  "Tisová",
+  "Voděrady",
+  "Borová"
+ ],
+ "place_codes": {
+  "České Heřmanice": 22560,
+  "Chotěšiny": 53104,
+  "Netřeby": 22578,
+  "Tisová": 167266,
+  "Voděrady": 184233,
+  "Borová": 22551,
+  "Dolní Sloupnice": 30171,
+  "Horky": 42111,
+  "Džbánov": 34339
+ },
+ "records": {
+  "N": "1672–1710",
+  "O": "1672–1710",
+  "Z": "1672–1710"
+ },
+ "scans": 220,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1703,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1704,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1704,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1705,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1705,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1705,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1705,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1706,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1706,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1706,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1706,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1706,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1706,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1706,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1707,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1707,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1707,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1707,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1707,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1707,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1708,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1708,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1708,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1708,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1708,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1708,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1709,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1709,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1709,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1709,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1709,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1710,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1710,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1710,
+   "months": "IV–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1710,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1710,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1710,
+   "months": "XI–XII",
+   "note": "konec oddílu narozených",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1703,
+   "months": "I–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Kniha filiálního obvodu České Heřmanice, ves je na okraji u zápisu. Číslo levé strany = 2 × snímek − 18.",
+  "Oddací na snímku 140: rok není na stránce, je podle návaznosti."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

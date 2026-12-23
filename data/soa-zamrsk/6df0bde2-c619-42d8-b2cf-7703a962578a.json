@@ -1,0 +1,283 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6df0bde2-c619-42d8-b2cf-7703a962578a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6df0bde2-c619-42d8-b2cf-7703a962578a",
+ "signature": "28-8043",
+ "parish": "Dobřenice",
+ "district": "Hradec Králové",
+ "places": [
+  "Dobřenice",
+  "Syrovátka",
+  "Pravy"
+ ],
+ "place_codes": {
+  "Dobřenice": 27740,
+  "Syrovátka": 409782
+ },
+ "records": {
+  "iN": "1752–1784",
+  "iO": "1752–1784",
+  "iZ": "1752–1784"
+ },
+ "scans": 38,
+ "language": "čeština, němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 2,
+   "type": "title",
+   "year": 1752,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Dobřenice",
+   "letters": "B, C, D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Dobřenice",
+   "letters": "H, K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Dobřenice",
+   "letters": "L–P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Dobřenice",
+   "letters": "R, S, T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Dobřenice",
+   "letters": "V, Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Pravy",
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Pravy",
+   "letters": "B, C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Pravy",
+   "letters": "J, K, M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Pravy",
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Pravy",
+   "letters": "S, U, V, Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Syrovátka",
+   "letters": "F, G, K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Syrovátka",
+   "letters": "R, S, T, U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1752,
+   "year_to": 1784,
+   "letters": "B, C, D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iO",
+   "year": 1752,
+   "year_to": 1784,
+   "letters": "F, H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iO",
+   "year": 1752,
+   "year_to": 1784,
+   "letters": "H, K, L, M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "iO",
+   "year": 1752,
+   "year_to": 1784,
+   "letters": "N–S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1752,
+   "year_to": 1784,
+   "letters": "T, U, V, Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Dobřenice",
+   "letters": "A, B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Dobřenice",
+   "letters": "D, F, G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Dobřenice",
+   "letters": "M–R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Dobřenice",
+   "letters": "S, T, U, V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Pravy",
+   "letters": "C, D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Pravy",
+   "letters": "H, K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Pravy",
+   "letters": "N, S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Syrovátka",
+   "letters": "B, C, F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Syrovátka",
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1784,
+   "place": "Syrovátka",
+   "letters": "T, V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík ke knize 28-3. Uvádí jen folia, ne roky, proto mají body rozsah celé knihy.",
+  "Křty a úmrtí jsou po vsích, sňatky společně pro všechny vsi."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

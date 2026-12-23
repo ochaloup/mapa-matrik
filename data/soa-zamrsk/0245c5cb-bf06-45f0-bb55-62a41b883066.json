@@ -1,0 +1,206 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0245c5cb-bf06-45f0-bb55-62a41b883066",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0245c5cb-bf06-45f0-bb55-62a41b883066",
+ "signature": "R 18-2",
+ "parish": "evangelická fara Telecí",
+ "district": "Svitavy",
+ "places": [
+  "Telecí",
+  "Březiny",
+  "Sádek",
+  "Pustá Rybná",
+  "Lačnov"
+ ],
+ "place_codes": {
+  "Telecí": 165701,
+  "Březiny": 14231,
+  "Sádek": 145840,
+  "Pustá Rybná": 136891
+ },
+ "records": {
+  "N": "1793–1817",
+  "O": "1793–1817",
+  "Z": "1793–1817"
+ },
+ "scans": 317,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1800,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1801,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1805,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1806,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1797,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1797,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1799,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1799,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1799,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1814,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 236,
+   "type": "N",
+   "year": 1815,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1793,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1794,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1802,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1805,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1807,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1810,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1816,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1817,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 308,
+   "type": "N",
+   "year": 1816,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1816,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1817,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 314,
+   "type": "N",
+   "year": 1817,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Číslo listu = snímek − 25 (sn. 69–86).",
+  "Oddaní jsou na začátku knihy, číslo strany nebo listu = snímek − 2.",
+  "Zemřelí jsou na sn. 242–296, za nimi pokračují narození z let 1816 a 1817."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

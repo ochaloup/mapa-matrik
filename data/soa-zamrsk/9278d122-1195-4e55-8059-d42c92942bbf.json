@@ -1,0 +1,239 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9278d122-1195-4e55-8059-d42c92942bbf",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9278d122-1195-4e55-8059-d42c92942bbf",
+ "signature": "2621",
+ "parish": "Jezbořice",
+ "district": "Pardubice",
+ "places": [
+  "Jezbořice",
+  "Barchov",
+  "Jeníkovice",
+  "Čepí",
+  "Klešice"
+ ],
+ "place_codes": {
+  "Jezbořice": 59374,
+  "Barchov": 906,
+  "Jeníkovice": 58378,
+  "Čepí": 19585
+ },
+ "records": {
+  "O": "1828–1884"
+ },
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1830,
+   "months": "VI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1831,
+   "months": "II–IX",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1831,
+   "months": "XI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1832,
+   "months": "V",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1833,
+   "months": "I–VII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1833,
+   "months": "VII–XI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1834,
+   "months": "II",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1835,
+   "months": "VIII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1838,
+   "months": "II",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1838,
+   "months": "II–V",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1839,
+   "months": "VI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1840,
+   "months": "II–X",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1842,
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "O",
+   "year": 1842,
+   "months": "XI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "O",
+   "year": 1843,
+   "months": "II",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1844,
+   "months": "IV–VII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1848,
+   "months": "II–XI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1849,
+   "months": "I–IX",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1850,
+   "months": "I–V",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1851,
+   "months": "II",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1852,
+   "months": "VI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1853,
+   "months": "VIII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1853,
+   "months": "IX",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1854,
+   "months": "I",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1855,
+   "months": "II–V",
+   "place": "Čepí",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

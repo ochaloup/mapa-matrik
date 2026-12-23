@@ -1,0 +1,164 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5458fc4d-ce77-41ab-99cd-65126a2bbb48",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5458fc4d-ce77-41ab-99cd-65126a2bbb48",
+ "signature": "3128",
+ "parish": "Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Končiny",
+  "Vlčkov"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Vlčkov": 183831
+ },
+ "records": {
+  "iO": "1711–1891"
+ },
+ "scans": 66,
+ "language": "čeština, latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1774,
+   "year_to": 1838,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iO",
+   "year": 1839,
+   "year_to": 1891,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iO",
+   "year": 1762,
+   "year_to": 1820,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1782,
+   "year_to": 1876,
+   "letters": "G",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1822,
+   "year_to": 1887,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1767,
+   "year_to": 1812,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iO",
+   "year": 1813,
+   "year_to": 1845,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1846,
+   "year_to": 1881,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iO",
+   "year": 1882,
+   "year_to": 1889,
+   "letters": "K",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1715,
+   "year_to": 1786,
+   "letters": "L",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1711,
+   "year_to": 1754,
+   "letters": "M",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1755,
+   "year_to": 1798,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iO",
+   "year": 1798,
+   "year_to": 1827,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iO",
+   "year": 1828,
+   "year_to": 1846,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "year": 1790,
+   "year_to": 1862,
+   "letters": "N",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík oddaných podle písmen, uvnitř písmene po letech.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

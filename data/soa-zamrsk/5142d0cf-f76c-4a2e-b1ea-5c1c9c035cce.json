@@ -11,6 +11,41 @@
  },
  "points": [
   {
+   "scan": 35,
+   "type": "O",
+   "year": 1739,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1739,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1739,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1740,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1740,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
    "scan": 82,
    "type": "O",
    "year": 1743,
@@ -98,6 +133,21 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Svitavy",
+ "language": "čeština",
+ "order": "chronological",
+ "places": [
+  "Litomyšl"
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Zapsané jsou společně všechny vsi farnosti.",
+  "Číslo levé strany je asi 2 × snímek − 12."
  ]
 }

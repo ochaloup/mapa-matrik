@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8718e683-c1e7-4c86-b1a8-87f7d9d0ddb7",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8718e683-c1e7-4c86-b1a8-87f7d9d0ddb7",
+ "signature": "4406",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Svojšice"
+ ],
+ "place_codes": {
+  "Svojšice": 161403
+ },
+ "records": {
+  "N": "1844–1883"
+ },
+ "scans": 147,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1850,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1851,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1851,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1851,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1852,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1852,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1852,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1868,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1871,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1873,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1873,
+   "months": "IX–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

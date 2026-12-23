@@ -1,0 +1,226 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c5fc7d70-d3fe-41ef-a9e1-87984c914b02",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c5fc7d70-d3fe-41ef-a9e1-87984c914b02",
+ "signature": "1665",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Horní Předměstí",
+  "Sádek",
+  "Kamenec u Poličky",
+  "Březiny"
+ ],
+ "place_codes": {
+  "Horní Předměstí": 125377,
+  "Sádek": 145840,
+  "Kamenec u Poličky": 62413,
+  "Březiny": 14231
+ },
+ "records": {
+  "O": "1785–1818"
+ },
+ "scans": 222,
+ "language": "čeština, němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1785,
+   "months": "I–IV",
+   "place": "Horní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1786,
+   "months": "II",
+   "place": "Horní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1806,
+   "months": "II–XI",
+   "place": "Horní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1801,
+   "months": "XI",
+   "note": "vojenské sňatky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1818,
+   "months": "V–XI",
+   "note": "konec vojenských sňatků",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1785,
+   "months": "VIII–XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1786,
+   "months": "VI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1786,
+   "months": "VIII–XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1787,
+   "months": "II",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1794,
+   "months": "XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1795,
+   "months": "I–XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1804,
+   "months": "IX–XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1805,
+   "months": "XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1789,
+   "months": "I–XI",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1790,
+   "months": "I",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "O",
+   "year": 1791,
+   "months": "XI",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "O",
+   "year": 1792,
+   "months": "I–X",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1796,
+   "months": "XI",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1797,
+   "months": "II–VI",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1799,
+   "months": "I–XI",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1812,
+   "months": "I–IX",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1785,
+   "months": "II–XI",
+   "place": "Březiny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1786,
+   "months": "I–X",
+   "place": "Březiny",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každé místo má vlastní oddíl, zvlášť jsou i vojenské sňatky.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "195a83d3-e605-43cd-98f8-075f804e479b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/195a83d3-e605-43cd-98f8-075f804e479b",
+ "signature": "1543",
+ "parish": "Rosice",
+ "district": "Pardubice",
+ "places": [
+  "Rosice",
+  "Trnová",
+  "Doubravice",
+  "Ohrazenice",
+  "Hrádek",
+  "Pohránov",
+  "Rybitví",
+  "Blatník",
+  "Blatníkovská Lhotka"
+ ],
+ "place_codes": {
+  "Rosice": 141208,
+  "Trnová": 117951,
+  "Doubravice": 147371,
+  "Ohrazenice": 109321,
+  "Hrádek": 47333,
+  "Pohránov": 153061,
+  "Rybitví": 143855
+ },
+ "records": {
+  "O": "1827–1869"
+ },
+ "scans": 170,
+ "language": "čeština, němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "year": 1827,
+   "note": "štítek archivu s rozsahem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1827,
+   "months": "V–VIII",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1828,
+   "months": "V",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1829,
+   "months": "XI",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1830,
+   "months": "I",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1831,
+   "months": "X",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1832,
+   "months": "II",
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1851,
+   "place": "Rybitví",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1827,
+   "months": "II",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1828,
+   "months": "VI",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1829,
+   "months": "I",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1829,
+   "months": "VIII",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1832,
+   "months": "IV",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1869,
+   "months": "IX",
+   "place": "Blatníkovská Lhotka",
+   "note": "dodatečný zápis",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1835,
+   "months": "I",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1837,
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1843,
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Číslo strany vpravo = snímek − 4.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

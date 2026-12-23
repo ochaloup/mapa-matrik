@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6c64d219-1c14-4d46-8ad6-b4ad407bf5cc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6c64d219-1c14-4d46-8ad6-b4ad407bf5cc",
+ "signature": "4487",
+ "parish": "Pardubice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice"
+ ],
+ "place_codes": {},
+ "records": {
+  "iN": "1860–1892"
+ },
+ "scans": 202,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 160,
+   "type": "iN",
+   "year": 1873,
+   "year_to": 1874,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "iN",
+   "year": 1878,
+   "year_to": 1879,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "iN",
+   "year": 1879,
+   "year_to": 1880,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "iN",
+   "year": 1880,
+   "year_to": 1882,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "iN",
+   "year": 1882,
+   "year_to": 1883,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "iN",
+   "year": 1883,
+   "year_to": 1884,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "iN",
+   "year": 1884,
+   "year_to": 1886,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "iN",
+   "year": 1886,
+   "year_to": 1887,
+   "letters": "S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů po písmenech, uvnitř písmene po letech. S a Š dohromady.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

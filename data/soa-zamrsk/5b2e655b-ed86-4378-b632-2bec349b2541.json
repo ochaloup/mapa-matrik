@@ -1,0 +1,147 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5b2e655b-ed86-4378-b632-2bec349b2541",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5b2e655b-ed86-4378-b632-2bec349b2541",
+ "signature": "977",
+ "parish": "Chrudim",
+ "district": "Chrudim",
+ "places": [
+  "Chrudim",
+  "Bylany",
+  "Dřenice",
+  "Kočí",
+  "Markovice",
+  "Orel",
+  "Sobětuchy",
+  "Topol",
+  "Trpišov",
+  "Třibřichy",
+  "Vestec",
+  "Vlčnov",
+  "Slatiňany",
+  "Škrovád"
+ ],
+ "place_codes": {
+  "Bylany": 16560,
+  "Dřenice": 32832,
+  "Kočí": 67636,
+  "Orel": 112089,
+  "Sobětuchy": 151963,
+  "Topol": 67644,
+  "Trpišov": 160717,
+  "Třibřichy": 32859,
+  "Vlčnov": 112097,
+  "Slatiňany": 149799,
+  "Škrovád": 149802
+ },
+ "records": {
+  "iN": "1630–1714"
+ },
+ "scans": 109,
+ "language": "čeština, latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1639,
+   "year_to": 1653,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1653,
+   "year_to": 1662,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "year": 1662,
+   "year_to": 1668,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "iN",
+   "year": 1668,
+   "year_to": 1673,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "iN",
+   "year": 1673,
+   "year_to": 1680,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1680,
+   "year_to": 1687,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iN",
+   "year": 1687,
+   "year_to": 1693,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "iN",
+   "year": 1693,
+   "year_to": 1699,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1700,
+   "year_to": 1705,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "year": 1705,
+   "year_to": 1710,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1710,
+   "year_to": 1715,
+   "letters": "K",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů podle písmen, uvnitř písmene po letech.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

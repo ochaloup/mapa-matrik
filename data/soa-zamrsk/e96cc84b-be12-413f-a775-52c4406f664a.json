@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e96cc84b-be12-413f-a775-52c4406f664a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e96cc84b-be12-413f-a775-52c4406f664a",
+ "signature": "2077",
+ "parish": "Ústí nad Orlicí",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Hylváty"
+ ],
+ "place_codes": {
+  "Hylváty": 175331
+ },
+ "records": {
+  "N": "1824–1844",
+  "O": "1824–1844",
+  "Z": "1824–1844"
+ },
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1825,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1826,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1827,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1828,
+   "months": "I–II",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

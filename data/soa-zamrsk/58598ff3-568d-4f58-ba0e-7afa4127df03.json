@@ -1,0 +1,174 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "58598ff3-568d-4f58-ba0e-7afa4127df03",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/58598ff3-568d-4f58-ba0e-7afa4127df03",
+ "signature": "5566",
+ "parish": "Oldřiš",
+ "district": "Svitavy",
+ "places": [
+  "Oldřiš"
+ ],
+ "place_codes": {
+  "Oldřiš": 110094
+ },
+ "records": {
+  "N": "1868–1896"
+ },
+ "scans": 149,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1879,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1880,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1880,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1881,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1882,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1883,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1883,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1883,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1884,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1885,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1886,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1886,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1886,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1887,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1887,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1887,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1888,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1889,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1889,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1889,
+   "months": "V–VI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Číslo folia = snímek − 4 (snímky 66–89), od snímku 98 snímek − 5."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

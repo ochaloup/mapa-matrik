@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "91804dfa-e7e0-43f0-9354-c320e80ca181",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/91804dfa-e7e0-43f0-9354-c320e80ca181",
+ "signature": "1572",
+ "parish": "Třebosice",
+ "district": "Pardubice",
+ "places": [
+  "Třebosice",
+  "Staré Jesenčany",
+  "Starý Mateřov",
+  "Popkovice",
+  "Blato",
+  "Dubany",
+  "Dřenice"
+ ],
+ "place_codes": {
+  "Třebosice": 155080,
+  "Staré Jesenčany": 154415,
+  "Starý Mateřov": 155071,
+  "Popkovice": 321311,
+  "Blato": 94366,
+  "Dubany": 155063
+ },
+ "records": {
+  "N": "1784–1818"
+ },
+ "scans": 165,
+ "language": "latina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1784,
+   "months": "X–XII",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1785,
+   "months": "I–XI",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1786,
+   "months": "IV–XII",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1787,
+   "months": "II–III",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1787,
+   "months": "V–X",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1788,
+   "months": "I–V",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1789,
+   "months": "II–VII",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1789,
+   "months": "VII–XI",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1790,
+   "months": "II–XII",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1791,
+   "months": "VII–XI",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1792,
+   "months": "III–XI",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1793,
+   "months": "I–VIII",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1808,
+   "months": "IX",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1809,
+   "months": "II–XI",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Číslo listu vpravo = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

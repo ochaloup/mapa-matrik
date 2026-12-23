@@ -1,0 +1,215 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8e4c593f-54dc-4d77-9725-921d6c03a3a0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8e4c593f-54dc-4d77-9725-921d6c03a3a0",
+ "signature": "R 18-1",
+ "parish": "evangelická fara Telecí",
+ "district": "Svitavy",
+ "places": [
+  "Telecí",
+  "Březiny",
+  "Sádek",
+  "Pustá Rybná",
+  "Lačnov"
+ ],
+ "place_codes": {
+  "Telecí": 165701,
+  "Březiny": 14231,
+  "Sádek": 145840,
+  "Pustá Rybná": 136891
+ },
+ "records": {
+  "N": "1783–1793",
+  "O": "1783–1793",
+  "Z": "1783–1793"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1787,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1790,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1791,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1784,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1784,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1785,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1785,
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1785,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1786,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1786,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1787,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1787,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1787,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1787,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1788,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1788,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1789,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1789,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1789,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1790,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1790,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1793,
+   "months": "I",
+   "note": "konec oddílu oddaných",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1783,
+   "months": "IV–VII",
+   "note": "začátek oddílu zemřelých, vpravo",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

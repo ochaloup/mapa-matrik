@@ -1,0 +1,383 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f33966e0-69c3-4f42-a2b8-ca8c2602ba67",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f33966e0-69c3-4f42-a2b8-ca8c2602ba67",
+ "signature": "1689",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Borová"
+ ],
+ "place_codes": {
+  "Borová": 7722
+ },
+ "records": {
+  "iZ": "1700–1762"
+ },
+ "scans": 125,
+ "language": "latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 6,
+   "type": "iZ",
+   "year": 1700,
+   "year_to": 1709,
+   "letters": "B",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iZ",
+   "year": 1709,
+   "year_to": 1724,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iZ",
+   "year": 1724,
+   "year_to": 1731,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iZ",
+   "year": 1731,
+   "year_to": 1737,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iZ",
+   "year": 1737,
+   "year_to": 1744,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iZ",
+   "year": 1744,
+   "year_to": 1751,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iZ",
+   "year": 1751,
+   "year_to": 1758,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iZ",
+   "year": 1758,
+   "year_to": 1762,
+   "letters": "B",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iZ",
+   "year": 1700,
+   "year_to": 1718,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iZ",
+   "year": 1744,
+   "year_to": 1757,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iZ",
+   "year": 1757,
+   "year_to": 1762,
+   "letters": "C",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1762,
+   "letters": "D",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iZ",
+   "year": 1702,
+   "year_to": 1710,
+   "letters": "F",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iZ",
+   "year": 1710,
+   "year_to": 1724,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iZ",
+   "year": 1724,
+   "year_to": 1736,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iZ",
+   "year": 1736,
+   "year_to": 1745,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1745,
+   "year_to": 1754,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iZ",
+   "year": 1738,
+   "year_to": 1754,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "iZ",
+   "year": 1701,
+   "year_to": 1717,
+   "letters": "I, J",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iZ",
+   "year": 1700,
+   "year_to": 1707,
+   "letters": "K",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iZ",
+   "year": 1761,
+   "year_to": 1762,
+   "letters": "I, J",
+   "note": "konec písmene vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iZ",
+   "year": 1707,
+   "year_to": 1714,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iZ",
+   "year": 1714,
+   "year_to": 1721,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "iZ",
+   "year": 1721,
+   "year_to": 1727,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iZ",
+   "year": 1727,
+   "year_to": 1732,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "iZ",
+   "year": 1746,
+   "year_to": 1751,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iZ",
+   "year": 1700,
+   "year_to": 1712,
+   "letters": "L",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "iZ",
+   "year": 1753,
+   "year_to": 1762,
+   "letters": "L",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iZ",
+   "year": 1709,
+   "year_to": 1721,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "iZ",
+   "year": 1721,
+   "year_to": 1730,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "iZ",
+   "year": 1730,
+   "year_to": 1738,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iZ",
+   "year": 1738,
+   "year_to": 1746,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "iZ",
+   "year": 1746,
+   "year_to": 1751,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "iZ",
+   "year": 1751,
+   "year_to": 1758,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "iZ",
+   "year": 1758,
+   "year_to": 1762,
+   "letters": "M",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "iZ",
+   "year": 1719,
+   "year_to": 1724,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "iZ",
+   "year": 1736,
+   "year_to": 1741,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "iZ",
+   "year": 1745,
+   "year_to": 1749,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "iZ",
+   "year": 1749,
+   "year_to": 1754,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "iZ",
+   "year": 1754,
+   "year_to": 1758,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "iZ",
+   "year": 1758,
+   "year_to": 1762,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "iZ",
+   "year": 1762,
+   "letters": "S, Š",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík zemřelých k poličským knihám, podle písmen a v písmenu po letech.",
+  "Číslo folia = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

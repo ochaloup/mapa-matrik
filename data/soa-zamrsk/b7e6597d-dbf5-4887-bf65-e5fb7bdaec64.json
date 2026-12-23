@@ -1,0 +1,403 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b7e6597d-dbf5-4887-bf65-e5fb7bdaec64",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b7e6597d-dbf5-4887-bf65-e5fb7bdaec64",
+ "signature": "1662",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Borová",
+  "Kamenec u Poličky",
+  "Oldřiš",
+  "Sádek",
+  "Telecí"
+ ],
+ "place_codes": {
+  "Borová": 7722,
+  "Kamenec u Poličky": 62413,
+  "Oldřiš": 110094,
+  "Sádek": 145840,
+  "Telecí": 165701
+ },
+ "records": {
+  "O": "1648–1712"
+ },
+ "scans": 130,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1648,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1649,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1649,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1650,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1650,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1651,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1651,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1652,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1652,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1653,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1674,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1675,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1675,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1676,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1680,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1681,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1684,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1685,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1685,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1685,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1686,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1686,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1687,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1691,
+   "months": "I–VI",
+   "note": "rok podle rejstříku ženichů",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1693,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1694,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1699,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1702,
+   "months": "I–II",
+   "note": "rok odvozen z okolních stran",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1702,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1703,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1703,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1703,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1703,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1705,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1705,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1705,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1706,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1706,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1706,
+   "months": "VI–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1706,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1707,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1707,
+   "months": "II–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1707,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1707,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1708,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1708,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1708,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1709,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1710,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1710,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1711,
+   "months": "I–II",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi farnosti dohromady, od roku 1707 je ves na okraji.",
+  "Rejstříky k této knize jsou v samostatných sešitech 1687 (ženiši) a 1688 (nevěsty).",
+  "Rozsah let je podle údaje archivu, prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

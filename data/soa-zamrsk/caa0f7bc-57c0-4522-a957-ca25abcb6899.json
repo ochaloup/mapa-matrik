@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "caa0f7bc-57c0-4522-a957-ca25abcb6899",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/caa0f7bc-57c0-4522-a957-ca25abcb6899",
+ "signature": "2807",
+ "parish": "Dašice",
+ "district": "Pardubice",
+ "places": [
+  "Dašice"
+ ],
+ "place_codes": {
+  "Dašice": 24791
+ },
+ "records": {
+  "iN": "1801–1837"
+ },
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1831,
+   "year_to": 1836,
+   "letters": "K",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1807,
+   "year_to": 1825,
+   "letters": "L",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1821,
+   "year_to": 1835,
+   "letters": "M",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1801,
+   "year_to": 1817,
+   "letters": "N",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iN",
+   "year": 1819,
+   "year_to": 1832,
+   "letters": "N",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iN",
+   "year": 1801,
+   "year_to": 1835,
+   "letters": "O, P",
+   "note": "O celé 1801–1835, P začíná vpravo 1801–1813",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "year": 1814,
+   "year_to": 1836,
+   "letters": "P",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iN",
+   "year": 1815,
+   "year_to": 1833,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Rejstřík podle písmen, uvnitř písmene po letech. Uvádí dítě, rodiče, rok a stranu, ves neuvádí.",
+  "Číslo folia dole = snímek − 2.",
+  "Archiv uvádí celou farnost Dašice."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e7f1cd31-efc6-4053-a454-bb96ecccacc9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e7f1cd31-efc6-4053-a454-bb96ecccacc9",
+ "signature": "4441",
+ "parish": "Hošťalovice",
+ "district": "Chrudim",
+ "places": [
+  "Holotín"
+ ],
+ "place_codes": {},
+ "records": {
+  "Z": "1841–1883"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1853,
+   "year_to": 1855,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

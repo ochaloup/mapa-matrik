@@ -1,0 +1,200 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "200243c1-a320-47bd-bd92-4100e4d66468",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/200243c1-a320-47bd-bd92-4100e4d66468",
+ "signature": "1641",
+ "parish": "Korouhev",
+ "district": "Svitavy",
+ "places": [
+  "Korouhev",
+  "Sedliště"
+ ],
+ "place_codes": {
+  "Korouhev": 69558,
+  "Sedliště": 146943
+ },
+ "records": {
+  "N": "1690–1782",
+  "O": "1690–1782",
+  "Z": "1690–1782"
+ },
+ "scans": 228,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1780,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1781,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1712,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1713,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1722,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1723,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1724,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1725,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1726,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1727,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1728,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1729,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1730,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1731,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1772,
+   "months": "I–II",
+   "note": "vpravo, začátek nové části",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1772,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1773,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1774,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1775,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1780,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1781,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1782,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Zápisy z let 1731–1771 v knize nejsou. Podle archivu jsou v matrikách farnosti Bystré.",
+  "Křty, sňatky a úmrtí mají vlastní oddíly. V každém jsou nejdřív roky 1690–1731, pak 1772–1782.",
+  "Číslo folia dole = snímek − 2.",
+  "Křty na sn. 60 a úmrtí na sn. 150, 190, 215, 219 a 223 nemají napsaný rok, proto tu body chybí.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

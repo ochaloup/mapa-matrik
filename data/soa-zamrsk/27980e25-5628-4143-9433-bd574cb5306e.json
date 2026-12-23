@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "27980e25-5628-4143-9433-bd574cb5306e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/27980e25-5628-4143-9433-bd574cb5306e",
+ "signature": "1674",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Borová",
+  "Kamenec u Poličky",
+  "Oldřiš",
+  "Pustá Rybná",
+  "Sádek",
+  "Telecí"
+ ],
+ "place_codes": {
+  "Borová": 7722,
+  "Kamenec u Poličky": 62413,
+  "Oldřiš": 110094,
+  "Pustá Rybná": 136891,
+  "Sádek": 145840,
+  "Telecí": 165701
+ },
+ "records": {
+  "Z": "1767–1784"
+ },
+ "scans": 168,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1768,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1771,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1771,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1771,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1771,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1772,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1772,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1774,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1776,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1776,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1776,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1776,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1776,
+   "months": "X–XII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechna místa dohromady po datu, od roku 1771 v tabulce s číslem domu.",
+  "Strana vlevo = 2 × snímek − 6. Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

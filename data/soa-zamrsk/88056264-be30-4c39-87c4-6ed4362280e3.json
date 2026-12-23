@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "88056264-be30-4c39-87c4-6ed4362280e3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/88056264-be30-4c39-87c4-6ed4362280e3",
+ "signature": "1792",
+ "parish": "Lipoltice",
+ "district": "Pardubice",
+ "places": [
+  "Lipoltice",
+  "Poběžovice u Přelouče",
+  "Urbanice",
+  "Tupesy",
+  "Pelechov",
+  "Loděnice",
+  "Brloh",
+  "Litošice",
+  "Sovoluská Lhota",
+  "Seník",
+  "Krasnice"
+ ],
+ "place_codes": {
+  "Lipoltice": 84336,
+  "Poběžovice u Přelouče": 122904,
+  "Urbanice": 174688,
+  "Tupesy": 171549,
+  "Pelechov": 84344,
+  "Loděnice": 58131,
+  "Brloh": 9881,
+  "Litošice": 85855,
+  "Sovoluská Lhota": 84352,
+  "Seník": 56821,
+  "Krasnice": 85847
+ },
+ "records": {
+  "O": "1783–1823"
+ },
+ "scans": 53,
+ "language": "němčina, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1786,
+   "place": "Lipoltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1792,
+   "place": "Lipoltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1800,
+   "place": "Lipoltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1807,
+   "place": "Lipoltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1808,
+   "year_to": 1817,
+   "place": "Lipoltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1817,
+   "year_to": 1822,
+   "place": "Lipoltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1817,
+   "year_to": 1822,
+   "place": "Poběžovice u Přelouče",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1802,
+   "place": "Urbanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1823,
+   "months": "IV",
+   "place": "Urbanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1796,
+   "year_to": 1818,
+   "place": "Tupesy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1819,
+   "place": "Pelechov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1795,
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1816,
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1816,
+   "year_to": 1823,
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1800,
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1808,
+   "year_to": 1816,
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1797,
+   "place": "Litošice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1798,
+   "year_to": 1808,
+   "place": "Litošice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1821,
+   "year_to": 1823,
+   "place": "Litošice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1794,
+   "place": "Sovoluská Lhota",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1818,
+   "place": "Sovoluská Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1796,
+   "year_to": 1810,
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1792,
+   "place": "Krasnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1820,
+   "place": "Krasnice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl. Mezi oddíly jsou prázdné listy.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

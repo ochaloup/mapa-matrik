@@ -1,0 +1,185 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fc0f95b4-4df2-4f26-9653-bb6536ffef87",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fc0f95b4-4df2-4f26-9653-bb6536ffef87",
+ "signature": "1271",
+ "parish": "Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171
+ },
+ "records": {
+  "Z": "1816–1856"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1818,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1821,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1821,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1821,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1822,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1822,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1822,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1824,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1829,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1829,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1829,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1832,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1832,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1832,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1832,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1833,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1833,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1833,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1833,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1834,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1835,
+   "months": "II–IV",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Číslo strany (Pag.) = snímek − 5.",
+  "Zapsaní jsou i evangelíci, mají vlastní sloupec.",
+  "Horní a Dolní Sloupnice jsou zapsané společně. Archiv uvádí i Vlčkov (1827–1856).",
+  "Číslo strany = snímek − 5."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

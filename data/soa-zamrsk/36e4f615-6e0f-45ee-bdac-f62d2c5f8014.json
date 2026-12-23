@@ -1,0 +1,255 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "36e4f615-6e0f-45ee-bdac-f62d2c5f8014",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/36e4f615-6e0f-45ee-bdac-f62d2c5f8014",
+ "signature": "875",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Kostelec u Heřmanova Městce",
+  "Licomělice",
+  "Načešice",
+  "Slavkovice",
+  "Vlastějov",
+  "Vyžice"
+ ],
+ "place_codes": {
+  "Kostelec u Heřmanova Městce": 70262,
+  "Licomělice": 101036,
+  "Načešice": 101044,
+  "Slavkovice": 189022,
+  "Vyžice": 189031
+ },
+ "records": {
+  "O": "1812–1841"
+ },
+ "scans": 197,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "7–24",
+   "type": "O",
+   "years": "1814–1826",
+   "places": [
+    "Kostelec u Heřmanova Městce",
+    "Licomělice",
+    "Načešice",
+    "Slavkovice",
+    "Vlastějov",
+    "Vyžice"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1814,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1815,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1816,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1816,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1816,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1817,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1817,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1818,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1819,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1819,
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1820,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1820,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1820,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1821,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1821,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1821,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1822,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1822,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1823,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1823,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1824,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1824,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1825,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1825,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1825,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1825,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1826,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1826,
+   "months": "II–VII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha má samostatné oddíly podle skupin obcí. Přečtený úsek je oddíl „Filialkirche Kosteletz und Dörfer“: Kostelec a vsi kolem něj dohromady, podle času. Obec je u čísla domu.",
+  "Číslo folia vpravo nahoře je v tomto oddílu snímek − 2.",
+  "Přečteny jsou jen snímky 7–24."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

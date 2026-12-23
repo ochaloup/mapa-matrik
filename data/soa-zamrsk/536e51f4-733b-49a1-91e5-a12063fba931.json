@@ -1,0 +1,180 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "536e51f4-733b-49a1-91e5-a12063fba931",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/536e51f4-733b-49a1-91e5-a12063fba931",
+ "signature": "1224",
+ "parish": "České Heřmanice",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "České Heřmanice",
+  "Dolní Sloupnice",
+  "Horní Sloupnice",
+  "Džbánov",
+  "Borová"
+ ],
+ "place_codes": {
+  "České Heřmanice": 22560,
+  "Borová": 22551
+ },
+ "records": {
+  "iZ": "1745–1803"
+ },
+ "scans": 108,
+ "language": "latina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 8,
+   "type": "iZ",
+   "year": 1745,
+   "year_to": 1750,
+   "letters": "B",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iZ",
+   "year": 1776,
+   "year_to": 1785,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iZ",
+   "year": 1745,
+   "year_to": 1749,
+   "letters": "C, Č, Ch",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iZ",
+   "year": 1797,
+   "year_to": 1803,
+   "letters": "B",
+   "note": "vlevo, konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iZ",
+   "year": 1749,
+   "year_to": 1758,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iZ",
+   "year": 1758,
+   "year_to": 1768,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iZ",
+   "year": 1768,
+   "year_to": 1775,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iZ",
+   "year": 1775,
+   "year_to": 1783,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1794,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iZ",
+   "year": 1795,
+   "year_to": 1802,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iZ",
+   "year": 1745,
+   "year_to": 1748,
+   "letters": "D",
+   "note": "začátek písmene, vlevo konec C 1803",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iZ",
+   "year": 1760,
+   "year_to": 1771,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "iZ",
+   "year": 1772,
+   "year_to": 1781,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iZ",
+   "year": 1782,
+   "year_to": 1791,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iZ",
+   "year": 1771,
+   "year_to": 1785,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iZ",
+   "year": 1793,
+   "year_to": 1803,
+   "letters": "F",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "year": 1775,
+   "year_to": 1782,
+   "letters": "J",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík zemřelých podle písmen, uvnitř písmene po letech.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

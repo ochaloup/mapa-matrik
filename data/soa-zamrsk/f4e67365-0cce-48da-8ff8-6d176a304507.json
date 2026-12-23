@@ -1,0 +1,851 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f4e67365-0cce-48da-8ff8-6d176a304507",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f4e67365-0cce-48da-8ff8-6d176a304507",
+ "signature": "1687",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Sádek",
+  "Telecí",
+  "Borová",
+  "Kamenec",
+  "Oldřiš"
+ ],
+ "place_codes": {
+  "Sádek": 145840,
+  "Telecí": 165701,
+  "Borová": 7722,
+  "Oldřiš": 110094
+ },
+ "records": {
+  "iO": "1648–1828"
+ },
+ "scans": 156,
+ "language": "latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 3,
+   "type": "iO",
+   "year": 1651,
+   "year_to": 1715,
+   "letters": "A",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "iO",
+   "year": 1716,
+   "year_to": 1772,
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1773,
+   "year_to": 1828,
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1648,
+   "year_to": 1672,
+   "letters": "B",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1672,
+   "year_to": 1704,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1705,
+   "year_to": 1726,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1726,
+   "year_to": 1746,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1746,
+   "year_to": 1760,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iO",
+   "year": 1760,
+   "year_to": 1771,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1771,
+   "year_to": 1785,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iO",
+   "year": 1798,
+   "year_to": 1818,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "year": 1818,
+   "year_to": 1824,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "year": 1649,
+   "year_to": 1672,
+   "letters": "C",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1672,
+   "year_to": 1707,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "year": 1708,
+   "year_to": 1732,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "year": 1732,
+   "year_to": 1758,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1757,
+   "year_to": 1772,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iO",
+   "year": 1772,
+   "year_to": 1793,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iO",
+   "year": 1793,
+   "year_to": 1822,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "iO",
+   "year": 1822,
+   "year_to": 1827,
+   "letters": "C",
+   "note": "vlevo, konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1649,
+   "year_to": 1688,
+   "letters": "D",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1687,
+   "year_to": 1720,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1721,
+   "year_to": 1751,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iO",
+   "year": 1751,
+   "year_to": 1774,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1649,
+   "year_to": 1706,
+   "letters": "E",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1648,
+   "year_to": 1689,
+   "letters": "F",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1684,
+   "year_to": 1713,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iO",
+   "year": 1713,
+   "year_to": 1738,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iO",
+   "year": 1739,
+   "year_to": 1762,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iO",
+   "year": 1762,
+   "year_to": 1777,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "iO",
+   "year": 1777,
+   "year_to": 1793,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "year": 1794,
+   "year_to": 1828,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iO",
+   "year": 1652,
+   "year_to": 1684,
+   "letters": "G",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iO",
+   "year": 1685,
+   "year_to": 1726,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "iO",
+   "year": 1726,
+   "year_to": 1756,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "iO",
+   "year": 1757,
+   "year_to": 1782,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iO",
+   "year": 1814,
+   "year_to": 1823,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "iO",
+   "year": 1648,
+   "year_to": 1667,
+   "letters": "H",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iO",
+   "year": 1668,
+   "year_to": 1695,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iO",
+   "year": 1695,
+   "year_to": 1714,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iO",
+   "year": 1714,
+   "year_to": 1732,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iO",
+   "year": 1748,
+   "year_to": 1762,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "iO",
+   "year": 1797,
+   "year_to": 1822,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iO",
+   "year": 1699,
+   "year_to": 1739,
+   "letters": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "iO",
+   "year": 1739,
+   "year_to": 1779,
+   "letters": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1779,
+   "year_to": 1821,
+   "letters": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iO",
+   "year": 1651,
+   "year_to": 1662,
+   "letters": "K",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "iO",
+   "year": 1683,
+   "year_to": 1695,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "iO",
+   "year": 1708,
+   "year_to": 1721,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iO",
+   "year": 1721,
+   "year_to": 1730,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iO",
+   "year": 1750,
+   "year_to": 1760,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "iO",
+   "year": 1780,
+   "year_to": 1786,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "iO",
+   "year": 1797,
+   "year_to": 1812,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "iO",
+   "year": 1726,
+   "year_to": 1749,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "iO",
+   "year": 1649,
+   "year_to": 1669,
+   "letters": "M",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "iO",
+   "year": 1669,
+   "year_to": 1700,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "iO",
+   "year": 1700,
+   "year_to": 1721,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "iO",
+   "year": 1721,
+   "year_to": 1737,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "iO",
+   "year": 1737,
+   "year_to": 1776,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "iO",
+   "year": 1777,
+   "year_to": 1785,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1803,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "iO",
+   "year": 1809,
+   "year_to": 1822,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "iO",
+   "year": 1744,
+   "year_to": 1751,
+   "letters": "M",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "iO",
+   "year": 1678,
+   "year_to": 1713,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "iO",
+   "year": 1802,
+   "year_to": 1818,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "iO",
+   "year": 1713,
+   "year_to": 1729,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "iO",
+   "year": 1755,
+   "year_to": 1767,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "iO",
+   "year": 1767,
+   "year_to": 1778,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "iO",
+   "year": 1778,
+   "year_to": 1792,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "iO",
+   "year": 1793,
+   "year_to": 1818,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "iO",
+   "year": 1652,
+   "year_to": 1686,
+   "letters": "R",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "iO",
+   "year": 1687,
+   "year_to": 1730,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "iO",
+   "year": 1731,
+   "year_to": 1761,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "iO",
+   "year": 1762,
+   "year_to": 1782,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "iO",
+   "year": 1662,
+   "year_to": 1682,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "iO",
+   "year": 1696,
+   "year_to": 1708,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "iO",
+   "year": 1708,
+   "year_to": 1720,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "iO",
+   "year": 1720,
+   "year_to": 1729,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "iO",
+   "year": 1729,
+   "year_to": 1739,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "iO",
+   "year": 1739,
+   "year_to": 1753,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "iO",
+   "year": 1763,
+   "year_to": 1770,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "iO",
+   "year": 1776,
+   "year_to": 1783,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1791,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1806,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "iO",
+   "year": 1823,
+   "year_to": 1827,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "iO",
+   "year": 1680,
+   "year_to": 1714,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "iO",
+   "year": 1714,
+   "year_to": 1736,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "iO",
+   "year": 1737,
+   "year_to": 1757,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "iO",
+   "year": 1757,
+   "year_to": 1772,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "iO",
+   "year": 1772,
+   "year_to": 1784,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1809,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "iO",
+   "year": 1810,
+   "year_to": 1828,
+   "letters": "T",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "iO",
+   "year": 1649,
+   "year_to": 1667,
+   "letters": "V, W",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "iO",
+   "year": 1668,
+   "year_to": 1698,
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "iO",
+   "year": 1699,
+   "year_to": 1724,
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "iO",
+   "year": 1724,
+   "year_to": 1746,
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "iO",
+   "year": 1746,
+   "year_to": 1767,
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "iO",
+   "year": 1767,
+   "year_to": 1782,
+   "letters": "V–W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "iO",
+   "year": 1679,
+   "year_to": 1772,
+   "letters": "Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Úzký sešit s celou řadou devíti rejstříků, které sestavil poličský děkan Karel Hron. Jejich seznam je na snímku 3.",
+  "Jména jsou řazená podle prvního písmene příjmení a pod písmenem podle data. Rejstřík je podle ženichů.",
+  "U ženicha i nevěsty je pod jménem zkratka obce.",
+  "Svatby z let 1744–1751 u písmene M jsou až za koncem písmene, na snímku 92."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

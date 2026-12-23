@@ -1,0 +1,263 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "30a4cd92-4558-412a-8265-69b3dbc65605",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/30a4cd92-4558-412a-8265-69b3dbc65605",
+ "signature": "1607",
+ "parish": "Bystré",
+ "district": "Svitavy",
+ "places": [
+  "Bystré",
+  "Hamry",
+  "Hartmanice",
+  "Nedvězí",
+  "Nedvězíčko",
+  "Trpín",
+  "Jedlová",
+  "Korouhev",
+  "Sedliště",
+  "Trhonice"
+ ],
+ "place_codes": {
+  "Bystré": 16667,
+  "Hamry": 37095,
+  "Hartmanice": 37443,
+  "Nedvězí": 102334,
+  "Trpín": 168742,
+  "Jedlová": 58084,
+  "Korouhev": 69558,
+  "Sedliště": 146943
+ },
+ "records": {
+  "O": "1744–1784"
+ },
+ "scans": 46,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1748,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1749,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1755,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1756,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1757,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1758,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1758,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1759,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1760,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1760,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1761,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1762,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1763,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1763,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1764,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1764,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1765,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1766,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1767,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1767,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1768,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1768,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1769,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1769,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1770,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1770,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1771,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1771,
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1772,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1777,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1778,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Ves je napsaná na okraji, na konci roku je součet sňatků po vsích.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

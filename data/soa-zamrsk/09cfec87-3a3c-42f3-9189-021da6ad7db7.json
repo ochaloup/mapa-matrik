@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "09cfec87-3a3c-42f3-9189-021da6ad7db7",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/09cfec87-3a3c-42f3-9189-021da6ad7db7",
+ "signature": "8434",
+ "parish": "Lipoltice",
+ "district": "Pardubice",
+ "places": [
+  "Lipoltice",
+  "Brloh",
+  "Sovoluská Lhota"
+ ],
+ "place_codes": {
+  "Lipoltice": 84336,
+  "Brloh": 9881,
+  "Sovoluská Lhota": 84352
+ },
+ "records": {
+  "iZ": "1843–1899"
+ },
+ "scans": 50,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1879,
+   "year_to": 1899,
+   "letters": "N",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iZ",
+   "year": 1843,
+   "year_to": 1850,
+   "letters": "P",
+   "note": "začátek písmene, vlevo celé O 1845–1899",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iZ",
+   "year": 1850,
+   "year_to": 1866,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "iZ",
+   "year": 1866,
+   "year_to": 1885,
+   "letters": "P",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík zemřelých podle písmen, uvnitř písmene po letech. U jména je ves a strana matriky.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

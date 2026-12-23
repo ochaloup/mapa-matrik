@@ -1,0 +1,173 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "671d4544-6730-45ae-80e6-9b751e2c3c96",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/671d4544-6730-45ae-80e6-9b751e2c3c96",
+ "signature": "1541",
+ "parish": "Rosice",
+ "district": "Pardubice",
+ "places": [
+  "Rybitví",
+  "Blatníkovská Lhotka",
+  "Blatník"
+ ],
+ "place_codes": {
+  "Rybitví": 143855
+ },
+ "records": {
+  "N": "1807–1848"
+ },
+ "scans": 109,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1829,
+   "months": "II–IV",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1829,
+   "months": "IX",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1830,
+   "months": "I–VII",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1830,
+   "months": "XI",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1830,
+   "months": "XII",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1831,
+   "months": "V",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1832,
+   "months": "III",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1832,
+   "months": "IV–IX",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1833,
+   "months": "I–III",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1833,
+   "months": "III",
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1834,
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1834,
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1835,
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1835,
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1836,
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1837,
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1838,
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1839,
+   "place": "Blatníkovská Lhotka",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl. V knize je Blatníkovská Lhotka psaná jen Lhotka.",
+  "Číslo strany vpravo = snímek − 3 (sn. 77–88).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

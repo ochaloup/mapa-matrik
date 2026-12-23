@@ -1,0 +1,269 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c8ccea51-5e7c-4fa3-95dd-638808d55c8c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c8ccea51-5e7c-4fa3-95dd-638808d55c8c",
+ "signature": "1538",
+ "parish": "Pardubice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice"
+ ],
+ "place_codes": {},
+ "records": {
+  "iO": "1642–1784"
+ },
+ "scans": 97,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1642,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1642,
+   "year_to": 1736,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1671,
+   "year_to": 1758,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "year": 1758,
+   "year_to": 1784,
+   "letters": "D",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "year": 1650,
+   "year_to": 1734,
+   "letters": "F",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "year": 1683,
+   "year_to": 1784,
+   "letters": "F",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1643,
+   "year_to": 1782,
+   "letters": "G",
+   "note": "vpravo, celé písmeno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iO",
+   "year": 1665,
+   "year_to": 1702,
+   "letters": "H",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1642,
+   "year_to": 1736,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1673,
+   "year_to": 1742,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1742,
+   "year_to": 1756,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1771,
+   "year_to": 1784,
+   "letters": "H",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1759,
+   "year_to": 1784,
+   "letters": "CH",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iO",
+   "year": 1668,
+   "year_to": 1721,
+   "letters": "N",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "iO",
+   "year": 1689,
+   "year_to": 1758,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iO",
+   "year": 1758,
+   "year_to": 1784,
+   "letters": "N",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "iO",
+   "year": 1642,
+   "year_to": 1776,
+   "letters": "O",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1667,
+   "year_to": 1715,
+   "letters": "P",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "iO",
+   "year": 1642,
+   "year_to": 1736,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "iO",
+   "year": 1697,
+   "year_to": 1749,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "iO",
+   "year": 1763,
+   "year_to": 1780,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iO",
+   "year": 1675,
+   "year_to": 1725,
+   "letters": "R",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iO",
+   "year": 1670,
+   "year_to": 1759,
+   "letters": "Ř",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "iO",
+   "year": 1685,
+   "year_to": 1758,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "iO",
+   "year": 1758,
+   "year_to": 1782,
+   "letters": "Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "iO",
+   "year": 1782,
+   "year_to": 1784,
+   "letters": "Š",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "iO",
+   "year": 1666,
+   "year_to": 1722,
+   "letters": "T",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "iO",
+   "year": 1679,
+   "year_to": 1752,
+   "letters": "V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík sňatků vypsaný ve 20. století z několika starších knih. V písmenu jsou zápisy po knihách, proto se roky v písmenu vracejí.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

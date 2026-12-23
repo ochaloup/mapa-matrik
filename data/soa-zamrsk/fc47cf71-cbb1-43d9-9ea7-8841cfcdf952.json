@@ -19,6 +19,27 @@
    "by": "lukinslezak"
   },
   {
+   "scan": 72,
+   "type": "N",
+   "year": 1742,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1748,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1749,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
    "scan": 180,
    "type": "N",
    "year": 1752,
@@ -37,6 +58,21 @@
   {
    "by": "lukinslezak",
    "date": "2026-12-21"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Ústí nad Orlicí",
+ "language": "latina",
+ "order": "chronological",
+ "places": [
+  "Ústí nad Orlicí"
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Zapsané jsou společně všechny vsi farnosti.",
+  "Číslo listu tužkou dole = snímek − 3."
  ]
 }

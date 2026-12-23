@@ -4,22 +4,258 @@
  "portal": "aron",
  "portal_id": "a33ebda0-efe3-4644-ba5c-c09cdc7bb1cb",
  "url": "https://aron.vychodoceskearchivy.cz/apu/a33ebda0-efe3-4644-ba5c-c09cdc7bb1cb",
- "signature": "Sbírka matrik Východočeského kraje",
- "parish": "Sbírka matrik Východočeského kraje",
- "records": {},
+ "signature": "1536",
+ "parish": "Pardubice",
+ "records": {
+  "iO": "1784–1836",
+  "iN": "1784–1836",
+  "iZ": "1784–1836"
+ },
  "points": [
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1828,
+   "year_to": 1836,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1785,
+   "year_to": 1822,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1822,
+   "year_to": 1836,
+   "letters": "D",
+   "by": "ochaloup"
+  },
   {
    "scan": 25,
    "type": "iO",
    "letters": "L–N",
    "by": "schranka"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1785,
+   "year_to": 1826,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1832,
+   "year_to": 1836,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1793,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1821,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iN",
+   "year": 1804,
+   "year_to": 1836,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "iN",
+   "year": 1798,
+   "year_to": 1804,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "iN",
+   "year": 1813,
+   "year_to": 1816,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "iN",
+   "year": 1826,
+   "year_to": 1828,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1800,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "iN",
+   "year": 1822,
+   "year_to": 1830,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "iN",
+   "year": 1831,
+   "year_to": 1836,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1794,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "iN",
+   "year": 1794,
+   "year_to": 1812,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "iN",
+   "year": 1812,
+   "year_to": 1827,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "iN",
+   "year": 1793,
+   "year_to": 1806,
+   "letters": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1796,
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "iN",
+   "year": 1831,
+   "year_to": 1836,
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1821,
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "iZ",
+   "year": 1804,
+   "year_to": 1836,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1798,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "iZ",
+   "year": 1799,
+   "year_to": 1823,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1836,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "iZ",
+   "year": 1817,
+   "year_to": 1836,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "iZ",
+   "year": 1813,
+   "year_to": 1836,
+   "letters": "T",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
- "scans": 212
+ "scans": 212,
+ "district": "Pardubice",
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "places": [
+  "Bílé Předměstí",
+  "Černá za Bory",
+  "Drozdice"
+ ],
+ "notes": [
+  "Pořadí oddílů: sňatky, křty, úmrtí. V každém oddílu je abeceda zvlášť, nové písmeno začíná na pravé straně.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ]
 }

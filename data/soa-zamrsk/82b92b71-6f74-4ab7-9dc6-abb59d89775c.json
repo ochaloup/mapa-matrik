@@ -1,0 +1,121 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "82b92b71-6f74-4ab7-9dc6-abb59d89775c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/82b92b71-6f74-4ab7-9dc6-abb59d89775c",
+ "signature": "3188",
+ "parish": "Lanškroun",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Lanškroun"
+ ],
+ "place_codes": {},
+ "records": {
+  "iN": "1784–1900"
+ },
+ "scans": 248,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 170,
+   "type": "iN",
+   "year": 1889,
+   "year_to": 1894,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1790,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "iN",
+   "year": 1790,
+   "year_to": 1795,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "iN",
+   "year": 1795,
+   "year_to": 1800,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "iN",
+   "year": 1849,
+   "year_to": 1850,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 216,
+   "type": "iN",
+   "year": 1877,
+   "year_to": 1881,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 217,
+   "type": "iN",
+   "year": 1881,
+   "year_to": 1885,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 218,
+   "type": "iN",
+   "year": 1885,
+   "year_to": 1888,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 219,
+   "type": "iN",
+   "year": 1888,
+   "year_to": 1891,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "iN",
+   "year": 1891,
+   "year_to": 1895,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 228,
+   "type": "iN",
+   "year": 1851,
+   "year_to": 1900,
+   "letters": "U, Ú",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů podle písmen, uvnitř písmene po letech. Listy jsou dole potrhané.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5f46a44e-74a5-4294-b6aa-289637660a07",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5f46a44e-74a5-4294-b6aa-289637660a07",
+ "signature": "1592",
+ "parish": "Borová",
+ "district": "Svitavy",
+ "places": [
+  "Borová",
+  "Oldřiš"
+ ],
+ "place_codes": {
+  "Borová": 7722,
+  "Oldřiš": 110094
+ },
+ "records": {
+  "O": "1787–1833"
+ },
+ "scans": 238,
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1787,
+   "months": "XI",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1788,
+   "months": "I–XI",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1789,
+   "months": "VII–IX",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1796,
+   "months": "XI",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1797,
+   "months": "II–VIII",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1801,
+   "months": "XI",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1802,
+   "months": "II",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1803,
+   "months": "IX–XI",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1804,
+   "months": "II",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1810,
+   "months": "II–XI",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1811,
+   "months": "V–XI",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1819,
+   "months": "II–IX",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1822,
+   "months": "IV–XI",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1825,
+   "months": "I–II",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1789,
+   "months": "II–XI",
+   "place": "Oldřiš",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1790,
+   "months": "II",
+   "place": "Oldřiš",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl. V knize jsou i další vsi, jejich oddíly jsme neviděli.",
+  "Číslo listu vpravo = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

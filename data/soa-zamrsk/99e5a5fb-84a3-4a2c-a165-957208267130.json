@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "99e5a5fb-84a3-4a2c-a165-957208267130",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/99e5a5fb-84a3-4a2c-a165-957208267130",
+ "signature": "3184",
+ "parish": "Lanškroun",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Lanškroun"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1888–1894"
+ },
+ "scans": 266,
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1890,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1891,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1891,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1891,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1891,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1891,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1891,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1891,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1891,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1891,
+   "months": "XII",
+   "note": "konec roku",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo strany = snímek − 5.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

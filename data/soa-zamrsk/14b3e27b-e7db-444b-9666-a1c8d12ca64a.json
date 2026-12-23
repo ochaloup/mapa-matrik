@@ -1,0 +1,373 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "14b3e27b-e7db-444b-9666-a1c8d12ca64a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/14b3e27b-e7db-444b-9666-a1c8d12ca64a",
+ "signature": "1930",
+ "parish": "Brandýs nad Orlicí",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Hrádek",
+  "Jehnědí",
+  "Kosořín",
+  "Oucmanice",
+  "Sudislav nad Orlicí",
+  "Svatý Jiří",
+  "Zálší",
+  "Vračovice"
+ ],
+ "place_codes": {
+  "Hrádek": 58181,
+  "Jehnědí": 58190,
+  "Kosořín": 190730,
+  "Oucmanice": 117056,
+  "Sudislav nad Orlicí": 158763,
+  "Svatý Jiří": 107603,
+  "Zálší": 190748,
+  "Vračovice": 185213
+ },
+ "records": {
+  "N": "1703–1761",
+  "O": "1703–1761",
+  "Z": "1703–1761"
+ },
+ "scans": 437,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1734,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1734,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1735,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1735,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1735,
+   "months": "IV–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1735,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1735,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1735,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1736,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1736,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1736,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1736,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1737,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1737,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1737,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1738,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1738,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1738,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1738,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1738,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1739,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1739,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1739,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1739,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1739,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1740,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1740,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1740,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1740,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1741,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1741,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1741,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1741,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1742,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1742,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1742,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1742,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1743,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1743,
+   "months": "IV–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1734,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1735,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1735,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1736,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 231,
+   "type": "O",
+   "year": 1736,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 231,
+   "type": "O",
+   "year": 1737,
+   "months": "II–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Filiální obvody Svatý Jiří a Vračovice. Ves je napsaná na okraji.",
+  "Číslo folia tužkou = snímek − 3. V křtech je strana vpravo = 2 × snímek − 9.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

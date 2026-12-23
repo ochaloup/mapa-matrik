@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c1a405ee-38ea-4d32-938a-4934958619a4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c1a405ee-38ea-4d32-938a-4934958619a4",
+ "signature": "856",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Heřmanův Městec",
+  "Klešice",
+  "Kostelec u Heřmanova Městce",
+  "Rozhovice",
+  "Úherčice",
+  "Vyžice",
+  "Morašice"
+ ],
+ "place_codes": {
+  "Heřmanův Městec": 38733,
+  "Klešice": 66168,
+  "Kostelec u Heřmanova Městce": 70262,
+  "Rozhovice": 142247,
+  "Úherčice": 172791,
+  "Vyžice": 189031,
+  "Morašice": 98361
+ },
+ "records": {
+  "N": "1710–1726",
+  "O": "1710–1726",
+  "Z": "1710–1726"
+ },
+ "scans": 379,
+ "language": "čeština, latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1719,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1720,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "O",
+   "year": 1711,
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 224,
+   "type": "O",
+   "year": 1714,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1714,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1715,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 259,
+   "type": "O",
+   "year": 1721,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1721,
+   "months": "V–VII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty a sňatky mají vlastní oddíly, uvnitř jdou všechny vsi podle data.",
+  "Číslo folia = snímek − 7.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0533ab83-5811-4d76-81c6-f6d57379d159",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0533ab83-5811-4d76-81c6-f6d57379d159",
+ "signature": "122-1",
+ "parish": "Osice",
+ "district": "Hradec Králové",
+ "places": [
+  "Osice",
+  "Osičky",
+  "Rohoznice",
+  "Křičeň",
+  "Sedlice",
+  "Krásnice",
+  "Polizy",
+  "Trávník",
+  "Ždánice",
+  "Dolany",
+  "Podůlšany",
+  "Libišany",
+  "Steblová",
+  "Srch"
+ ],
+ "place_codes": {
+  "Osice": 113051,
+  "Osičky": 113093,
+  "Sedlice": 146927,
+  "Krásnice": 146919,
+  "Polizy": 125474,
+  "Trávník": 113069
+ },
+ "records": {
+  "N": "1653–1739",
+  "O": "1686–1739",
+  "Z": "1685–1739",
+  "iN": "1688–1740",
+  "iO": "1686–1740",
+  "iZ": "1685–1739"
+ },
+ "scans": 701,
+ "language": "čeština, latina, němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1661,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1662,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1663,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 400,
+   "type": "O",
+   "year": 1702,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 400,
+   "type": "O",
+   "year": 1703,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 455,
+   "type": "O",
+   "year": 1730,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 480,
+   "type": "title",
+   "year": 1688,
+   "note": "titul rejstříku křtů 1688–1740 se seznamem vsí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 480,
+   "type": "iN",
+   "year": 1688,
+   "year_to": 1695,
+   "place": "Osice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 481,
+   "type": "iN",
+   "year": 1695,
+   "year_to": 1714,
+   "place": "Osice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 483,
+   "type": "iN",
+   "year": 1727,
+   "year_to": 1739,
+   "place": "Osice",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 484,
+   "type": "iN",
+   "year": 1688,
+   "year_to": 1712,
+   "place": "Osičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 486,
+   "type": "iN",
+   "year": 1734,
+   "year_to": 1739,
+   "place": "Osičky",
+   "note": "vlevo, konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 486,
+   "type": "iN",
+   "year": 1688,
+   "year_to": 1705,
+   "place": "Rohoznice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 487,
+   "type": "iN",
+   "year": 1705,
+   "year_to": 1731,
+   "place": "Rohoznice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 490,
+   "type": "iN",
+   "year": 1731,
+   "year_to": 1739,
+   "place": "Křičeň",
+   "note": "vlevo, konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 490,
+   "type": "iN",
+   "year": 1688,
+   "year_to": 1703,
+   "place": "Sedlice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 497,
+   "type": "iN",
+   "year": 1688,
+   "year_to": 1707,
+   "place": "Dolany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 498,
+   "type": "iN",
+   "year": 1707,
+   "year_to": 1721,
+   "place": "Dolany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 500,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1739,
+   "place": "Dolany",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 508,
+   "type": "iN",
+   "year": 1688,
+   "year_to": 1739,
+   "place": "Srch",
+   "note": "celá ves",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 509,
+   "type": "title",
+   "year": 1686,
+   "note": "titul rejstříku sňatků 1686–1740 se seznamem vsí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 509,
+   "type": "iO",
+   "year": 1686,
+   "year_to": 1703,
+   "place": "Osice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 510,
+   "type": "iO",
+   "year": 1703,
+   "year_to": 1739,
+   "place": "Osice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 511,
+   "type": "iO",
+   "year": 1686,
+   "year_to": 1739,
+   "place": "Osičky",
+   "note": "celá ves",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 512,
+   "type": "iO",
+   "year": 1686,
+   "year_to": 1739,
+   "place": "Rohoznice",
+   "note": "vlevo, celá ves",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 512,
+   "type": "iO",
+   "year": 1686,
+   "year_to": 1739,
+   "place": "Křičeň",
+   "note": "vpravo, celá ves",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 514,
+   "type": "iO",
+   "year": 1686,
+   "year_to": 1739,
+   "place": "Ždánice",
+   "note": "celá ves",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 516,
+   "type": "iO",
+   "year": 1686,
+   "year_to": 1739,
+   "place": "Podůlšany",
+   "note": "vlevo, celá ves",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 516,
+   "type": "iO",
+   "year": 1686,
+   "year_to": 1739,
+   "place": "Libišany",
+   "note": "vpravo, celá ves",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 560,
+   "type": "Z",
+   "year": 1705,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 560,
+   "type": "Z",
+   "year": 1706,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 640,
+   "type": "Z",
+   "year": 1731,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 640,
+   "type": "Z",
+   "year": 1732,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 660,
+   "type": "Z",
+   "year": 1736,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 660,
+   "type": "Z",
+   "year": 1737,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 675,
+   "type": "iZ",
+   "year": 1685,
+   "year_to": 1705,
+   "place": "Osice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 676,
+   "type": "iZ",
+   "year": 1705,
+   "year_to": 1734,
+   "place": "Osice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 690,
+   "type": "iZ",
+   "year": 1706,
+   "year_to": 1726,
+   "place": "Dolany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 696,
+   "type": "iZ",
+   "year": 1737,
+   "year_to": 1739,
+   "place": "Podůlšany",
+   "note": "vlevo, konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 696,
+   "type": "iZ",
+   "year": 1685,
+   "year_to": 1711,
+   "place": "Libišany",
+   "note": "vpravo",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstříky jsou po vsích, uvnitř vsi po letech, ne podle abecedy. Uvádějí folio.",
+  "Rejstřík sňatků uvádí jen ženicha s jeho bydlištěm.",
+  "Rejstřík úmrtí vsi Polizy (sn. 680) je nevyplněný.",
+  "Na sn. 672 je soupis desátků osické fary po vsích.",
+  "Roky na sn. 487–490 a 675–676 na sebe navazují, hranice může být o rok jinde.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

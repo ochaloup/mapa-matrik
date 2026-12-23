@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "28d11488-aa44-4de2-8ef3-34fa78be94f9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/28d11488-aa44-4de2-8ef3-34fa78be94f9",
+ "signature": "R 8-6",
+ "parish": "evangelická fara Horní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Vlčkov",
+  "Končiny"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Vlčkov": 183831
+ },
+ "records": {
+  "O": "1843–1853",
+  "iO": "1843–1853"
+ },
+ "scans": 58,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1849,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1850,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1853,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo strany = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

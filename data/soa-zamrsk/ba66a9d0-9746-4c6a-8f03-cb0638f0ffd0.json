@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ba66a9d0-9746-4c6a-8f03-cb0638f0ffd0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ba66a9d0-9746-4c6a-8f03-cb0638f0ffd0",
+ "signature": "7826",
+ "parish": "civilní matrika, okresy Pardubice a Holice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice",
+  "Holice"
+ ],
+ "place_codes": {
+  "Holice": 410471
+ },
+ "records": {
+  "Z": "1894–1926"
+ },
+ "scans": 80,
+ "language": "čeština, němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1924,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1924,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1926,
+   "months": "V–VI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Civilní matrika zemřelých bez vyznání pro celé soudní okresy.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

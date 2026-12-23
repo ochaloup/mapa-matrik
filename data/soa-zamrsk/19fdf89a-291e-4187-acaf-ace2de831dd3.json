@@ -1,0 +1,253 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "19fdf89a-291e-4187-acaf-ace2de831dd3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/19fdf89a-291e-4187-acaf-ace2de831dd3",
+ "signature": "3129",
+ "parish": "Horní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Vlčkov"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Vlčkov": 183831
+ },
+ "records": {
+  "iZ": "1711–1891"
+ },
+ "scans": 158,
+ "language": "latina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 10,
+   "type": "iZ",
+   "year": 1803,
+   "year_to": 1822,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iZ",
+   "year": 1843,
+   "year_to": 1864,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iZ",
+   "year": 1864,
+   "year_to": 1886,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iZ",
+   "year": 1712,
+   "year_to": 1734,
+   "letters": "C, Č, Ch",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iZ",
+   "year": 1735,
+   "year_to": 1772,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iZ",
+   "year": 1772,
+   "year_to": 1799,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iZ",
+   "year": 1799,
+   "year_to": 1817,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iZ",
+   "year": 1817,
+   "year_to": 1838,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iZ",
+   "year": 1838,
+   "year_to": 1860,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1837,
+   "year_to": 1847,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iZ",
+   "year": 1712,
+   "year_to": 1752,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "year": 1712,
+   "year_to": 1749,
+   "letters": "G",
+   "note": "i jména na J psaná s G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iZ",
+   "year": 1802,
+   "year_to": 1818,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1885,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "iZ",
+   "year": 1885,
+   "year_to": 1891,
+   "letters": "H",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iZ",
+   "year": 1717,
+   "year_to": 1772,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "iZ",
+   "year": 1827,
+   "year_to": 1858,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "iZ",
+   "year": 1831,
+   "year_to": 1843,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iZ",
+   "year": 1844,
+   "year_to": 1854,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "iZ",
+   "year": 1854,
+   "year_to": 1866,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iZ",
+   "year": 1881,
+   "year_to": 1891,
+   "letters": "K",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "iZ",
+   "year": 1712,
+   "year_to": 1731,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "iZ",
+   "year": 1732,
+   "year_to": 1768,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "iZ",
+   "year": 1814,
+   "year_to": 1846,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "iZ",
+   "year": 1846,
+   "year_to": 1890,
+   "letters": "L",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "iZ",
+   "year": 1712,
+   "year_to": 1721,
+   "letters": "M",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík úmrtí podle písmen, uvnitř písmene po letech. U jména je ves, datum a věk.",
+  "Číslo folia tužkou = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

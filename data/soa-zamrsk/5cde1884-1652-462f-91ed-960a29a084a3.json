@@ -1,0 +1,207 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5cde1884-1652-462f-91ed-960a29a084a3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5cde1884-1652-462f-91ed-960a29a084a3",
+ "signature": "858",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Heřmanův Městec",
+  "Klešice",
+  "Kostelec u Heřmanova Městce",
+  "Licomělice",
+  "Načešice",
+  "Rozhovice",
+  "Úherčice",
+  "Vyžice",
+  "Morašice",
+  "Stolany",
+  "Vápenný Podol",
+  "Prachovice"
+ ],
+ "place_codes": {
+  "Heřmanův Městec": 38733,
+  "Klešice": 66168,
+  "Kostelec u Heřmanova Městce": 70262,
+  "Licomělice": 101036,
+  "Načešice": 101044,
+  "Rozhovice": 142247,
+  "Úherčice": 172791,
+  "Vyžice": 189031,
+  "Morašice": 98361,
+  "Stolany": 151971,
+  "Vápenný Podol": 176940,
+  "Prachovice": 132802
+ },
+ "records": {
+  "N": "1760–1771",
+  "O": "1760–1770",
+  "Z": "1760–1770"
+ },
+ "scans": 195,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1760,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1760,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1760,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1760,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1760,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1760,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1761,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1761,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1761,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1761,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1762,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1762,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1763,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1763,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1767,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1770,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1771,
+   "months": "I",
+   "note": "konec křtů",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1760,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1761,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1761,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1762,
+   "months": "III–VI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty, sňatky a úmrtí mají vlastní oddíly. V křtech je folio = snímek − 3.",
+  "Podle archivu jsou na fol. 91–95 nemanželské děti z let 1760–1770.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

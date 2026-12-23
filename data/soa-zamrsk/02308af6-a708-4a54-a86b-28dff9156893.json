@@ -1,0 +1,200 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "02308af6-a708-4a54-a86b-28dff9156893",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/02308af6-a708-4a54-a86b-28dff9156893",
+ "signature": "1153",
+ "parish": "Lanškroun",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Lanškroun"
+ ],
+ "place_codes": {},
+ "records": {
+  "O": "1801–1838"
+ },
+ "scans": 248,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1821,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1821,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1821,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1821,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1821,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1821,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1821,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1822,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1822,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1822,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1822,
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1822,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1822,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1822,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1822,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1822,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1822,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1823,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1823,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1823,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1823,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1823,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1826,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1828,
+   "months": "XI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Číslo strany = snímek − 4."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

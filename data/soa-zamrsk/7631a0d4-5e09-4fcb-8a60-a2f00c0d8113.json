@@ -1,0 +1,492 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7631a0d4-5e09-4fcb-8a60-a2f00c0d8113",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7631a0d4-5e09-4fcb-8a60-a2f00c0d8113",
+ "signature": "1683",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Jelínek",
+  "Sádek",
+  "Kamenec u Poličky",
+  "Oldřiš",
+  "Borová",
+  "Telecí",
+  "Makov",
+  "Březiny"
+ ],
+ "place_codes": {
+  "Jelínek": 320862,
+  "Sádek": 145840,
+  "Kamenec u Poličky": 62413,
+  "Oldřiš": 110094,
+  "Borová": 7722,
+  "Telecí": 165701,
+  "Makov": 90000,
+  "Březiny": 14231
+ },
+ "records": {
+  "iN": "1740–1770"
+ },
+ "scans": 101,
+ "language": "latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "title",
+   "year": 1740,
+   "note": "vlevo seznam devíti poličských rejstříků a pořadí vsí v tomto svazku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Polička",
+   "letters": "A, B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Polička",
+   "letters": "B, C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Polička",
+   "letters": "C, D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Polička",
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Polička",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Polička",
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Polička",
+   "letters": "P, R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Polička",
+   "letters": "S, T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Polička",
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Jelínek",
+   "letters": "A, C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Jelínek",
+   "letters": "N, P, S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Sádek",
+   "letters": "A, B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Sádek",
+   "letters": "B, C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Sádek",
+   "letters": "D, E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Sádek",
+   "letters": "F, G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Sádek",
+   "letters": "H–K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Sádek",
+   "letters": "P, R, S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Sádek",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Sádek",
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Sádek",
+   "letters": "W, Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Kamenec u Poličky",
+   "letters": "A, B, C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Kamenec u Poličky",
+   "letters": "C, D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Kamenec u Poličky",
+   "letters": "E, F, G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Kamenec u Poličky",
+   "letters": "G–L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Kamenec u Poličky",
+   "letters": "L, N, P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Kamenec u Poličky",
+   "letters": "P, S, T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Oldřiš",
+   "letters": "A, B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Oldřiš",
+   "letters": "B–F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Oldřiš",
+   "letters": "G, H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Oldřiš",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Oldřiš",
+   "letters": "L, M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Oldřiš",
+   "letters": "N, P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Oldřiš",
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Borová",
+   "letters": "C–H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Borová",
+   "letters": "H, I, K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Borová",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Borová",
+   "letters": "L, M, N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Borová",
+   "letters": "N, P, R, S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Borová",
+   "letters": "S, T, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Telecí",
+   "letters": "F, G, H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Telecí",
+   "letters": "I, K, L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Telecí",
+   "letters": "M, N, P, R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Telecí",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Telecí",
+   "letters": "T, W, Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Telecí",
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Březiny",
+   "letters": "T, W, Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Makov",
+   "letters": "B, C, D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1770,
+   "place": "Makov",
+   "letters": "D–S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík jen chlapců (píše to úvod na sn. 4). Podle něj je dalších osm sešitů pro jiné křty, sňatky a úmrtí.",
+  "Řazen po vsích, uvnitř podle písmen a v písmeni po letech. Rozsah let u bodů je rozsah celého svazku.",
+  "Nemanželské děti (Illegitimi) jsou na konci každého písmene.",
+  "Další vsi: Čerkytle sn. 70, Betlém a Blatina sn. 72, Landráty sn. 80, Rybná sn. 85, Kobylí, Světy a Damašek sn. 90.",
+  "Na sn. 54 vlevo je počet dětí podle vsí a písmen.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

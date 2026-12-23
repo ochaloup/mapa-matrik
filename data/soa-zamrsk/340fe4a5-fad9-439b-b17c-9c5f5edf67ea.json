@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "340fe4a5-fad9-439b-b17c-9c5f5edf67ea",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/340fe4a5-fad9-439b-b17c-9c5f5edf67ea",
+ "signature": "1862",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Valy"
+ ],
+ "place_codes": {
+  "Valy": 176761
+ },
+ "records": {
+  "N": "1785–1786",
+  "O": "1786–1788",
+  "Z": "1785–1786"
+ },
+ "scans": 6,
+ "language": "němčina",
+ "order": "chronological",
+ "sections": [
+  {
+   "scans": "3–4",
+   "type": "N",
+   "years": "1785–1786"
+  },
+  {
+   "scans": "5",
+   "type": "O",
+   "years": "1786–1788"
+  },
+  {
+   "scans": "6",
+   "type": "Z",
+   "years": "1785–1786"
+  }
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1786,
+   "months": "IV–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1786,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1788,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1785,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1786,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "V knize samé není napsáno, které obce se týká. Valy uvádí archiv.",
+  "Oddaní 1788: jediný dodatečný zápis z ledna."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

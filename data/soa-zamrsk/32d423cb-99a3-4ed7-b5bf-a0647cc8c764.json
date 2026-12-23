@@ -1,0 +1,636 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "32d423cb-99a3-4ed7-b5bf-a0647cc8c764",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/32d423cb-99a3-4ed7-b5bf-a0647cc8c764",
+ "signature": "1790",
+ "parish": "Lipoltice",
+ "district": "Pardubice",
+ "places": [
+  "Lipoltice",
+  "Brloh",
+  "Litošice",
+  "Loděnice",
+  "Pelechov",
+  "Seník",
+  "Urbanice"
+ ],
+ "place_codes": {
+  "Lipoltice": 84336,
+  "Brloh": 9881,
+  "Litošice": 85855,
+  "Loděnice": 58131,
+  "Pelechov": 84344,
+  "Seník": 56821,
+  "Urbanice": 174688
+ },
+ "records": {
+  "N": "1783–1823"
+ },
+ "scans": 169,
+ "language": "němčina, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1815,
+   "months": "XI",
+   "place": "Urbanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1816,
+   "months": "I–VII",
+   "place": "Urbanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1817,
+   "months": "I–XI",
+   "place": "Urbanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1818,
+   "place": "Urbanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1816,
+   "months": "XII",
+   "place": "Pelechov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1817,
+   "months": "IV–XI",
+   "place": "Pelechov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1818,
+   "place": "Pelechov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1819,
+   "place": "Pelechov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1788,
+   "months": "IX",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1789,
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1793,
+   "months": "V",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1794,
+   "months": "I–X",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1796,
+   "months": "III",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1796,
+   "months": "VIII–XI",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1797,
+   "months": "II–XI",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1798,
+   "months": "XI",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1799,
+   "months": "II–X",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1800,
+   "months": "I–XI",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1801,
+   "months": "I–IX",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1802,
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1803,
+   "months": "II–XI",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1804,
+   "months": "III–VII",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1804,
+   "months": "VIII–XI",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1805,
+   "months": "IV–XII",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1806,
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1807,
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1808,
+   "months": "III–VIII",
+   "place": "Loděnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1789,
+   "months": "XI–XII",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1790,
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1791,
+   "months": "I–II",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1794,
+   "months": "VI–XI",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1795,
+   "months": "I–X",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1795,
+   "months": "XI",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1796,
+   "months": "I–XI",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1797,
+   "months": "I–IV",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1797,
+   "months": "IV–XI",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1798,
+   "months": "III–VII",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1798,
+   "months": "IX–XI",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1799,
+   "months": "I–XII",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1800,
+   "months": "II–III",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1800,
+   "months": "IV–X",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1801,
+   "months": "III–XII",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1802,
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1803,
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1805,
+   "months": "VIII–XI",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1806,
+   "months": "I–XII",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1807,
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1808,
+   "months": "I–III",
+   "place": "Brloh",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1820,
+   "months": "VIII–XI",
+   "place": "Litošice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1821,
+   "months": "II–XII",
+   "place": "Litošice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1822,
+   "months": "III–XI",
+   "place": "Litošice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1823,
+   "months": "I",
+   "place": "Litošice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1784,
+   "months": "IX–XII",
+   "place": "Seník",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1785,
+   "months": "IV–VIII",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1786,
+   "months": "VIII",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1786,
+   "months": "X",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1787,
+   "months": "III–VIII",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1788,
+   "months": "I–X",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1789,
+   "months": "I–III",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1789,
+   "months": "III–X",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1790,
+   "months": "I–X",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1791,
+   "months": "I–VIII",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1791,
+   "months": "X",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1792,
+   "months": "II–VIII",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1793,
+   "months": "I–IX",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1794,
+   "months": "III–X",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1795,
+   "months": "IV",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1796,
+   "months": "I–XII",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1797,
+   "months": "IV–XI",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1798,
+   "months": "IV–XII",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1799,
+   "months": "III",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1805,
+   "months": "X",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1806,
+   "months": "IV–X",
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1807,
+   "place": "Seník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1808,
+   "months": "I–X",
+   "place": "Seník",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Na sn. 89 (Loděnice) je vlevo přes zápisy z let 1789–1792 přiložený lístek.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

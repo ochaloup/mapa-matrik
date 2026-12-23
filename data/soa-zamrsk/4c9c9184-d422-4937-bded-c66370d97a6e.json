@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4c9c9184-d422-4937-bded-c66370d97a6e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4c9c9184-d422-4937-bded-c66370d97a6e",
+ "signature": "884",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Heřmanův Městec"
+ ],
+ "place_codes": {
+  "Heřmanův Městec": 38733
+ },
+ "records": {
+  "iO": "1730–1808"
+ },
+ "scans": 42,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1769,
+   "year_to": 1807,
+   "letters": "C, Č, Ch",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "year": 1765,
+   "year_to": 1802,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1772,
+   "year_to": 1807,
+   "letters": "M",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1735,
+   "year_to": 1808,
+   "letters": "N",
+   "note": "celé písmeno, vlevo seznam členů bratrstva z roku 1775",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1749,
+   "year_to": 1764,
+   "letters": "O",
+   "note": "celé písmeno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iO",
+   "year": 1730,
+   "year_to": 1782,
+   "letters": "P",
+   "note": "začátek písmene, vlevo seznam členů bratrstva z roku 1775",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1807,
+   "letters": "P",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1755,
+   "year_to": 1791,
+   "letters": "S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík oddaných podle písmen, uvnitř písmene po letech. Na volných stranách je seznam členů bratrstva z roku 1775.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "dfc1085e-7a47-4bec-a75c-7a44b10b1b13",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/dfc1085e-7a47-4bec-a75c-7a44b10b1b13",
+ "signature": "6500",
+ "parish": "Ústí nad Orlicí",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Hylváty"
+ ],
+ "place_codes": {
+  "Hylváty": 175331
+ },
+ "records": {
+  "iN": "1700–1918"
+ },
+ "language": "latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 98,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1822,
+   "place": "Hylváty",
+   "letters": "K",
+   "note": "vlevo, konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "iN",
+   "year": 1718,
+   "year_to": 1869,
+   "place": "Hylváty",
+   "letters": "H",
+   "note": "vpravo",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Rejstřík je dělený po obcích. Uvádí jméno dítěte, datum křtu, označení knihy a stranu.",
+  "Číslo listu tužkou dole = snímek − 3."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

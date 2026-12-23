@@ -1,0 +1,340 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "74901fb6-2398-4b9a-bed0-a0fd042c4374",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/74901fb6-2398-4b9a-bed0-a0fd042c4374",
+ "signature": "1682",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Borová"
+ ],
+ "place_codes": {
+  "Borová": 7722
+ },
+ "records": {
+  "iN": "1740–1770"
+ },
+ "scans": 73,
+ "language": "latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1770,
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1745,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1757,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1750,
+   "year_to": 1762,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1762,
+   "year_to": 1770,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1749,
+   "year_to": 1767,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1749,
+   "year_to": 1769,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1745,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1759,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "year": 1759,
+   "year_to": 1770,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1753,
+   "letters": "G",
+   "note": "vlevo konec F, nemanželské děti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "year": 1753,
+   "year_to": 1770,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1747,
+   "letters": "H",
+   "note": "vlevo konec G, nemanželské děti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1744,
+   "year_to": 1751,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1756,
+   "year_to": 1761,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1769,
+   "year_to": 1770,
+   "letters": "K",
+   "note": "konec písmene, i nemanželské děti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1747,
+   "year_to": 1755,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1770,
+   "letters": "L",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1744,
+   "year_to": 1752,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1760,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "year": 1760,
+   "year_to": 1766,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1746,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1744,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iN",
+   "year": 1767,
+   "year_to": 1770,
+   "letters": "P",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1743,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "iN",
+   "year": 1743,
+   "year_to": 1747,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iN",
+   "year": 1747,
+   "year_to": 1754,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "iN",
+   "year": 1754,
+   "year_to": 1759,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1759,
+   "year_to": 1764,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "iN",
+   "year": 1764,
+   "year_to": 1768,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iN",
+   "year": 1768,
+   "year_to": 1770,
+   "letters": "S",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1745,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1755,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1748,
+   "letters": "U, V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "iN",
+   "year": 1748,
+   "year_to": 1766,
+   "letters": "U, V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1770,
+   "letters": "U, V, W",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "iN",
+   "year": 1760,
+   "year_to": 1770,
+   "letters": "Z",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík pokřtěných dívek podle písmen, uvnitř písmene po letech. Nemanželské děti jsou na konci písmene.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

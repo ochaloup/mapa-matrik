@@ -1,0 +1,183 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5addac57-3c22-4eae-999c-d561f393cc37",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5addac57-3c22-4eae-999c-d561f393cc37",
+ "signature": "415",
+ "parish": "Dašice",
+ "district": "Pardubice",
+ "places": [
+  "Dašice",
+  "Hedčany",
+  "Hostovice",
+  "Komárov",
+  "Kostěnice",
+  "Mnětice",
+  "Prachovice",
+  "Zminný"
+ ],
+ "place_codes": {
+  "Dašice": 24791,
+  "Hostovice": 45993,
+  "Kostěnice": 70572,
+  "Mnětice": 19984,
+  "Prachovice": 24805,
+  "Zminný": 193381
+ },
+ "records": {
+  "N": "1711–1764",
+  "O": "1711–1764",
+  "Z": "1711–1764"
+ },
+ "scans": 651,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1720,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1722,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1727,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1727,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1735,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1735,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1735,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1739,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1753,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 239,
+   "type": "N",
+   "year": 1753,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 239,
+   "type": "N",
+   "year": 1754,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1755,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 333,
+   "type": "O",
+   "year": 1760,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 522,
+   "type": "Z",
+   "year": 1735,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 568,
+   "type": "Z",
+   "year": 1745,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 569,
+   "type": "Z",
+   "year": 1745,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 586,
+   "type": "Z",
+   "year": 1748,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 586,
+   "type": "Z",
+   "year": 1749,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 587,
+   "type": "Z",
+   "year": 1749,
+   "months": "III–V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty, sňatky a úmrtí mají vlastní oddíly.",
+  "V křtech rok v záhlaví často chybí. Roky 1720–1739 jsou určeny podle jednotlivých dohledaných křtů.",
+  "Stránkování: v křtech strana = 2 × snímek − 6 (sn. 31–83), 2 × snímek − 4 (sn. 129–150); u sňatků strana = 2 × snímek + 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "24d21e38-efa9-4fb8-b345-d963d477e468",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/24d21e38-efa9-4fb8-b345-d963d477e468",
+ "signature": "R 8-11",
+ "parish": "evangelická fara Horní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Vlčkov",
+  "Jehnědí",
+  "Končiny"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Vlčkov": 183831
+ },
+ "records": {
+  "Z": "1878–1888",
+  "iZ": "1878–1888"
+ },
+ "scans": 63,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1886,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1888,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "iZ",
+   "year": 1878,
+   "year_to": 1883,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iZ",
+   "year": 1884,
+   "year_to": 1888,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi dohromady podle data. Rejstřík je na konci knihy, od roku 1884 po jednotlivých letech.",
+  "Číslo strany = snímek − 1 u úmrtí na sn. 50 a 58.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

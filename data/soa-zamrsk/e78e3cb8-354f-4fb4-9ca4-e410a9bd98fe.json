@@ -1,0 +1,164 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e78e3cb8-354f-4fb4-9ca4-e410a9bd98fe",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e78e3cb8-354f-4fb4-9ca4-e410a9bd98fe",
+ "signature": "R 8-5",
+ "parish": "evangelická fara Horní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Jehnědí",
+  "Vlčkov",
+  "Končiny",
+  "Litomyšl",
+  "Ústí nad Orlicí"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Vlčkov": 183831
+ },
+ "records": {
+  "N": "1880–1897"
+ },
+ "scans": 305,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1885,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1890,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1891,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1891,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1891,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 258,
+   "type": "N",
+   "year": 1895,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 259,
+   "type": "N",
+   "year": 1895,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1895,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1895,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 262,
+   "type": "N",
+   "year": 1895,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 264,
+   "type": "N",
+   "year": 1895,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 268,
+   "type": "N",
+   "year": 1895,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 269,
+   "type": "N",
+   "year": 1895,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1895,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 272,
+   "type": "N",
+   "year": 1895,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 274,
+   "type": "N",
+   "year": 1895,
+   "months": "XII",
+   "note": "konec roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 277,
+   "type": "N",
+   "year": 1896,
+   "months": "III–IV",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi dohromady podle data.",
+  "Číslo strany vpravo = snímek + 4 (sn. 258).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

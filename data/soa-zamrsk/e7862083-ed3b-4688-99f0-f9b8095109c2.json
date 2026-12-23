@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e7862083-ed3b-4688-99f0-f9b8095109c2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e7862083-ed3b-4688-99f0-f9b8095109c2",
+ "signature": "1853",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Raškovice",
+  "Horní Raškovice",
+  "Chrtníky",
+  "Jedousov",
+  "Ledec",
+  "Lepějovice",
+  "Stojice",
+  "Svinčany",
+  "Svojšice",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Dolní Raškovice": 160822,
+  "Horní Raškovice": 160831,
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Ledec": 79707,
+  "Stojice": 155586,
+  "Svinčany": 160857,
+  "Svojšice": 161403,
+  "Veselí": 180645
+ },
+ "records": {
+  "N": "1784–1795",
+  "O": "1786–1795",
+  "Z": "1785–1795"
+ },
+ "scans": 41,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1787,
+   "place": "Svojšice",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1788,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1789,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1790,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1791,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1792,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1793,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1794,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1795,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1785,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1795,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1786,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1787,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1788,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1792,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Přečtená je jen část knihy, snímky 14–20, 23 a 24. Ostatní body chybí.",
+  "Oddíl Svojšice zahrnuje Cihelnu. Podle popisu archivu následuje oddíl Ledec a na začátku jsou narození celé farnosti 5–12/1784.",
+  "Snímek 20 vlevo: titul oddílu zemřelých, Svojšice 1785."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

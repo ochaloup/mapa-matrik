@@ -1,0 +1,255 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fdc3bb4d-299c-47e6-9c16-43362712add7",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fdc3bb4d-299c-47e6-9c16-43362712add7",
+ "signature": "1414",
+ "parish": "Jezbořice",
+ "district": "Pardubice",
+ "places": [
+  "Jezbořice",
+  "Klešice",
+  "Čepí"
+ ],
+ "place_codes": {
+  "Jezbořice": 59374,
+  "Čepí": 19585,
+  "Klešice": 66168
+ },
+ "records": {
+  "N": "1816–1843"
+ },
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1836,
+   "months": "I–II",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1840,
+   "months": "IV–VI",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1841,
+   "months": "VI–VIII",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1842,
+   "months": "VIII",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1843,
+   "months": "VI",
+   "place": "Jezbořice",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1835,
+   "months": "I",
+   "place": "Klešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1835,
+   "months": "V–VI",
+   "place": "Klešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1835,
+   "months": "VI–IX",
+   "place": "Klešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1839,
+   "months": "III",
+   "place": "Klešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1825,
+   "months": "I–VIII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1827,
+   "months": "VI–XI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1828,
+   "months": "III",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1828,
+   "months": "XI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1829,
+   "months": "II–III",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1829,
+   "months": "VI–XII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1830,
+   "months": "II",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1830,
+   "months": "II–VIII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1830,
+   "months": "IX–X",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1831,
+   "months": "III–XII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1832,
+   "months": "I–IV",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1832,
+   "months": "IX",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1833,
+   "months": "I–II",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1833,
+   "months": "IV–X",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1833,
+   "months": "XI–XII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1834,
+   "months": "IV–VI",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1834,
+   "months": "VII–XII",
+   "place": "Čepí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1835,
+   "months": "II",
+   "place": "Čepí",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Každá ves má vlastní oddíl.",
+  "Číslo folia = snímek − 4."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

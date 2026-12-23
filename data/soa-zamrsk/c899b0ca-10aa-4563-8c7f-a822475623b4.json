@@ -1,0 +1,302 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c899b0ca-10aa-4563-8c7f-a822475623b4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c899b0ca-10aa-4563-8c7f-a822475623b4",
+ "signature": "R 18-12",
+ "parish": "evangelická fara Telecí",
+ "district": "Svitavy",
+ "places": [
+  "Telecí",
+  "Březiny",
+  "Sádek",
+  "Pustá Rybná",
+  "Lačnov",
+  "Polička"
+ ],
+ "place_codes": {
+  "Telecí": 165701,
+  "Březiny": 14231,
+  "Sádek": 145840,
+  "Pustá Rybná": 136891
+ },
+ "records": {
+  "Z": "1813–1846",
+  "iZ": "1813–1846"
+ },
+ "scans": 204,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1818,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1818,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1818,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1819,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1819,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1819,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1821,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1823,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1823,
+   "months": "IV–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1832,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1832,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1834,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1835,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1835,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1840,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1845,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1846,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1846,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "iZ",
+   "year": 1813,
+   "year_to": 1815,
+   "letters": "A-Ž",
+   "note": "vpravo, začátek rejstříku po letech",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "iZ",
+   "year": 1815,
+   "year_to": 1818,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "iZ",
+   "year": 1818,
+   "year_to": 1819,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "iZ",
+   "year": 1819,
+   "year_to": 1822,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "iZ",
+   "year": 1822,
+   "year_to": 1824,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1826,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "iZ",
+   "year": 1826,
+   "year_to": 1828,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "iZ",
+   "year": 1828,
+   "year_to": 1830,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "iZ",
+   "year": 1830,
+   "year_to": 1832,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "iZ",
+   "year": 1832,
+   "year_to": 1834,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "iZ",
+   "year": 1834,
+   "year_to": 1835,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "iZ",
+   "year": 1836,
+   "year_to": 1837,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 199,
+   "type": "iZ",
+   "year": 1837,
+   "year_to": 1839,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "iZ",
+   "year": 1839,
+   "year_to": 1841,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 201,
+   "type": "iZ",
+   "year": 1841,
+   "year_to": 1842,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "iZ",
+   "year": 1843,
+   "year_to": 1844,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 203,
+   "type": "iZ",
+   "year": 1844,
+   "year_to": 1845,
+   "letters": "A-Ž",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík na konci knihy jde po letech, uvnitř roku podle abecedy.",
+  "Číslo strany = snímek − 4.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Rejstřík na konci knihy jde po letech."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

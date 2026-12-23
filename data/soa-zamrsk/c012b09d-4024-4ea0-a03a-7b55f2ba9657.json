@@ -1,0 +1,206 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c012b09d-4024-4ea0-a03a-7b55f2ba9657",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c012b09d-4024-4ea0-a03a-7b55f2ba9657",
+ "signature": "1420",
+ "parish": "Jezbořice",
+ "district": "Pardubice",
+ "places": [
+  "Jezbořice",
+  "Barchov",
+  "Čepí",
+  "Jeníkovice",
+  "Klešice",
+  "Veselá",
+  "Bezděkov",
+  "Lány na Důlku",
+  "Opočínek",
+  "Staré Čívice"
+ ],
+ "place_codes": {
+  "Jezbořice": 59374,
+  "Barchov": 906,
+  "Čepí": 19585,
+  "Jeníkovice": 58378,
+  "Bezděkov": 3573,
+  "Lány na Důlku": 79073,
+  "Opočínek": 79081,
+  "Staré Čívice": 154172
+ },
+ "records": {
+  "iN": "1756–1854",
+  "iO": "1756–1854",
+  "iZ": "1756–1854"
+ },
+ "scans": 172,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 17,
+   "type": "iN",
+   "year": 1769,
+   "year_to": 1804,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1758,
+   "year_to": 1853,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1832,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1756,
+   "year_to": 1768,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "iZ",
+   "year": 1828,
+   "year_to": 1854,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "iZ",
+   "year": 1841,
+   "year_to": 1853,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "iZ",
+   "year": 1770,
+   "year_to": 1844,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "iZ",
+   "year": 1769,
+   "year_to": 1779,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "iZ",
+   "year": 1780,
+   "year_to": 1808,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "iZ",
+   "year": 1808,
+   "year_to": 1840,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "iZ",
+   "year": 1773,
+   "year_to": 1854,
+   "letters": "I, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "iZ",
+   "year": 1770,
+   "year_to": 1850,
+   "letters": "O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "iZ",
+   "year": 1776,
+   "year_to": 1793,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "iZ",
+   "year": 1769,
+   "year_to": 1778,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "iO",
+   "year": 1770,
+   "year_to": 1853,
+   "letters": "B, C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "iO",
+   "year": 1762,
+   "year_to": 1853,
+   "letters": "C, D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "iO",
+   "year": 1756,
+   "year_to": 1853,
+   "letters": "D, E, F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "iO",
+   "year": 1759,
+   "year_to": 1840,
+   "letters": "F, G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "iO",
+   "year": 1756,
+   "year_to": 1802,
+   "letters": "H, J",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Pořadí oddílů: křty, úmrtí, sňatky. V každém je abeceda zvlášť. U zápisu je ves, datum, kniha a strana.",
+  "Zápisy z nejstarší knihy (1756–1768) jsou dopsané dodatečně na konci písmen.",
+  "Číslo folia tužkou = snímek − 2, v oddílu sňatků snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ff734f74-cff4-4158-8345-65a3fafd5964",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ff734f74-cff4-4158-8345-65a3fafd5964",
+ "signature": "1518",
+ "parish": "Pardubice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice",
+  "Zelené Předměstí",
+  "Svítkov",
+  "Bílé Předměstí",
+  "Srnojedy",
+  "Jesničánky"
+ ],
+ "place_codes": {
+  "Zelené Předměstí": 490351,
+  "Svítkov": 118036,
+  "Bílé Předměstí": 490334,
+  "Srnojedy": 79090
+ },
+ "records": {
+  "O": "1784–1807"
+ },
+ "scans": 82,
+ "language": "němčina, latina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1791,
+   "year_to": 1792,
+   "place": "Pardubice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1797,
+   "months": "XI–XII",
+   "place": "Pardubice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1798,
+   "months": "I–VI",
+   "place": "Pardubice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1802,
+   "months": "IX–XI",
+   "place": "Pardubice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1803,
+   "months": "I",
+   "place": "Pardubice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1804,
+   "months": "IX–XII",
+   "place": "Pardubice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1805,
+   "months": "I–II",
+   "place": "Pardubice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1792,
+   "year_to": 1793,
+   "place": "Zelené Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1807,
+   "months": "I–VI",
+   "place": "Zelené Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1793,
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1798,
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1799,
+   "year_to": 1804,
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1806,
+   "months": "II–VII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1785,
+   "months": "I–XI",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1788,
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1789,
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1799,
+   "months": "IV–XI",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1800,
+   "months": "I",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1807,
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1786,
+   "months": "XI",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1807,
+   "place": "Jesničánky",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každé místo má vlastní oddíl.",
+  "Na sn. 80 je jediný sňatek z listopadu 1786 pod názvem Vystrkov, s poznámkou, že patří k Bílému Předměstí.",
+  "Na sn. 82 je prázdná strana s úředním ověřením a pečetí z roku 1792.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

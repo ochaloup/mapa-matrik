@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "325d5046-6391-4afa-8b83-a50f979d2e25",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/325d5046-6391-4afa-8b83-a50f979d2e25",
+ "signature": "1804",
+ "parish": "Přelouč",
+ "district": "Pardubice",
+ "places": [
+  "Přelouč",
+  "Benešovice",
+  "Břehy",
+  "Jankovice",
+  "Kozašice",
+  "Lhota",
+  "Lohenice",
+  "Mokošín",
+  "Semín",
+  "Škudly",
+  "Výrov"
+ ],
+ "place_codes": {
+  "Přelouč": 410519,
+  "Benešovice": 9873,
+  "Břehy": 13773,
+  "Jankovice": 56804,
+  "Kozašice": 56812,
+  "Lhota": 81116,
+  "Lohenice": 86401,
+  "Mokošín": 98183,
+  "Semín": 147311,
+  "Škudly": 81124
+ },
+ "records": {
+  "N": "1773–1784"
+ },
+ "scans": 128,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1774,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1774,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1774,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1776,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1776,
+   "months": "IX–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi dohromady podle data.",
+  "Číslo strany vlevo = 2 × snímek − 6.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

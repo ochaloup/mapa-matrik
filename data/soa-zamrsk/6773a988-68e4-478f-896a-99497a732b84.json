@@ -1,0 +1,308 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6773a988-68e4-478f-896a-99497a732b84",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6773a988-68e4-478f-896a-99497a732b84",
+ "signature": "1497",
+ "parish": "Pardubice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice",
+  "Zelené Předměstí",
+  "Svítkov",
+  "Bílé Předměstí",
+  "Srnojedy",
+  "Jesničánky"
+ ],
+ "place_codes": {
+  "Zelené Předměstí": 490351,
+  "Svítkov": 118036,
+  "Bílé Předměstí": 490334,
+  "Srnojedy": 79090
+ },
+ "records": {
+  "N": "1784–1798"
+ },
+ "scans": 200,
+ "language": "němčina, čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1797,
+   "months": "X–XII",
+   "note": "město",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1792,
+   "months": "XI–XII",
+   "place": "Zelené Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1793,
+   "months": "I–II",
+   "place": "Zelené Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1798,
+   "months": "X",
+   "place": "Zelené Předměstí",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1787,
+   "place": "Svítkov",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1788,
+   "months": "IV–V",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1788,
+   "months": "VI–X",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1789,
+   "months": "I–XI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1790,
+   "months": "II",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1790,
+   "months": "III–XII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1790,
+   "months": "XII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1791,
+   "months": "I–XII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1792,
+   "months": "I–III",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1792,
+   "months": "III–X",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1792,
+   "months": "XI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1793,
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1794,
+   "months": "I–II",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1794,
+   "months": "III–XII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1795,
+   "months": "I",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1795,
+   "months": "III–XII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1796,
+   "months": "II–VII",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1796,
+   "months": "VIII–X",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1797,
+   "months": "I–II",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1797,
+   "months": "III–XI",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1798,
+   "months": "I",
+   "place": "Svítkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1798,
+   "months": "I–IX",
+   "place": "Svítkov",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1787,
+   "months": "IV–IX",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1790,
+   "months": "XII",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1791,
+   "months": "I–II",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1793,
+   "months": "VII–IX",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1794,
+   "months": "I–IV",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1796,
+   "months": "II–IV",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1798,
+   "months": "II–V",
+   "place": "Bílé Předměstí",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každé místo má vlastní oddíl. Body bez místa jsou z oddílu města.",
+  "Na sn. 200 je prázdná strana s úředním ověřením a pečetí.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

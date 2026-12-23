@@ -1,0 +1,558 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "02444766-9cc9-4a85-805c-5477e50d3b86",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/02444766-9cc9-4a85-805c-5477e50d3b86",
+ "signature": "1866",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Raškovice",
+  "Horní Raškovice",
+  "Chrtníky",
+  "Jedousov",
+  "Ledec",
+  "Lepějovice",
+  "Stojice",
+  "Svinčany",
+  "Svojšice",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Dolní Raškovice": 160822,
+  "Horní Raškovice": 160831,
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Ledec": 79707,
+  "Stojice": 155586,
+  "Svinčany": 160857,
+  "Svojšice": 161403,
+  "Veselí": 180645
+ },
+ "records": {
+  "N": "1794–1823"
+ },
+ "scans": 351,
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1794,
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1796,
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1797,
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1798,
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1800,
+   "place": "Svinčany",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1801,
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1803,
+   "place": "Svinčany",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1804,
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1819,
+   "months": "VIII–XI",
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1822,
+   "place": "Svinčany",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1823,
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1823,
+   "months": "V–VIII",
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1823,
+   "months": "IX–XII",
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1822,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1823,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1822,
+   "place": "Jedousov",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1823,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1822,
+   "months": "XI–XII",
+   "note": "nadpis vsi Skale",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1823,
+   "months": "I–IV",
+   "note": "nadpis vsi Skale",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1819,
+   "months": "VI–XII",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1820,
+   "months": "II",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1820,
+   "place": "Chrtníky",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1821,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1821,
+   "months": "IV–XII",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1795,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1796,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1797,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1798,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1799,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1799,
+   "months": "X–XI",
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1800,
+   "months": "IV–X",
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1800,
+   "months": "X–XI",
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1801,
+   "months": "IV–VIII",
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1817,
+   "months": "IX",
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1818,
+   "months": "I–X",
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1803,
+   "place": "Stojice",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1804,
+   "place": "Stojice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1820,
+   "place": "Veselí",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1821,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 273,
+   "type": "N",
+   "year": 1798,
+   "place": "Svojšice",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 273,
+   "type": "N",
+   "year": 1799,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 276,
+   "type": "N",
+   "year": 1801,
+   "place": "Svojšice",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 276,
+   "type": "N",
+   "year": 1802,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 279,
+   "type": "N",
+   "year": 1803,
+   "place": "Svojšice",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 279,
+   "type": "N",
+   "year": 1804,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 282,
+   "type": "N",
+   "year": 1805,
+   "place": "Svojšice",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 316,
+   "type": "N",
+   "year": 1821,
+   "place": "Ledec",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 316,
+   "type": "N",
+   "year": 1822,
+   "place": "Ledec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 317,
+   "type": "N",
+   "year": 1823,
+   "place": "Ledec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 318,
+   "type": "N",
+   "year": 1795,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 318,
+   "type": "N",
+   "year": 1796,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1797,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1798,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1799,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 323,
+   "type": "N",
+   "year": 1800,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1801,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1801,
+   "months": "VII–XII",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1802,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 328,
+   "type": "N",
+   "year": 1803,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 329,
+   "type": "N",
+   "year": 1804,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 331,
+   "type": "N",
+   "year": 1805,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "N",
+   "year": 1806,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "N",
+   "year": 1807,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 334,
+   "type": "N",
+   "year": 1808,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 334,
+   "type": "N",
+   "year": 1809,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 335,
+   "type": "N",
+   "year": 1810,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 337,
+   "type": "N",
+   "year": 1811,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 338,
+   "type": "N",
+   "year": 1812,
+   "place": "Veselí",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Kniha je dělená po obcích. Bod je na snímku, kde v dané obci začíná nový rok.",
+  "Oddíl Svojšice zahrnuje Cihelnu, oddíl Veselí zahrnuje Lepějovice.",
+  "Obce mají víc oddílů a pokračování. Chrtníky: ze snímku 157 (konec roku 1821, list 179) se pokračuje na listu 87, snímek 84.",
+  "Veselí 1811: po květnu odkazuje poznámka na snímku 337 na jiný list, od srpna pokračuje snímek 338.",
+  "Snímky 326 a 327 jsou tatáž dvoustrana s vloženým lístkem."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

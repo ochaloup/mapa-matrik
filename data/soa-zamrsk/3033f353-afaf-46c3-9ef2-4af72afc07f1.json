@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3033f353-afaf-46c3-9ef2-4af72afc07f1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3033f353-afaf-46c3-9ef2-4af72afc07f1",
+ "signature": "6514",
+ "parish": "Přelouč",
+ "district": "Pardubice",
+ "places": [
+  "Přelouč"
+ ],
+ "place_codes": {
+  "Přelouč": 410519
+ },
+ "records": {
+  "N": "1887–1912",
+  "iN": "1887–1912"
+ },
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 205,
+   "type": "iN",
+   "year": 1888,
+   "year_to": 1912,
+   "letters": "H, Ch, J, K, L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "iN",
+   "year": 1888,
+   "year_to": 1912,
+   "letters": "M, N, O, P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "iN",
+   "year": 1887,
+   "year_to": 1912,
+   "letters": "R, Ř, S, Š, T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "iN",
+   "year": 1888,
+   "year_to": 1912,
+   "letters": "V, Z, Ž",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Evangelická matrika, rejstřík je na konci knihy.",
+  "Každé písmeno má vlastní sloupec, uvnitř jdou zápisy po letech.",
+  "Písmeno S od roku 1901 pokračuje ve sloupci pod Ř."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e348c885-09c7-4a53-8124-68cded343e94",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e348c885-09c7-4a53-8124-68cded343e94",
+ "signature": "1267",
+ "parish": "Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171
+ },
+ "records": {
+  "N": "1800–1826"
+ },
+ "scans": 441,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1802,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1803,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1804,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1807,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1807,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1807,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1807,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1807,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1807,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1807,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1808,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1809,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Číslo strany (Pag.) = snímek − 6, na prvních snímcích (60, 80, 100) snímek − 5.",
+  "Horní a Dolní Sloupnice jsou zapsané společně.",
+  "Záznamy z let 1800–1801 jsou podle archivu i v knize se signaturou 3125."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

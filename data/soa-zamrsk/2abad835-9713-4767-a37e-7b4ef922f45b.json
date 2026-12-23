@@ -1,0 +1,147 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2abad835-9713-4767-a37e-7b4ef922f45b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2abad835-9713-4767-a37e-7b4ef922f45b",
+ "signature": "5513",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Nový Kamenec"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1837–1900"
+ },
+ "scans": 81,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1884,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1885,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1886,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1886,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1887,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1887,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1888,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1888,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1889,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1889,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1889,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1891,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1892,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1892,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1893,
+   "months": "VI–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1894,
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1895,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha jen pro Nový Kamenec. Číslo strany vpravo = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

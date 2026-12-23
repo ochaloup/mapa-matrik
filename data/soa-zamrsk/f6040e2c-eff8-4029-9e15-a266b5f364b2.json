@@ -1,0 +1,233 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f6040e2c-eff8-4029-9e15-a266b5f364b2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f6040e2c-eff8-4029-9e15-a266b5f364b2",
+ "signature": "1337",
+ "parish": "Litomyšl",
+ "district": "Svitavy",
+ "places": [
+  "Litomyšl"
+ ],
+ "place_codes": {},
+ "records": {
+  "iO": "1625–1799"
+ },
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1643,
+   "year_to": 1691,
+   "letters": "D",
+   "note": "vlevo, ze starší knihy C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1627,
+   "year_to": 1691,
+   "letters": "E",
+   "note": "vlevo, ze starší knihy C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1626,
+   "year_to": 1627,
+   "letters": "F",
+   "note": "vlevo, ze starší knihy C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1693,
+   "year_to": 1723,
+   "letters": "A",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1692,
+   "year_to": 1700,
+   "letters": "B",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1703,
+   "year_to": 1724,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1692,
+   "year_to": 1724,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1693,
+   "year_to": 1720,
+   "letters": "U",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1691,
+   "year_to": 1692,
+   "letters": "V, W",
+   "note": "vpravo dole, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1714,
+   "year_to": 1724,
+   "letters": "V, W",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1717,
+   "year_to": 1725,
+   "letters": "Z",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1625,
+   "year_to": 1685,
+   "letters": "Z",
+   "note": "vlevo dole a vpravo, ze starší knihy C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1634,
+   "year_to": 1691,
+   "letters": "O",
+   "note": "vlevo, ze starší knihy C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1726,
+   "year_to": 1761,
+   "letters": "A",
+   "note": "vpravo, začátek druhého rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1763,
+   "year_to": 1784,
+   "letters": "A",
+   "note": "vlevo nahoře",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1725,
+   "year_to": 1740,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iO",
+   "year": 1781,
+   "year_to": 1783,
+   "letters": "B",
+   "note": "vlevo nahoře",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iO",
+   "year": 1725,
+   "year_to": 1752,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iO",
+   "year": 1764,
+   "year_to": 1781,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iO",
+   "year": 1737,
+   "year_to": 1756,
+   "letters": "G, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iO",
+   "year": 1737,
+   "year_to": 1753,
+   "letters": "H",
+   "note": "začátek oddílu knihy L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iO",
+   "year": 1737,
+   "year_to": 1744,
+   "letters": "K",
+   "note": "začátek oddílu knihy L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1775,
+   "year_to": 1782,
+   "letters": "K",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Svazek má dva rejstříky: první k letům 1691–1725 s dodatky ze starší knihy C (1625–1691), druhý od snímku 34 ke knihám H, L a O (1725–1784).",
+  "Uvnitř písmene jsou zápisy po letech a po knihách. Uvádí ženicha, od roku 1737 i ves, a stranu.",
+  "Archiv uvádí celou řadu vsí farností Litomyšl a Čistá."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

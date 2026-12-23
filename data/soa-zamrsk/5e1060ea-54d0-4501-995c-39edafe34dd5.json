@@ -1,0 +1,200 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5e1060ea-54d0-4501-995c-39edafe34dd5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5e1060ea-54d0-4501-995c-39edafe34dd5",
+ "signature": "R 18-15",
+ "parish": "evangelická fara Polička",
+ "district": "Svitavy",
+ "places": [
+  "Borová",
+  "Březiny",
+  "Telecí",
+  "Sádek"
+ ],
+ "place_codes": {
+  "Borová": 7722,
+  "Březiny": 14231,
+  "Telecí": 165701,
+  "Sádek": 145840
+ },
+ "records": {
+  "iN": "1783–1859"
+ },
+ "scans": 93,
+ "language": "čeština, němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1792,
+   "letters": "D, E, F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1782,
+   "year_to": 1792,
+   "letters": "M, N, P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1789,
+   "letters": "T",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1789,
+   "year_to": 1792,
+   "letters": "S, Š",
+   "note": "vlevo, konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1793,
+   "letters": "V, Z, Ž",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1794,
+   "year_to": 1808,
+   "letters": "A, B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1794,
+   "year_to": 1814,
+   "letters": "B, C, Č, D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "year": 1794,
+   "year_to": 1814,
+   "letters": "D, E, F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1794,
+   "year_to": 1804,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "year": 1794,
+   "year_to": 1814,
+   "letters": "F, G, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1793,
+   "year_to": 1806,
+   "letters": "L",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1810,
+   "year_to": 1814,
+   "letters": "K",
+   "note": "vlevo, konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "year": 1802,
+   "year_to": 1814,
+   "letters": "P",
+   "note": "vpravo začátek R 1794–1808",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1793,
+   "year_to": 1812,
+   "letters": "R, S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "year": 1802,
+   "year_to": 1814,
+   "letters": "S, Š",
+   "note": "vpravo začátek T 1794–1797",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1798,
+   "year_to": 1808,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1816,
+   "year_to": 1825,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1815,
+   "year_to": 1835,
+   "letters": "M, N, O, P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1835,
+   "year_to": 1853,
+   "letters": "A, B",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Několik rejstříků křtů za sebou, každý ke své matrice (B 1793–1814, C 1815–1835, D od roku 1835) a s vlastní abecedou.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Rejstřík k matrice A (1783–1793) je na začátku, asi do sn. 14."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

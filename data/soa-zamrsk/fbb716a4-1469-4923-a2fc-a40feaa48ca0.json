@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fbb716a4-1469-4923-a2fc-a40feaa48ca0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fbb716a4-1469-4923-a2fc-a40feaa48ca0",
+ "signature": "1473",
+ "parish": "Mikulovice",
+ "district": "Pardubice",
+ "places": [
+  "Mikulovice",
+  "Blato"
+ ],
+ "place_codes": {
+  "Mikulovice": 94374,
+  "Blato": 94366
+ },
+ "records": {
+  "iN": "1720–1840",
+  "iO": "1720–1840",
+  "iZ": "1720–1840"
+ },
+ "scans": 78,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1832,
+   "year_to": 1840,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "year": 1720,
+   "year_to": 1835,
+   "letters": "K",
+   "note": "vlevo 1832–1835, vpravo doplněné zápisy 1720–1722",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iO",
+   "year": 1720,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iZ",
+   "year": 1833,
+   "letters": "A",
+   "note": "začátek rejstříku zemřelých",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iZ",
+   "year": 1832,
+   "year_to": 1839,
+   "letters": "D",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstříky podle písmen, zvlášť pro sňatky a pro zemřelé. Některá písmena mají za sebou doplněné starší zápisy od roku 1720.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

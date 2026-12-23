@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9791",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9791",
+ "signature": "12143",
+ "parish": "Staré Město",
+ "district": "Uherské Hradiště",
+ "places": [
+  "Staré Město"
+ ],
+ "place_codes": {
+  "Staré Město": 412651
+ },
+ "records": {
+  "Z": "1864–1883"
+ },
+ "scans": 219,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1866,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1881,
+   "months": "V–VI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

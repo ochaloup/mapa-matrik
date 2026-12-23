@@ -12,6 +12,14 @@
  "scans": 12,
  "points": [
   {
+   "scan": 4,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1790,
+   "note": "začátek knihy",
+   "by": "ochaloup"
+  },
+  {
    "scan": 5,
    "type": "O",
    "year": 1791,
@@ -71,6 +79,12 @@
    "year": 1833,
    "page": "14",
    "by": "vmachek"
+  },
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1784,
+   "by": "ochaloup"
   }
  ],
  "sources": [
@@ -81,6 +95,19 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Havlíčkův Brod",
+ "language": "němčina",
+ "order": "chronological",
+ "places": [
+  "Nový Studenec"
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

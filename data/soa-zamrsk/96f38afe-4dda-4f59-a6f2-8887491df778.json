@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "96f38afe-4dda-4f59-a6f2-8887491df778",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/96f38afe-4dda-4f59-a6f2-8887491df778",
+ "signature": "R 18-13",
+ "parish": "evangelická fara Telecí",
+ "district": "Svitavy",
+ "places": [
+  "Telecí",
+  "Březiny",
+  "Sádek",
+  "Pustá Rybná",
+  "Lačnov"
+ ],
+ "place_codes": {
+  "Telecí": 165701,
+  "Březiny": 14231,
+  "Sádek": 145840,
+  "Pustá Rybná": 136891
+ },
+ "records": {
+  "Z": "1846–1860",
+  "iZ": "1846–1860"
+ },
+ "scans": 124,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1847,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1855,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1856,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "iZ",
+   "year": 1846,
+   "year_to": 1860,
+   "letters": "A, B",
+   "note": "začátek rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "iZ",
+   "year": 1846,
+   "year_to": 1860,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "iZ",
+   "year": 1846,
+   "year_to": 1860,
+   "letters": "T, U, V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Číslo levé strany = 2 × snímek − 8."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

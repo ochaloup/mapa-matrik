@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6719af20-4d96-45ff-8062-924691261f00",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6719af20-4d96-45ff-8062-924691261f00",
+ "signature": "1655",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Horní Předměstí",
+  "Sádek",
+  "Kamenec u Poličky"
+ ],
+ "place_codes": {
+  "Horní Předměstí": 125377,
+  "Sádek": 145840,
+  "Kamenec u Poličky": 62413
+ },
+ "records": {
+  "N": "1792–1817"
+ },
+ "scans": 599,
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1811,
+   "months": "II–III",
+   "place": "Horní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1812,
+   "months": "XII",
+   "place": "Horní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1813,
+   "months": "I–III",
+   "place": "Horní Předměstí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 503,
+   "type": "N",
+   "year": 1811,
+   "months": "I–IV",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 579,
+   "type": "N",
+   "year": 1803,
+   "months": "XI–XII",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 579,
+   "type": "N",
+   "year": 1804,
+   "months": "I",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každé místo má vlastní oddíl. V nadpisu na sn. 290 a 300 je jen Předměstí, zařazeno jako Horní Předměstí podle popisu archivu.",
+  "Číslo strany vlevo = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

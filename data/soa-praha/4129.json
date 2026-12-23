@@ -7,7 +7,7 @@
  "signature": "Boseň 02",
  "parish": "Boseň",
  "records": {
-  "N": "1762–1773"
+  "N": "1747–1784"
  },
  "points": [
   {
@@ -25,20 +25,92 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 215,
+   "type": "N",
+   "year": 1769,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1771,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
    "scan": 248,
    "type": "N",
    "year": 1773,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1773,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1774,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1774,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1774,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 253,
+   "type": "N",
+   "year": 1774,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1774,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 275,
+   "type": "N",
+   "year": 1775,
+   "months": "VIII–X",
+   "by": "ochaloup"
   }
  ],
  "notes": [
-  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+  "Roky v records jen podle přečtených zápisů; kniha může být širší.",
+  "Body ochaloup: jen osm prohlédnutých snímků."
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
- ]
+ ],
+ "district": "Mladá Boleslav",
+ "language": "latina",
+ "order": "chronological",
+ "places": [
+  "Boseň"
+ ],
+ "scans": 353
 }

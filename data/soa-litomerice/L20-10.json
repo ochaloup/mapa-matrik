@@ -1,0 +1,469 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-10",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/10",
+ "parish": "Český Dub",
+ "district": "Liberec",
+ "places": [
+  "Český Dub",
+  "Starý Dub",
+  "Katharinfeld",
+  "Kněžičky",
+  "Roveň",
+  "Všelibice",
+  "Smržov"
+ ],
+ "place_codes": {
+  "Starý Dub": 97811,
+  "Kněžičky": 22861,
+  "Roveň": 187143,
+  "Všelibice": 187151,
+  "Smržov": 22896
+ },
+ "records": {
+  "N": "1814–1835"
+ },
+ "scans": 326,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1822,
+   "months": "II–XII",
+   "place": "Český Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1823,
+   "months": "I",
+   "place": "Český Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 305,
+   "type": "N",
+   "year": 1831,
+   "months": "II–VII",
+   "place": "Český Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1815,
+   "months": "VIII–XII",
+   "place": "Starý Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1816,
+   "months": "I–IV",
+   "place": "Starý Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1820,
+   "year_to": 1823,
+   "place": "Katharinfeld",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1817,
+   "months": "IV–XII",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1818,
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1819,
+   "months": "I–XI",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1826,
+   "months": "I–XII",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1827,
+   "months": "I–V",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1827,
+   "months": "VII–XII",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1828,
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1829,
+   "months": "I–V",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1829,
+   "months": "V–XII",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1830,
+   "months": "I–III",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1830,
+   "months": "VII–XII",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1831,
+   "months": "I–VI",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1831,
+   "months": "IX–XII",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1832,
+   "months": "I–III",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1832,
+   "months": "VII–XII",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1833,
+   "months": "I–III",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1833,
+   "months": "IV–XII",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1834,
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1835,
+   "months": "I–II",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1835,
+   "months": "III–XI",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 226,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1825,
+   "place": "Roveň",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1828,
+   "months": "I–XII",
+   "place": "Roveň",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1829,
+   "months": "I–II",
+   "place": "Roveň",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1814,
+   "months": "III–XII",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1815,
+   "months": "I–XII",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 241,
+   "type": "N",
+   "year": 1816,
+   "months": "III–XII",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 241,
+   "type": "N",
+   "year": 1817,
+   "months": "I–VII",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 242,
+   "type": "N",
+   "year": 1817,
+   "months": "VIII–XII",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 242,
+   "type": "N",
+   "year": 1818,
+   "months": "I–VII",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1818,
+   "year_to": 1820,
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 244,
+   "type": "N",
+   "year": 1820,
+   "year_to": 1822,
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1822,
+   "months": "III–XII",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1823,
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1824,
+   "months": "I",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1828,
+   "months": "XI–XII",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1829,
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1830,
+   "months": "I–III",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1830,
+   "months": "IV–XII",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1831,
+   "months": "I",
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 268,
+   "type": "N",
+   "year": 1826,
+   "place": "Smržov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1828,
+   "months": "XII",
+   "place": "Smržov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1829,
+   "place": "Smržov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1830,
+   "months": "I–V",
+   "place": "Smržov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 271,
+   "type": "N",
+   "year": 1830,
+   "months": "V–XII",
+   "place": "Smržov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 271,
+   "type": "N",
+   "year": 1831,
+   "months": "I–II",
+   "place": "Smržov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 272,
+   "type": "N",
+   "year": 1831,
+   "months": "II–X",
+   "place": "Smržov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 306,
+   "type": "iN",
+   "year": 1813,
+   "year_to": 1835,
+   "letters": "D–E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 309,
+   "type": "iN",
+   "year": 1813,
+   "year_to": 1835,
+   "letters": "K",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Zámecký obvod (sn. 150) a Dolní předměstí (sn. 305) jsou zařazeny pod Český Dub. Rejstřík je na konci knihy.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

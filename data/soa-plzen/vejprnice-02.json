@@ -1,0 +1,245 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-02",
+ "signature": "Vejprnice 02",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Vejprnice",
+  "Křimice",
+  "Líně",
+  "Nová Hospoda",
+  "Nýřany",
+  "Tlučná",
+  "Vochov"
+ ],
+ "place_codes": {
+  "Vejprnice": 177555,
+  "Líně": 83852,
+  "Nýřany": 406554,
+  "Tlučná": 167550,
+  "Vochov": 184420
+ },
+ "records": {
+  "N": "1690–1699",
+  "O": "1692–1698"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1690,
+   "months": "VI–IX",
+   "note": "vpravo, začátek knihy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1690,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1691,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1691,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1692,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1692,
+   "months": "IV–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1692,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1692,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1693,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1693,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1694,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1694,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1694,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1694,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1695,
+   "months": "I–III",
+   "note": "přes stranu jsou vložené lístky z let 1691–1692",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1695,
+   "months": "I–III",
+   "note": "přes stranu jsou vložené lístky z let 1691–1692",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1695,
+   "months": "I–III",
+   "note": "přes stranu jsou vložené lístky z roku 1692",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1695,
+   "months": "I–III",
+   "note": "přes stranu jsou vložené lístky z roku 1692",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1698,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1698,
+   "months": "VI–VII",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1695,
+   "months": "IV–XI",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1695,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1696,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1696,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1697,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1692,
+   "note": "vpravo dodatky z roku 1692",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1697,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1698,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Snímky 14–17 ukazují tutéž stranu 14 (křty 1–3/1695) s různě otočenými vloženými lístky: přeškrtnuté křty 1691–1692, oddaní 11/1692 a pohřby 1692.",
+  "Oddaní 1692–1698 jsou na foliích 31–35.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -16,16 +16,71 @@
  "parish": "Hněvotín pro",
  "points": [
   {
+   "scan": 65,
+   "type": "N",
+   "year": 1806,
+   "months": "IV–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1807,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1807,
+   "year_to": 1808,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1809,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
    "scan": 86,
    "type": "N",
    "year": 1817,
    "by": "atomioweb"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1784,
+   "months": "II",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1805,
+   "months": "I",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "atomioweb",
    "date": "2026-12-21"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Olomouc",
+ "language": "němčina",
+ "order": "mixed",
+ "scans": 166,
+ "notes": [
+  "Křty: číslo levé strany = 2 × snímek − 2. Sňatky začínají na sn. 88.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

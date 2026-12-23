@@ -1,0 +1,423 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "af7f9338-8e37-4a37-928e-e9742b675444",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/af7f9338-8e37-4a37-928e-e9742b675444",
+ "signature": "1806",
+ "parish": "Přelouč",
+ "district": "Pardubice",
+ "places": [
+  "Přelouč",
+  "Lhota",
+  "Jankovice",
+  "Břehy",
+  "Benešovice",
+  "Lohenice"
+ ],
+ "place_codes": {
+  "Přelouč": 410519,
+  "Lhota": 81116,
+  "Jankovice": 56804,
+  "Břehy": 13773,
+  "Benešovice": 9873,
+  "Lohenice": 86401
+ },
+ "records": {
+  "N": "1785–1799"
+ },
+ "scans": 228,
+ "language": "čeština, němčina, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1795,
+   "months": "IX",
+   "place": "Přelouč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1796,
+   "months": "X",
+   "place": "Přelouč",
+   "note": "dodatečné zápisy židovských dětí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1788,
+   "months": "VIII–X",
+   "place": "Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1789,
+   "months": "II–VIII",
+   "place": "Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1789,
+   "months": "IX–XII",
+   "place": "Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1790,
+   "months": "I",
+   "place": "Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1798,
+   "months": "VIII–XI",
+   "place": "Jankovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1799,
+   "months": "I–II",
+   "place": "Jankovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1786,
+   "months": "III–VII",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1786,
+   "months": "VIII–XII",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1787,
+   "months": "I–V",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1787,
+   "months": "VI–IX",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1787,
+   "months": "IX–XII",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1788,
+   "months": "I–VII",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1788,
+   "months": "VIII–XII",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1789,
+   "months": "II",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1789,
+   "months": "III–VIII",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1789,
+   "months": "VIII–XI",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1790,
+   "months": "I–III",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1790,
+   "months": "IV–X",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1791,
+   "months": "I–XI",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1792,
+   "months": "I–II",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1792,
+   "months": "II–XI",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1792,
+   "months": "XI",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1793,
+   "months": "VII–X",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1793,
+   "months": "XI",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1794,
+   "months": "I–XI",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1795,
+   "months": "I–XII",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1796,
+   "months": "III–VIII",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1797,
+   "months": "I–II",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1797,
+   "months": "IV–X",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1798,
+   "months": "I–V",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1798,
+   "months": "VIII–XII",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1799,
+   "months": "I–IV",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1799,
+   "months": "IV–VIII",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1799,
+   "months": "IX–XII",
+   "place": "Břehy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1798,
+   "months": "VII–XII",
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1787,
+   "months": "III–X",
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1796,
+   "months": "VI–X",
+   "place": "Lohenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1797,
+   "months": "I–V",
+   "place": "Lohenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1799,
+   "months": "IV–XII",
+   "place": "Lohenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1790,
+   "months": "IV–X",
+   "place": "Lohenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1791,
+   "months": "I–IV",
+   "place": "Lohenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1791,
+   "months": "VI–VII",
+   "place": "Lohenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1792,
+   "months": "II",
+   "place": "Lohenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1792,
+   "months": "V–XII",
+   "place": "Lohenice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1793,
+   "months": "II–VII",
+   "place": "Lohenice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Břehy jsou na sn. 187–206, pak Benešovice a Lohenice.",
+  "Lohenice nejsou v pořadí let: pozdější roky jsou na sn. 208–210, dřívější na sn. 215–217. Dva křty z Lohenic z roku 1799 jsou v oddílu Břehy na sn. 205.",
+  "Rejstřík k této knize je v samostatném svazku 1831.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

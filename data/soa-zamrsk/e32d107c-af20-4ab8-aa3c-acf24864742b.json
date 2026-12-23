@@ -1,0 +1,1110 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e32d107c-af20-4ab8-aa3c-acf24864742b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e32d107c-af20-4ab8-aa3c-acf24864742b",
+ "signature": "4416",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Chrtníky",
+  "Jedousov",
+  "Lepějovice",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Veselí": 180645
+ },
+ "records": {
+  "Z": "1851–1900"
+ },
+ "scans": 95,
+ "language": "čeština",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "3–37",
+   "type": "Z",
+   "place": "Veselí",
+   "years": "1851–1900"
+  },
+  {
+   "scans": "38–64",
+   "type": "Z",
+   "place": "Chrtníky",
+   "years": "1851–1900"
+  },
+  {
+   "scans": "65–67",
+   "type": "Z",
+   "place": "Jedousov",
+   "years": "1894–1900"
+  },
+  {
+   "scans": "68–94",
+   "type": "Z",
+   "place": "Jedousov",
+   "years": "1851–1894"
+  }
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1851,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1852,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1853,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1854,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1855,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1856,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1857,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1858,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1859,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1860,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1860,
+   "place": "Veselí",
+   "note": "pokračování",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1861,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1862,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1863,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1864,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1865,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1866,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1867,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1868,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1869,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1870,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1871,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1872,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1873,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1874,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1875,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1876,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1877,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1878,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1879,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1880,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1881,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1882,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1883,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1884,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1885,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1886,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1887,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1888,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1889,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1890,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1891,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1892,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1893,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1894,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1895,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1896,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1897,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1898,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1899,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1900,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1851,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1852,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1853,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1854,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1855,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1856,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1857,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1858,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1859,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1860,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1861,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1862,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1863,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1864,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1865,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1866,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1867,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1868,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1869,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1870,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1871,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1872,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1873,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1874,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1875,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1876,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1877,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1878,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1879,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1880,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1881,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1882,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1883,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1884,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1885,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1886,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1887,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1888,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1889,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1890,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1891,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1892,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1893,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1894,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1895,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1896,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1897,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1898,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1851,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1852,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1853,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1854,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1855,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1856,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1857,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1858,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1859,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1860,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1861,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1862,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1863,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1864,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1865,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1866,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1867,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1868,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1869,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1870,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1871,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1872,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1873,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1874,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1875,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1876,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1877,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1878,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1879,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1880,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1881,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1882,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1883,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1884,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1885,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1886,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1887,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1888,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1889,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1890,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1891,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1892,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1893,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1894,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1895,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1896,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1897,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1898,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1899,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1900,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je dělená po obcích. Bod je na snímku, kde v dané obci začíná nový rok.",
+  "Jedousov je ve dvou částech: snímky 68–94 (1851–7/1894), pokračování od října 1894 na snímcích 65–67 (strana 134).",
+  "Snímek 64 (Chrtníky od roku 1898) tu není zmapovaný."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

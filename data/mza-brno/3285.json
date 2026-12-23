@@ -1,0 +1,175 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3285",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3285",
+ "signature": "417",
+ "parish": "Křtiny",
+ "district": "Blansko",
+ "places": [
+  "Křtiny"
+ ],
+ "place_codes": {
+  "Křtiny": 76732
+ },
+ "records": {
+  "N": "1753–1770",
+  "O": "1753–1771",
+  "Z": "1753–1771"
+ },
+ "scans": 222,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1760,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1760,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1763,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1764,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1765,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1766,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1767,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1767,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1769,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1769,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1770,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1753,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1754,
+   "months": "V–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1759,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1759,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1760,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1761,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1762,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1765,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1766,
+   "months": "III",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

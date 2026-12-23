@@ -1,0 +1,499 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d8a85d6a-9080-4611-8a3b-3efa487e1c82",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d8a85d6a-9080-4611-8a3b-3efa487e1c82",
+ "signature": "R 8-8282",
+ "parish": "evangelická fara Horní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Dolní Sloupnice",
+  "Horní Sloupnice",
+  "Džbánov",
+  "Voděrady",
+  "Jehnědí",
+  "Skořenice"
+ ],
+ "place_codes": {
+  "Dolní Sloupnice": 30171,
+  "Horní Sloupnice": 44121,
+  "Džbánov": 34339,
+  "Voděrady": 184233,
+  "Jehnědí": 58190,
+  "Skořenice": 148521
+ },
+ "records": {
+  "N": "1813–1829",
+  "O": "1813–1842",
+  "Z": "1813–1838",
+  "iN": "1813–1829",
+  "iO": "1813–1842",
+  "iZ": "1813–1838"
+ },
+ "scans": 221,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1814,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1815,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1817,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1818,
+   "months": "I",
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1818,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1819,
+   "months": "I",
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1819,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1820,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1820,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1821,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1823,
+   "months": "XII",
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1824,
+   "months": "I–V",
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1825,
+   "months": "V–IX",
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1829,
+   "months": "IV",
+   "note": "vlevo, ves v nadpisu nevyplněná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1828,
+   "months": "XII",
+   "place": "Horní Sloupnice",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1813,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1814,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1816,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1817,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1817,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1818,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1819,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1820,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1822,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1824,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1825,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1826,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1827,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1828,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1829,
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1834,
+   "months": "II",
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1835,
+   "months": "XI",
+   "place": "Dolní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1836,
+   "months": "XI",
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1837,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1823,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1824,
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1825,
+   "months": "I",
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1832,
+   "months": "III–XI",
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1842,
+   "months": "IX",
+   "place": "Horní Sloupnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1830,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1831,
+   "months": "I",
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1839,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1841,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1842,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1843,
+   "place": "Voděrady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1828,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1830,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1832,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1833,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1826,
+   "months": "VIII–X",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1827,
+   "months": "II–III",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1814,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1815,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1816,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1817,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1818,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1819,
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1823,
+   "place": "Skořenice",
+   "note": "vpravo, i okolní vsi",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "iN",
+   "year": 1813,
+   "year_to": 1829,
+   "letters": "H, Ch, J, K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 216,
+   "type": "iO",
+   "year": 1813,
+   "year_to": 1842,
+   "letters": "H, Ch, J, K, L, M, N, O, P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "iZ",
+   "year": 1813,
+   "year_to": 1838,
+   "letters": "P, R, S, Š, T, V, Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Každá ves má vlastní oddíl narozených, oddaných i zemřelých. Přehled obcí a stran je v knize R 8-8281 na snímku 217.",
+  "Rejstříky na konci knihy jsou jen seznamy jmen se stranou, bez let."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

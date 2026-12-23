@@ -1,0 +1,190 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e6105c01-77c5-4245-bf15-1426fc8a10e1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e6105c01-77c5-4245-bf15-1426fc8a10e1",
+ "signature": "1400",
+ "parish": "Dříteč",
+ "district": "Pardubice",
+ "places": [
+  "Dříteč",
+  "Bukovina nad Labem",
+  "Újezd u Sezemic",
+  "Bohumileč",
+  "Dražkov",
+  "Němčice",
+  "Hrobice"
+ ],
+ "place_codes": {
+  "Dříteč": 33120,
+  "Bukovina nad Labem": 16055,
+  "Újezd u Sezemic": 173665,
+  "Bohumileč": 6351,
+  "Dražkov": 32247,
+  "Němčice": 137189,
+  "Hrobice": 48232
+ },
+ "records": {
+  "N": "1808–1823"
+ },
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1818,
+   "months": "II–XI",
+   "place": "Bukovina nad Labem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1816,
+   "months": "VII",
+   "place": "Újezd u Sezemic",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1817,
+   "months": "III–V",
+   "place": "Újezd u Sezemic",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1821,
+   "months": "II",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1822,
+   "months": "I–III",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1820,
+   "months": "IV–VII",
+   "place": "Dražkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1820,
+   "months": "IX–XII",
+   "place": "Němčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1821,
+   "months": "IV",
+   "place": "Němčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1817,
+   "months": "IV–XII",
+   "place": "Hrobice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1818,
+   "months": "III",
+   "place": "Hrobice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1818,
+   "months": "VII",
+   "place": "Hrobice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1819,
+   "months": "II–VII",
+   "place": "Hrobice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1819,
+   "months": "IX–X",
+   "place": "Hrobice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1820,
+   "months": "II–IV",
+   "place": "Hrobice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1820,
+   "months": "VI–IX",
+   "place": "Hrobice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1821,
+   "months": "V–IX",
+   "place": "Hrobice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1821,
+   "months": "XII",
+   "place": "Hrobice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1822,
+   "months": "III–V",
+   "place": "Hrobice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Každá ves má vlastní oddíl, jméno vsi je v záhlaví vpravo.",
+  "Archiv uvádí i Borek a Zástavu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -7,7 +7,8 @@
  "signature": "Mirošov 27, Matrika zemřelých Index zemřelých",
  "parish": "Mirošov",
  "records": {
-  "Z": "1889"
+  "Z": "1884–1897",
+  "iZ": "1884–1897"
  },
  "points": [
   {
@@ -16,15 +17,156 @@
    "year": 1889,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 208,
+   "type": "iZ",
+   "year": 1886,
+   "year_to": 1895,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "iZ",
+   "year": 1884,
+   "year_to": 1889,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "iZ",
+   "year": 1890,
+   "year_to": 1897,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "iZ",
+   "year": 1884,
+   "year_to": 1896,
+   "letters": "Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "iZ",
+   "year": 1889,
+   "year_to": 1895,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "iZ",
+   "year": 1885,
+   "year_to": 1896,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "iZ",
+   "year": 1896,
+   "year_to": 1897,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 219,
+   "type": "iZ",
+   "year": 1884,
+   "year_to": 1890,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 219,
+   "type": "iZ",
+   "year": 1892,
+   "year_to": 1897,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 221,
+   "type": "iZ",
+   "year": 1884,
+   "year_to": 1893,
+   "letters": "T–U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 221,
+   "type": "iZ",
+   "year": 1891,
+   "year_to": 1897,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 222,
+   "type": "iZ",
+   "year": 1884,
+   "year_to": 1889,
+   "letters": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 222,
+   "type": "iZ",
+   "year": 1890,
+   "year_to": 1897,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 222,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1897,
+   "letters": "U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 223,
+   "type": "iZ",
+   "year": 1884,
+   "year_to": 1896,
+   "letters": "Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 223,
+   "type": "iZ",
+   "year": 1889,
+   "year_to": 1897,
+   "letters": "V",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Rejstřík celé farnosti po písmenech a letech.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "chronological",
+ "places": [
+  "Mirošov"
+ ],
+ "scans": 224
 }

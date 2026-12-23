@@ -74,6 +74,35 @@
    "type": "O",
    "year": 1780,
    "by": "vmachek"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1771,
+   "months": "I–VII",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1772,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1775,
+   "months": "III–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1776,
+   "months": "I–V",
+   "by": "ochaloup"
   }
  ],
  "sources": [
@@ -84,6 +113,28 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Havlíčkův Brod",
+ "language": "latina",
+ "order": "chronological",
+ "places": [
+  "Horní Studenec",
+  "Hudeč",
+  "Nový Studenec",
+  "Podmoklany",
+  "Rovný",
+  "Stružinec",
+  "Údavy",
+  "Zálesí"
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Údaj archivu uvádí i Odraneč a Sychrov.",
+  "Úmrtí na sn. 40: rok podle návaznosti."
  ]
 }

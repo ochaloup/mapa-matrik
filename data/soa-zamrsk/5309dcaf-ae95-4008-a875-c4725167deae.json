@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5309dcaf-ae95-4008-a875-c4725167deae",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5309dcaf-ae95-4008-a875-c4725167deae",
+ "signature": "3255",
+ "parish": "Ústí nad Orlicí",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Ústí nad Orlicí",
+  "Hylváty",
+  "Kerhartice",
+  "Dlouhá Třebová"
+ ],
+ "place_codes": {
+  "Ústí nad Orlicí": 411361,
+  "Hylváty": 175331,
+  "Kerhartice": 175340,
+  "Dlouhá Třebová": 26506
+ },
+ "records": {
+  "iO": "1700–1826",
+  "iZ": "1700–1826"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 44,
+   "type": "iO",
+   "year": 1706,
+   "year_to": 1822,
+   "place": "Hylváty",
+   "letters": "P, R, S, T, U, W, Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iZ",
+   "year": 1710,
+   "year_to": 1767,
+   "place": "Hylváty",
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iZ",
+   "year": 1739,
+   "year_to": 1823,
+   "place": "Hylváty",
+   "letters": "S",
+   "note": "písmeno začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "iZ",
+   "year": 1706,
+   "year_to": 1820,
+   "place": "Hylváty",
+   "letters": "U, V, W, Z",
+   "note": "vlevo, konec zemřelých",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iZ",
+   "year": 1706,
+   "year_to": 1821,
+   "place": "Kerhartice",
+   "letters": "D, F, G, H, J, K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "iZ",
+   "year": 1707,
+   "year_to": 1823,
+   "place": "Kerhartice",
+   "letters": "K, M, P, R, S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "iO",
+   "year": 1706,
+   "year_to": 1822,
+   "place": "Dlouhá Třebová",
+   "letters": "B, C, D, E, F, G, H",
+   "note": "vpravo, začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iO",
+   "year": 1706,
+   "year_to": 1822,
+   "place": "Dlouhá Třebová",
+   "letters": "J-S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Rejstřík je dělený po obcích, uvnitř podle písmen a let. Uvádí označení knihy, rok a stranu.",
+  "Číslo listu tužkou dole = snímek − 3."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

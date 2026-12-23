@@ -1,0 +1,606 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "95780c23-8288-486b-8e11-b40e8dcaa3df",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/95780c23-8288-486b-8e11-b40e8dcaa3df",
+ "signature": "9010",
+ "parish": "Pardubice",
+ "district": "Pardubice",
+ "places": [
+  "Pardubice"
+ ],
+ "place_codes": {},
+ "records": {
+  "Z": "1939–1943"
+ },
+ "language": "čeština, němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1941,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1941,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1941,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1941,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1941,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1941,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1941,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1941,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1941,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1941,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1941,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1941,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1941,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1941,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1941,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1941,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1941,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1942,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1942,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1942,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1942,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1942,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1942,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1942,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1942,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1942,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1942,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1942,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1942,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1942,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1942,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1942,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1942,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1942,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1942,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1942,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1942,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1942,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1942,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1942,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1942,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1942,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1942,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1942,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1942,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1942,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1942,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1942,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1942,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1942,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1942,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1942,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1942,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1942,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1942,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1942,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1942,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1942,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1942,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1942,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1942,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1942,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1942,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Část úmrtí z června a července 1942 je zapsaná dodatečně, na snímcích 156–168 mezi zápisy z července až září.",
+  "Snímky 189–191 ukazují stejnou dvoustranu jako snímek 188, jen s odklopenými vloženými lístky."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

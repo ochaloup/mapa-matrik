@@ -1,0 +1,148 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3a2d832d-ce51-40b1-b488-180357a5fb69",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3a2d832d-ce51-40b1-b488-180357a5fb69",
+ "signature": "1266",
+ "parish": "Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Džbánov": 34339
+ },
+ "records": {
+  "N": "1784–1827"
+ },
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1796,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1798,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1799,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1800,
+   "months": "IX–XI",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1801,
+   "months": "I",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1806,
+   "months": "III–X",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1807,
+   "months": "II",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1807,
+   "months": "II–XII",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1808,
+   "months": "I–X",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1809,
+   "months": "II–III",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1812,
+   "months": "III–VI",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1813,
+   "months": "III–VIII",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1826,
+   "months": "VII–XI",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1827,
+   "months": "I",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Horní a Dolní Sloupnice jsou zapsané společně, Džbánov má vlastní oddíl i číslování stran (Pag. = snímek − 191).",
+  "Zapsaní jsou i evangelíci.",
+  "Archiv uvádí i Vlčkov (1784–1809) a Končiny (1784–1815). Zápisy 1784–1801 jsou podle archivu duplicitní se sign. 3125."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

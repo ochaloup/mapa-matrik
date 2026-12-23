@@ -1,0 +1,319 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-5",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/5",
+ "parish": "Bílá",
+ "district": "Liberec",
+ "places": [
+  "Bílá",
+  "Český Dub"
+ ],
+ "place_codes": {
+  "Bílá": 3883
+ },
+ "records": {
+  "N": "1745–1764",
+  "O": "1745–1764"
+ },
+ "scans": 319,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1747,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1747,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1747,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1747,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1747,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1747,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1747,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1747,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1747,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1748,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1748,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1748,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1749,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1750,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1750,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1750,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1750,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1751,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1752,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1752,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1753,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1754,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1754,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1760,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1764,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 236,
+   "type": "O",
+   "year": 1747,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1748,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1750,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 266,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1761,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 303,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1764,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 306,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1764,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 307,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1764,
+   "letters": "F–K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 308,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1764,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 309,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1764,
+   "letters": "K–M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1764,
+   "letters": "M–N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 311,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1764,
+   "letters": "N–P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 312,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1764,
+   "letters": "P–R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 313,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1764,
+   "letters": "R–S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 315,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1764,
+   "letters": "S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty do sn. 300, sňatky asi od sn. 230, abecední rejstřík křtů od sn. 303. Křty z okolí Českého Dubu.",
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

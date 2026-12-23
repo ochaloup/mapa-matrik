@@ -1,0 +1,126 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "031bd73c-a3b2-4dae-94c7-e64b5ec85eaa",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/031bd73c-a3b2-4dae-94c7-e64b5ec85eaa",
+ "signature": "1545",
+ "parish": "Rosice",
+ "district": "Pardubice",
+ "places": [
+  "Rosice",
+  "Trnová",
+  "Doubravice",
+  "Ohrazenice",
+  "Hrádek",
+  "Pohránov",
+  "Rybitví",
+  "Blatník"
+ ],
+ "place_codes": {
+  "Rosice": 141208,
+  "Trnová": 117951,
+  "Doubravice": 147371,
+  "Ohrazenice": 109321,
+  "Hrádek": 47333,
+  "Pohránov": 153061,
+  "Rybitví": 143855
+ },
+ "records": {
+  "iN": "1784–1837",
+  "iO": "1784–1837",
+  "iZ": "1784–1837"
+ },
+ "scans": 77,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1837,
+   "letters": "H",
+   "note": "bez let",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1829,
+   "year_to": 1835,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "year": 1813,
+   "year_to": 1819,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "iN",
+   "year": 1819,
+   "year_to": 1826,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1826,
+   "year_to": 1829,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "year": 1829,
+   "year_to": 1832,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1832,
+   "year_to": 1834,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "year": 1834,
+   "year_to": 1837,
+   "letters": "K",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1837,
+   "letters": "P",
+   "note": "začátek písmene, bez let",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Společný rejstřík oddaných, pokřtěných a zemřelých. Každý druh má u jména vlastní sloupec se stranou, body jsou proto zapsané jen u křtů.",
+  "Starší část nemá roky, jen ves a stranu.",
+  "Číslo folia tužkou = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

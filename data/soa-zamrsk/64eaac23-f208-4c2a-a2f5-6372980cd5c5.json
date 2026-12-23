@@ -1,0 +1,205 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "64eaac23-f208-4c2a-a2f5-6372980cd5c5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/64eaac23-f208-4c2a-a2f5-6372980cd5c5",
+ "signature": "885",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Heřmanův Městec",
+  "Klešice",
+  "Kostelec u Heřmanova Městce",
+  "Licomělice",
+  "Načešice",
+  "Rozhovice",
+  "Úherčice",
+  "Vyžice",
+  "Morašice",
+  "Stolany"
+ ],
+ "place_codes": {
+  "Heřmanův Městec": 38733,
+  "Klešice": 66168,
+  "Kostelec u Heřmanova Městce": 70262,
+  "Licomělice": 101036,
+  "Načešice": 101044,
+  "Rozhovice": 142247,
+  "Úherčice": 172791,
+  "Vyžice": 189031,
+  "Morašice": 98361,
+  "Stolany": 151971
+ },
+ "records": {
+  "iZ": "1661–1811"
+ },
+ "scans": 111,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iZ",
+   "year": 1711,
+   "year_to": 1732,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iZ",
+   "year": 1732,
+   "year_to": 1750,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iZ",
+   "year": 1751,
+   "year_to": 1770,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iZ",
+   "year": 1771,
+   "year_to": 1786,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iZ",
+   "year": 1800,
+   "year_to": 1811,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iZ",
+   "year": 1714,
+   "year_to": 1733,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iZ",
+   "year": 1733,
+   "year_to": 1750,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1750,
+   "year_to": 1761,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "year": 1696,
+   "year_to": 1719,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iZ",
+   "year": 1720,
+   "year_to": 1732,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iZ",
+   "year": 1732,
+   "year_to": 1741,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "iZ",
+   "year": 1741,
+   "year_to": 1751,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "iZ",
+   "year": 1751,
+   "year_to": 1761,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iZ",
+   "year": 1761,
+   "year_to": 1768,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iZ",
+   "year": 1768,
+   "year_to": 1775,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "iZ",
+   "year": 1775,
+   "year_to": 1783,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iZ",
+   "year": 1783,
+   "year_to": 1791,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iZ",
+   "year": 1791,
+   "year_to": 1799,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iZ",
+   "year": 1799,
+   "year_to": 1805,
+   "letters": "K",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík úmrtí podle písmen, uvnitř písmene po letech. U jména je zkratka vsi.",
+  "Číslo folia tužkou = snímek − 2. Podle archivu jsou fol. 79–87 vevázána obráceně.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

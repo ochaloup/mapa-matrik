@@ -1,0 +1,680 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-29",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/29",
+ "parish": "Bílá",
+ "district": "Liberec",
+ "places": [
+  "Bílá",
+  "Letařovice",
+  "Bohumileč",
+  "Březová",
+  "Chvalčovice",
+  "Klamorna",
+  "Libíč",
+  "Loukovičky",
+  "Podjestřábí",
+  "Hradčany",
+  "Trávníček"
+ ],
+ "place_codes": {
+  "Bílá": 3883,
+  "Letařovice": 46663,
+  "Bohumileč": 82775,
+  "Březová": 187119,
+  "Chvalčovice": 46655,
+  "Klamorna": 408310,
+  "Libíč": 82783,
+  "Loukovičky": 22870,
+  "Podjestřábí": 408522,
+  "Hradčany": 46647,
+  "Trávníček": 46671
+ },
+ "records": {
+  "Z": "1826–1884"
+ },
+ "scans": 282,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1877,
+   "year_to": 1880,
+   "place": "Letařovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1829,
+   "year_to": 1831,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1831,
+   "year_to": 1834,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1834,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1836,
+   "year_to": 1838,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1838,
+   "year_to": 1839,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1839,
+   "year_to": 1840,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1840,
+   "year_to": 1842,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1848,
+   "year_to": 1850,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1859,
+   "year_to": 1861,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1870,
+   "year_to": 1873,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1876,
+   "year_to": 1878,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1884,
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1837,
+   "year_to": 1839,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1840,
+   "year_to": 1841,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1841,
+   "year_to": 1844,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1844,
+   "year_to": 1845,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1845,
+   "year_to": 1848,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1848,
+   "year_to": 1851,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1851,
+   "year_to": 1855,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1855,
+   "year_to": 1856,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1857,
+   "year_to": 1858,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1858,
+   "year_to": 1860,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1860,
+   "year_to": 1862,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1862,
+   "year_to": 1863,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1863,
+   "year_to": 1866,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1866,
+   "year_to": 1868,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1868,
+   "year_to": 1869,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1869,
+   "year_to": 1871,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1871,
+   "year_to": 1873,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1873,
+   "year_to": 1874,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1874,
+   "year_to": 1876,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1877,
+   "year_to": 1878,
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1827,
+   "year_to": 1829,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1830,
+   "year_to": 1834,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1835,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1839,
+   "year_to": 1843,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1846,
+   "year_to": 1848,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1848,
+   "year_to": 1852,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1852,
+   "year_to": 1856,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1865,
+   "year_to": 1867,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1868,
+   "year_to": 1869,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1869,
+   "year_to": 1871,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1871,
+   "year_to": 1873,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1873,
+   "year_to": 1874,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1874,
+   "year_to": 1876,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1876,
+   "year_to": 1877,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1877,
+   "year_to": 1879,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1879,
+   "year_to": 1881,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1882,
+   "year_to": 1884,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1884,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1884,
+   "place": "Podhora",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1832,
+   "place": "Podhora",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1864,
+   "year_to": 1866,
+   "place": "Podhora",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1831,
+   "place": "Chvalčovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1835,
+   "year_to": 1838,
+   "place": "Chvalčovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1843,
+   "year_to": 1847,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1877,
+   "year_to": 1879,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1853,
+   "year_to": 1863,
+   "place": "Klamorna",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1828,
+   "place": "Loukovičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1866,
+   "year_to": 1868,
+   "place": "Loukovičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1828,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1840,
+   "year_to": 1843,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1843,
+   "year_to": 1846,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1846,
+   "year_to": 1849,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1848,
+   "year_to": 1856,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1857,
+   "year_to": 1860,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1867,
+   "year_to": 1872,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1872,
+   "year_to": 1875,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1876,
+   "year_to": 1877,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1878,
+   "year_to": 1880,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1880,
+   "year_to": 1884,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1884,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1848,
+   "year_to": 1855,
+   "place": "Radvanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1877,
+   "year_to": 1879,
+   "place": "Radvanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1853,
+   "year_to": 1855,
+   "place": "Hradčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1884,
+   "place": "Hradčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1863,
+   "year_to": 1865,
+   "place": "Trávníček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1851,
+   "year_to": 1863,
+   "place": "Podjestřábí",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl. Asi do roku 1849 německy, potom česky.",
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

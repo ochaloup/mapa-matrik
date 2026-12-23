@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-22",
+ "signature": "Dýšina 22",
+ "parish": "Dýšina",
+ "district": "Plzeň-město",
+ "places": [
+  "Dýšina"
+ ],
+ "place_codes": {
+  "Dýšina": 34282
+ },
+ "records": {
+  "Z": "1894–1914",
+  "iZ": "1894–1914"
+ },
+ "scans": 240,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 207,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1899,
+   "letters": "Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "iZ",
+   "year": 1899,
+   "year_to": 1908,
+   "letters": "Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "iZ",
+   "year": 1896,
+   "year_to": 1914,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "iZ",
+   "year": 1908,
+   "year_to": 1914,
+   "letters": "Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1904,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1897,
+   "letters": "H",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "iZ",
+   "year": 1909,
+   "year_to": 1914,
+   "letters": "H",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1914,
+   "letters": "Ch",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 222,
+   "type": "iZ",
+   "year": 1900,
+   "year_to": 1912,
+   "letters": "M",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 222,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1898,
+   "letters": "N",
+   "note": "vpravo",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík je společný pro celou farnost.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-46",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-46",
+ "signature": "Vejprnice 46",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Vejprnice"
+ ],
+ "place_codes": {
+  "Vejprnice": 177555
+ },
+ "records": {
+  "iZ": "1913–1949"
+ },
+ "scans": 64,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iZ",
+   "year": 1929,
+   "year_to": 1941,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iZ",
+   "year": 1913,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "iZ",
+   "year": 1918,
+   "year_to": 1944,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iZ",
+   "year": 1945,
+   "year_to": 1949,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iZ",
+   "year": 1913,
+   "year_to": 1916,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iZ",
+   "year": 1925,
+   "year_to": 1935,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iZ",
+   "year": 1935,
+   "year_to": 1943,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iZ",
+   "year": 1943,
+   "year_to": 1949,
+   "letters": "H",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík zemřelých celé farnosti.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

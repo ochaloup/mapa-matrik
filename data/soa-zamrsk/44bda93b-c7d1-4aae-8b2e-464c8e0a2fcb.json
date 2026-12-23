@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "44bda93b-c7d1-4aae-8b2e-464c8e0a2fcb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/44bda93b-c7d1-4aae-8b2e-464c8e0a2fcb",
+ "signature": "1691",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička"
+ ],
+ "place_codes": {},
+ "records": {
+  "iZ": "1837–1857"
+ },
+ "scans": 50,
+ "language": "latina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iZ",
+   "year": 1837,
+   "year_to": 1841,
+   "letters": "B",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iZ",
+   "year": 1837,
+   "year_to": 1848,
+   "letters": "G",
+   "note": "začátek písmene, vlevo konec F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iZ",
+   "year": 1837,
+   "year_to": 1839,
+   "letters": "M",
+   "note": "začátek písmene, vlevo konec L 1847-1857",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iZ",
+   "year": 1851,
+   "year_to": 1856,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iZ",
+   "year": 1837,
+   "year_to": 1841,
+   "letters": "P",
+   "note": "začátek písmene, vlevo konec K 1856-1857",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "iZ",
+   "year": 1842,
+   "year_to": 1850,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iZ",
+   "year": 1850,
+   "year_to": 1857,
+   "letters": "P",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iZ",
+   "year": 1837,
+   "year_to": 1846,
+   "letters": "R",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík zemřelých podle písmen, uvnitř písmene po letech.",
+  "Na konci písmene P je i zápis z února 1858.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

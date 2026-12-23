@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e97ba645-eb25-4599-b769-9cb3600742ad",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e97ba645-eb25-4599-b769-9cb3600742ad",
+ "signature": "1818",
+ "parish": "Přelouč",
+ "district": "Pardubice",
+ "places": [
+  "Přelouč",
+  "Lhota",
+  "Jankovice"
+ ],
+ "place_codes": {
+  "Přelouč": 410519,
+  "Lhota": 81116,
+  "Jankovice": 56804
+ },
+ "records": {
+  "O": "1786–1799"
+ },
+ "scans": 59,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1786,
+   "months": "II",
+   "place": "Jankovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1787,
+   "months": "I",
+   "place": "Jankovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1789,
+   "place": "Jankovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1790,
+   "months": "I",
+   "place": "Jankovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1790,
+   "months": "II–IX",
+   "place": "Jankovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1793,
+   "months": "V",
+   "place": "Jankovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1794,
+   "months": "V–IX",
+   "place": "Jankovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1796,
+   "months": "I–VIII",
+   "place": "Jankovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1798,
+   "months": "XI",
+   "place": "Jankovice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Na sn. 46 jsou i sňatky z roku 1791 nebo 1792, rok je nečitelný.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

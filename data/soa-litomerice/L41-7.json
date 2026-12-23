@@ -1,0 +1,399 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L41-7",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L41/7",
+ "parish": "Hodkovice nad Mohelkou",
+ "district": "Liberec",
+ "places": [
+  "Hodkovice nad Mohelkou",
+  "Záskalí",
+  "Žďárek",
+  "Petrašovice",
+  "Kohoutovice",
+  "Kocourov",
+  "Vrchovina",
+  "Třtí",
+  "Sedlejovice",
+  "Jílové",
+  "Bezděčín",
+  "Pelíkovice",
+  "Rydvaltice"
+ ],
+ "place_codes": {
+  "Hodkovice nad Mohelkou": 40347,
+  "Záskalí": 40363,
+  "Petrašovice": 119644,
+  "Kohoutovice": 119636,
+  "Kocourov": 408328,
+  "Vrchovina": 138355,
+  "Třtí": 138347,
+  "Sedlejovice": 138339,
+  "Jílové": 3417,
+  "Žďárek": 40371,
+  "Bezděčín": 3409
+ },
+ "records": {
+  "N": "1788–1799"
+ },
+ "scans": 266,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1790,
+   "months": "V–VI",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1794,
+   "months": "I–III",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1797,
+   "months": "III–IV",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1790,
+   "months": "IV–VIII",
+   "place": "Záskalí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1794,
+   "months": "III–IX",
+   "place": "Záskalí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1797,
+   "months": "X–XII",
+   "place": "Záskalí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1798,
+   "months": "I–II",
+   "place": "Záskalí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1799,
+   "months": "V–VIII",
+   "place": "Záskalí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1791,
+   "months": "V–XII",
+   "place": "Žďárek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1792,
+   "months": "I–IX",
+   "place": "Žďárek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1791,
+   "months": "X–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1792,
+   "months": "I–XI",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1796,
+   "months": "I–IX",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1796,
+   "months": "X–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1797,
+   "months": "I–IX",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1797,
+   "months": "X–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1798,
+   "months": "I–V",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1799,
+   "months": "I–XI",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1791,
+   "months": "III–XII",
+   "place": "Kohoutovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1792,
+   "place": "Kohoutovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1793,
+   "months": "I–V",
+   "place": "Kohoutovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1796,
+   "months": "III–XII",
+   "place": "Kohoutovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1797,
+   "place": "Kohoutovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1798,
+   "months": "I–XI",
+   "place": "Kohoutovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1788,
+   "months": "II–XII",
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1789,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1790,
+   "months": "I–X",
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1792,
+   "months": "III–XII",
+   "place": "Vrchovina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1793,
+   "place": "Vrchovina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1794,
+   "months": "I–VI",
+   "place": "Vrchovina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1799,
+   "months": "V–XII",
+   "place": "Třtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1795,
+   "months": "II–XII",
+   "place": "Sedlejovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1796,
+   "months": "I",
+   "place": "Sedlejovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1793,
+   "months": "I–VIII",
+   "place": "Jílové",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1790,
+   "months": "I–XI",
+   "place": "Bezděčín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1788,
+   "months": "II–XI",
+   "place": "Pelíkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1798,
+   "months": "I–VIII",
+   "place": "Pelíkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1791,
+   "months": "IX–XII",
+   "place": "Rydvaltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1792,
+   "place": "Rydvaltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1793,
+   "place": "Rydvaltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1794,
+   "place": "Rydvaltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1795,
+   "place": "Rydvaltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1796,
+   "place": "Rydvaltice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1797,
+   "months": "I",
+   "place": "Rydvaltice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Žďárek (v nadpisu Schwarigen ?) a Bezděčín (Böhsching) jsou určeny s nejistotou. Na sn. 110 je jediný, přeškrtnutý zápis z prosince 1814.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

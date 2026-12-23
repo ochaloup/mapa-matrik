@@ -7,9 +7,59 @@
  "signature": "Rokycany 20, Matrika oddaných Index oddaných",
  "parish": "Rokycany",
  "records": {
-  "O": "1785–1787"
+  "O": "1785–1804"
  },
  "points": [
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1798,
+   "months": "XI",
+   "place": "Rokycany",
+   "note": "předměstí Kameny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1799,
+   "months": "I–VI",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1800,
+   "months": "VII",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1802,
+   "months": "VIII",
+   "place": "Rokycany",
+   "note": "předměstí Kameny",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1785,
+   "months": "I–IX",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1786,
+   "months": "I–XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
   {
    "scan": 62,
    "type": "O",
@@ -18,20 +68,150 @@
    "by": "pe-pan"
   },
   {
+   "scan": 62,
+   "type": "O",
+   "year": 1788,
+   "months": "III–XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1790,
+   "months": "I",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1790,
+   "months": "IV",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1793,
+   "months": "IV–XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1794,
+   "months": "XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
    "scan": 69,
    "type": "O",
    "year": 1785,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1801,
+   "months": "V–IX",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1802,
+   "months": "I",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1793,
+   "months": "I–XI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1794,
+   "months": "I–VII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1795,
+   "months": "I",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1785,
+   "months": "IV–X",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1789,
+   "months": "II–X",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1793,
+   "months": "II",
+   "place": "Kocanda",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Ves nadepsaná Augezd je dnešní Kamenný Újezd.",
+  "Části Rokycan nadepsané Pátek (Pražské předměstí) a Kameny jsou vedené pod obcí Rokycany.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Rokycany",
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kamenný Újezd",
+  "Kocanda"
  ]
 }

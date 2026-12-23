@@ -1,0 +1,201 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5d32641e-7fdb-4f6a-a491-912dec5b6d7c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5d32641e-7fdb-4f6a-a491-912dec5b6d7c",
+ "signature": "1336",
+ "parish": "Litomyšl",
+ "district": "Svitavy",
+ "places": [
+  "Litomyšl"
+ ],
+ "place_codes": {},
+ "records": {
+  "iN": "1622–1784"
+ },
+ "scans": 214,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1627,
+   "year_to": 1639,
+   "letters": "R, Ř",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1706,
+   "year_to": 1709,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "iN",
+   "year": 1635,
+   "year_to": 1644,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "iN",
+   "year": 1656,
+   "year_to": 1664,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "iN",
+   "year": 1692,
+   "year_to": 1700,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "iN",
+   "year": 1701,
+   "year_to": 1712,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "iN",
+   "year": 1712,
+   "year_to": 1720,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "iN",
+   "year": 1720,
+   "year_to": 1727,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "iN",
+   "year": 1768,
+   "year_to": 1774,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "iN",
+   "year": 1685,
+   "year_to": 1727,
+   "letters": "U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "iN",
+   "year": 1629,
+   "year_to": 1636,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "iN",
+   "year": 1661,
+   "year_to": 1668,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "iN",
+   "year": 1690,
+   "year_to": 1693,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "iN",
+   "year": 1704,
+   "year_to": 1709,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "iN",
+   "year": 1709,
+   "year_to": 1712,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "iN",
+   "year": 1712,
+   "year_to": 1716,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "iN",
+   "year": 1716,
+   "year_to": 1718,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "iN",
+   "year": 1726,
+   "year_to": 1729,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "iN",
+   "year": 1738,
+   "year_to": 1741,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "iN",
+   "year": 1781,
+   "year_to": 1783,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1737,
+   "letters": "Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů, písmena R až Ž. Uvnitř písmene jsou zápisy po letech a po původních knihách.",
+  "Číslo folia tužkou = snímek − 3.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

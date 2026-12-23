@@ -12,17 +12,138 @@
  },
  "points": [
   {
+   "scan": 33,
+   "type": "N",
+   "year": 1842,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1843,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1844,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1844,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1844,
+   "months": "IV–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1844,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1844,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1845,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
    "scan": 78,
    "type": "N",
    "year": 1853,
    "months": "VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1854,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1854,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1854,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1855,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1857,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1858,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1859,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1859,
+   "months": "I–III",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Svitavy",
+ "language": "čeština",
+ "order": "chronological",
+ "scans": 144,
+ "notes": [
+  "Kniha křtů jen pro Nová Sídla. Číslo strany vpravo = snímek − 5."
  ]
 }

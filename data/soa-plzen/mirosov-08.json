@@ -7,24 +7,589 @@
  "signature": "Mirošov 08, Matrika narozených Index narozených",
  "parish": "Mirošov",
  "records": {
-  "N": "1811"
+  "N": "1811–1826",
+  "iN": "1811–1826"
  },
  "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1811,
+   "months": "IV–V",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1811,
+   "months": "V–VIII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
   {
    "scan": 4,
    "type": "N",
    "year": 1811,
    "months": "XII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1811,
+   "months": "XII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1812,
+   "months": "I–II",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1815,
+   "months": "II–IV",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1815,
+   "months": "VI–VIII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1815,
+   "months": "IX–XII",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1817,
+   "months": "VII–IX",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1819,
+   "months": "IV–V",
+   "place": "Mirošov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1812,
+   "months": "XI–XII",
+   "place": "Dobřív",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1813,
+   "months": "I–II",
+   "place": "Dobřív",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1826,
+   "months": "V–VIII",
+   "place": "Dobřív",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1820,
+   "months": "V–XII",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1822,
+   "months": "IX",
+   "place": "Pavlovsko",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1823,
+   "months": "X",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1824,
+   "months": "IV–XII",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1825,
+   "months": "XII",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1819,
+   "months": "IX",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1820,
+   "months": "I–IV",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1820,
+   "months": "X",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1821,
+   "months": "II–VII",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1821,
+   "months": "VIII–XI",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1822,
+   "months": "I–II",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1822,
+   "months": "III–X",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1822,
+   "months": "XI–XII",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1823,
+   "months": "II–VII",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1823,
+   "months": "IX–XII",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1824,
+   "months": "I–VI",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1824,
+   "months": "VII–XI",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1825,
+   "months": "I–VI",
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1824,
+   "months": "II–IX",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1825,
+   "months": "I–VIII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1825,
+   "months": "IX–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1826,
+   "months": "I",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1826,
+   "months": "II–VIII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1811,
+   "months": "IV–XI",
+   "place": "Nová Huť",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1812,
+   "months": "II–III",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1812,
+   "months": "V–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1813,
+   "months": "I–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1814,
+   "months": "I–VI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1814,
+   "months": "VII–X",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1815,
+   "months": "III–VI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1815,
+   "months": "VII–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1816,
+   "months": "I–XI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1823,
+   "months": "VIII–XII",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1824,
+   "months": "I–III",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1816,
+   "months": "I–IX",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1817,
+   "months": "I",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1811,
+   "months": "VIII–XII",
+   "place": "Veselá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1812,
+   "months": "I",
+   "place": "Veselá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1817,
+   "months": "XI",
+   "place": "Veselá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1818,
+   "months": "IV–IX",
+   "place": "Veselá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1817,
+   "months": "VI–X",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1818,
+   "months": "I–VI",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1823,
+   "months": "V–XI",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1824,
+   "months": "I–III",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "iN",
+   "year": 1811,
+   "year_to": 1826,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "iN",
+   "year": 1811,
+   "year_to": 1826,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 248,
+   "type": "iN",
+   "year": 1813,
+   "year_to": 1826,
+   "letters": "R",
+   "note": "první zápisy bez roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 249,
+   "type": "iN",
+   "letters": "S",
+   "note": "roky jen u části zápisů",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "iN",
+   "year": 1811,
+   "year_to": 1826,
+   "letters": "T",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "iN",
+   "year": 1820,
+   "year_to": 1826,
+   "letters": "S",
+   "note": "vlevo, konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 251,
+   "type": "iN",
+   "year": 1811,
+   "year_to": 1826,
+   "letters": "U",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 252,
+   "type": "iN",
+   "year": 1811,
+   "year_to": 1820,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 253,
+   "type": "iN",
+   "year": 1811,
+   "year_to": 1826,
+   "letters": "Z",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 253,
+   "type": "iN",
+   "year": 1820,
+   "year_to": 1826,
+   "letters": "W",
+   "note": "vlevo, konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 254,
+   "type": "iN",
+   "year": 1822,
+   "year_to": 1826,
+   "letters": "K",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Nová Huť je v knize česky nebo jako Dorf Neuhütten; dnešní název neověřen.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Oddíl Nová Huť začíná rokem 1811 na snímku 164, roky 1824–1826 jsou před ním na snímcích 160–163."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "by_village",
+ "places": [
+  "Mirošov",
+  "Dobřív",
+  "Hrádek",
+  "Nová Huť",
+  "Pavlovsko",
+  "Příkosice",
+  "Veselá",
+  "Myť"
+ ],
+ "scans": 254
 }

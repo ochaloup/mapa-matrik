@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "20264f93-c695-4d99-9005-836b4b178d85",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/20264f93-c695-4d99-9005-836b4b178d85",
+ "signature": "1579",
+ "parish": "Třebosice",
+ "district": "Pardubice",
+ "places": [
+  "Třebosice",
+  "Staré Jesenčany",
+  "Starý Mateřov",
+  "Popkovice",
+  "Blato",
+  "Dubany",
+  "Dřenice"
+ ],
+ "place_codes": {
+  "Třebosice": 155080,
+  "Staré Jesenčany": 154415,
+  "Starý Mateřov": 155071,
+  "Popkovice": 321311,
+  "Blato": 94366,
+  "Dubany": 155063
+ },
+ "records": {
+  "O": "1784–1822"
+ },
+ "scans": 65,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1808,
+   "months": "II–XI",
+   "place": "Staré Jesenčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1809,
+   "months": "IV",
+   "place": "Staré Jesenčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1810,
+   "months": "X",
+   "place": "Staré Jesenčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1795,
+   "place": "Popkovice",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1801,
+   "months": "IV",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1802,
+   "months": "II–XI",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1803,
+   "months": "V",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1804,
+   "months": "I–II",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1806,
+   "months": "II–VIII",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1808,
+   "months": "II",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1809,
+   "months": "II",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1814,
+   "months": "II",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1814,
+   "months": "IX–X",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1816,
+   "months": "V",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1818,
+   "months": "V",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1818,
+   "months": "VI–XI",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1819,
+   "months": "I",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1819,
+   "months": "II",
+   "place": "Popkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1820,
+   "months": "II",
+   "place": "Popkovice",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1820,
+   "months": "IX",
+   "place": "Blato",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1821,
+   "months": "XI",
+   "place": "Blato",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1822,
+   "months": "VI",
+   "place": "Blato",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1801,
+   "months": "I–XI",
+   "place": "Dubany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1803,
+   "months": "IX",
+   "place": "Dubany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1793,
+   "place": "Dřenice",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

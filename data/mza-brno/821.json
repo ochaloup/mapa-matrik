@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "821",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/821",
+ "signature": "12091",
+ "parish": "Uherské Hradiště",
+ "district": "Uherské Hradiště",
+ "places": [
+  "Uherské Hradiště"
+ ],
+ "place_codes": {
+  "Uherské Hradiště": 412619
+ },
+ "records": {
+  "Z": "1884–1915"
+ },
+ "scans": 369,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1897,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1899,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1900,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1900,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1901,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1901,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1902,
+   "months": "V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

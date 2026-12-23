@@ -1,0 +1,393 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b1310547-a87b-4ea6-959d-ff0a175012b2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b1310547-a87b-4ea6-959d-ff0a175012b2",
+ "signature": "4440",
+ "parish": "Turkovice",
+ "district": "Pardubice",
+ "places": [
+  "Hošťalovice",
+  "Březinka",
+  "Bílý Kámen",
+  "Licomělice",
+  "Holotín"
+ ],
+ "place_codes": {
+  "Holotín": 155578
+ },
+ "records": {
+  "Z": "1784–1875",
+  "iZ": "1784"
+ },
+ "scans": 104,
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1800,
+   "months": "XI",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1802,
+   "months": "V",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1803,
+   "months": "III–V",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1804,
+   "months": "XI",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1805,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1806,
+   "months": "III",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1807,
+   "months": "X",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1809,
+   "months": "XII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1810,
+   "months": "I–VI",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1811,
+   "months": "I–IV",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1812,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1815,
+   "months": "VII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1816,
+   "months": "IV–VI",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1817,
+   "months": "VIII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1817,
+   "months": "XI–XII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1818,
+   "months": "IV–V",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1819,
+   "months": "IV–XI",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1820,
+   "months": "II–VIII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1821,
+   "months": "III–VIII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1822,
+   "months": "V",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1823,
+   "months": "IV",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1824,
+   "months": "VI",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1825,
+   "months": "IV–VIII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1826,
+   "months": "VIII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1827,
+   "months": "XI–XII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1828,
+   "months": "II–VI",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1829,
+   "months": "II–XII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1829,
+   "months": "XII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1830,
+   "months": "II–VII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1831,
+   "months": "III–X",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1832,
+   "months": "I–XII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1833,
+   "months": "V–XI",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1834,
+   "months": "II",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1834,
+   "months": "II–XII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1835,
+   "months": "II–IX",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1835,
+   "months": "XI",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1836,
+   "months": "I–XII",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1837,
+   "months": "I–X",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1837,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1838,
+   "months": "II–X",
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1839,
+   "place": "Holotín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "iZ",
+   "year": 1784,
+   "letters": "A, B, C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "iZ",
+   "year": 1784,
+   "letters": "D, E, F, G, H, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "iZ",
+   "year": 1784,
+   "letters": "K, L, M, N, O, P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "iZ",
+   "year": 1784,
+   "letters": "R, S, T, V, W, Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Do září 1784 společně, potom má každá ves vlastní oddíl.",
+  "Rejstřík na konci (sn. 101–104) začíná rokem 1784 a odkazuje jen na první strany oddílů, konec není uvedený.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

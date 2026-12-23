@@ -1,0 +1,166 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "35325ad5-51ab-4be0-bbf1-502dc92ac7e9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/35325ad5-51ab-4be0-bbf1-502dc92ac7e9",
+ "signature": "7568",
+ "parish": "Pustá Kamenice",
+ "district": "Svitavy",
+ "places": [
+  "Pustá Kamenice"
+ ],
+ "place_codes": {
+  "Pustá Kamenice": 136824
+ },
+ "records": {
+  "N": "1851–1905"
+ },
+ "scans": 211,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1885,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1885,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1885,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1886,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1886,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1886,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1886,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1887,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1887,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1887,
+   "months": "IV–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1887,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1888,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1888,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1888,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1888,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1889,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1889,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1889,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1891,
+   "months": "III",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha jen pro Pustou Kamenici. Číslo strany = snímek − 7 (sn. 126–141).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-20",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-20",
+ "signature": "Starý Plzenec 20",
+ "parish": "Starý Plzenec",
+ "district": "Plzeň-město",
+ "places": [
+  "Starý Plzenec"
+ ],
+ "place_codes": {
+  "Starý Plzenec": 155152
+ },
+ "records": {
+  "O": "1885"
+ },
+ "scans": 240,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1885,
+   "months": "II",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo levé strany = 2 × snímek − 2.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

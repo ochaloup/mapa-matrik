@@ -11,11 +11,627 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "N",
+   "year": 1765,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1765,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1765,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1765,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1765,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1765,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1765,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1765,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1765,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1765,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1765,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1765,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1765,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1765,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1766,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1766,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1766,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1766,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1766,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1766,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1766,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1766,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1766,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1766,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1766,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1766,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1767,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1767,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1767,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1767,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1767,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1767,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1767,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1767,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1767,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1767,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1767,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1767,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1767,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1767,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1767,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1768,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1768,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
    "scan": 46,
    "type": "N",
    "year": 1768,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1768,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1768,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1768,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1768,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1768,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1768,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1768,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1768,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1768,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1768,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1768,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1769,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1769,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1769,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1769,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1769,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1769,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1769,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1769,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1769,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1769,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1769,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1769,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1769,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1769,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1770,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1770,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1770,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1770,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1770,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1770,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1770,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1770,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1770,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1770,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1770,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1770,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1770,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1771,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1771,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1771,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1771,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1771,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1771,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1772,
+   "months": "I",
+   "by": "ochaloup"
   },
   {
    "scan": 90,
@@ -25,11 +641,186 @@
    "by": "pe-pan"
   },
   {
+   "scan": 91,
+   "type": "N",
+   "year": 1772,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1772,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1773,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1773,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1773,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1773,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1773,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1773,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
    "scan": 99,
    "type": "N",
    "year": 1773,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1773,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1774,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1774,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1774,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1774,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1774,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1774,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1774,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1774,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1774,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1775,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1775,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1775,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1775,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1775,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1775,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1775,
+   "months": "XI–XII",
+   "by": "ochaloup"
   },
   {
    "scan": 115,
@@ -39,11 +830,158 @@
    "by": "pe-pan"
   },
   {
+   "scan": 116,
+   "type": "N",
+   "year": 1776,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1776,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1776,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
    "scan": 119,
    "type": "N",
    "year": 1776,
    "months": "V",
    "by": "pe-pan"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1776,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1776,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1776,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1777,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1777,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1777,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1777,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1777,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1777,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1778,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1778,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1778,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1778,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1778,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1778,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1778,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1779,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1779,
+   "months": "II–IV",
+   "by": "ochaloup"
   },
   {
    "scan": 135,
@@ -53,6 +991,41 @@
    "by": "pe-pan"
   },
   {
+   "scan": 136,
+   "type": "N",
+   "year": 1779,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1779,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1779,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1780,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1780,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
    "scan": 140,
    "type": "N",
    "year": 1780,
@@ -60,11 +1033,74 @@
    "by": "pe-pan"
   },
   {
+   "scan": 141,
+   "type": "N",
+   "year": 1780,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
    "scan": 142,
    "type": "N",
    "year": 1780,
    "months": "X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1780,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1781,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1781,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1781,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1781,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1781,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1782,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1782,
+   "months": "I–III",
+   "by": "ochaloup"
   },
   {
    "scan": 151,
@@ -79,6 +1115,363 @@
    "year": 1805,
    "months": "X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1789,
+   "months": "I–IV",
+   "place": "Pavlovsko",
+   "note": "ves není nadepsaná, určena podle rodin",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1790,
+   "months": "VII–X",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1791,
+   "months": "VII",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1792,
+   "months": "IV–XI",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1793,
+   "months": "II–III",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1794,
+   "months": "IV–XII",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1795,
+   "months": "XII",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1796,
+   "months": "I",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1797,
+   "months": "II–X",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1798,
+   "months": "II–VIII",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1799,
+   "months": "VI",
+   "place": "Pavlovsko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 283,
+   "type": "N",
+   "year": 1784,
+   "months": "XI",
+   "note": "začátek oddílu nadepsaného Dorf Neuhütten (dnešní název neověřen), až po snímek 292",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 283,
+   "type": "N",
+   "year": 1785,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 283,
+   "type": "N",
+   "year": 1786,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 283,
+   "type": "N",
+   "year": 1787,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1787,
+   "months": "IV–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1788,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1789,
+   "months": "III–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1790,
+   "months": "III–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1791,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1792,
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1793,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1794,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1795,
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1796,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 286,
+   "type": "N",
+   "year": 1796,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 286,
+   "type": "N",
+   "year": 1797,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 286,
+   "type": "N",
+   "year": 1798,
+   "months": "II–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 286,
+   "type": "N",
+   "year": 1799,
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 286,
+   "type": "N",
+   "year": 1800,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 287,
+   "type": "N",
+   "year": 1800,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 287,
+   "type": "N",
+   "year": 1801,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 287,
+   "type": "N",
+   "year": 1802,
+   "months": "V–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 287,
+   "type": "N",
+   "year": 1803,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 288,
+   "type": "N",
+   "year": 1803,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 288,
+   "type": "N",
+   "year": 1804,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 288,
+   "type": "N",
+   "year": 1805,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 289,
+   "type": "N",
+   "year": 1805,
+   "months": "III–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 289,
+   "type": "N",
+   "year": 1806,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 289,
+   "type": "N",
+   "year": 1807,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1807,
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1808,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 291,
+   "type": "N",
+   "year": 1808,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 291,
+   "type": "N",
+   "year": 1809,
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 291,
+   "type": "N",
+   "year": 1810,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 292,
+   "type": "N",
+   "year": 1810,
+   "months": "II–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 292,
+   "type": "N",
+   "year": 1811,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1804,
+   "months": "VIII–XII",
+   "note": "ves není nadepsaná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1805,
+   "months": "I–X",
+   "by": "ochaloup"
   },
   {
    "scan": 306,
@@ -135,12 +1528,251 @@
    "year": 1807,
    "months": "VIII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1788,
+   "months": "VIII",
+   "place": "Myť",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1789,
+   "months": "IX–XII",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1790,
+   "months": "IV–IX",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1791,
+   "months": "I–III",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1792,
+   "months": "II–VI",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1793,
+   "months": "III–XI",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1794,
+   "months": "XII",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1795,
+   "months": "III",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1796,
+   "months": "II–VII",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1797,
+   "months": "I–XII",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1798,
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1799,
+   "months": "II",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1800,
+   "months": "I",
+   "place": "Myť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 340,
+   "type": "N",
+   "year": 1793,
+   "months": "I–XII",
+   "note": "ves není nadepsaná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 340,
+   "type": "N",
+   "year": 1794,
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1787,
+   "months": "III–XI",
+   "note": "ves není nadepsaná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1788,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1789,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1790,
+   "months": "IV–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1791,
+   "months": "II–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1792,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1793,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 360,
+   "type": "N",
+   "year": 1793,
+   "months": "XI",
+   "place": "Padrť",
+   "note": "ves není nadepsaná, určena podle kmotrů",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 360,
+   "type": "N",
+   "year": 1794,
+   "months": "III–XII",
+   "place": "Padrť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 360,
+   "type": "N",
+   "year": 1795,
+   "months": "I–X",
+   "place": "Padrť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 363,
+   "type": "N",
+   "year": 1799,
+   "months": "XI",
+   "place": "Mirošov",
+   "note": "židovské děti z Mirošova",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 363,
+   "type": "N",
+   "year": 1802,
+   "months": "V",
+   "place": "Mirošov",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Rokycany",
+ "language": "latina, němčina",
+ "order": "mixed",
+ "places": [
+  "Mirošov",
+  "Dobřív",
+  "Hrádek",
+  "Kolvín",
+  "Myť",
+  "Nová Huť",
+  "Padrť",
+  "Pavlovsko",
+  "Příkosice",
+  "Skořice",
+  "Štítov",
+  "Trokavec",
+  "Veselá"
+ ],
+ "scans": 363,
+ "notes": [
+  "Do roku 1784 chronologicky pro celou farnost, pak po vsích.",
+  "Strany 1–159 (sn. 4–83) jsou souvislý latinský text, od sn. 84 tabulky se stránkami číslovanými pozpátku.",
+  "Na snímku 363 jsou dva zápisy židovských dětí z let 1799 a 1802."
  ]
 }

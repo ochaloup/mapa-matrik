@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-26",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-26",
+ "signature": "Vejprnice 26",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Vejprnice",
+  "Křimice",
+  "Nová Hospoda",
+  "Sulkov",
+  "Tlučná",
+  "Vochov"
+ ],
+ "place_codes": {
+  "Vejprnice": 177555,
+  "Tlučná": 167550,
+  "Vochov": 184420
+ },
+ "records": {
+  "iN": "1870–1900"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1876,
+   "year_to": 1882,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1883,
+   "year_to": 1889,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1896,
+   "year_to": 1900,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1870,
+   "year_to": 1880,
+   "letters": "D",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík narozených celé farnosti podle prvního písmene, uvnitř podle data.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

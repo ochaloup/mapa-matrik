@@ -7,7 +7,8 @@
  "signature": "Dýšina 19, Matrika zemřelých Index zemřelých",
  "parish": "Dýšina",
  "records": {
-  "Z": "1884–1892"
+  "Z": "1873–1893",
+  "iZ": "1873–1893"
  },
  "points": [
   {
@@ -23,15 +24,106 @@
    "year": 1892,
    "months": "VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1887,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1888,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1889,
+   "place": "Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "iZ",
+   "year": 1873,
+   "year_to": 1884,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "iZ",
+   "year": 1884,
+   "year_to": 1893,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "iZ",
+   "year": 1873,
+   "year_to": 1883,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "iZ",
+   "year": 1883,
+   "year_to": 1893,
+   "letters": "C–Č",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "iZ",
+   "year": 1873,
+   "year_to": 1893,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "iZ",
+   "year": 1873,
+   "year_to": 1893,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "iZ",
+   "year": 1873,
+   "year_to": 1893,
+   "letters": "V–W",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Rejstřík je společný pro celou farnost.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Plzeň-město",
+ "language": "čeština",
+ "order": "by_village",
+ "places": [
+  "Dýšina",
+  "Hrádek"
  ]
 }

@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2ea18431-ee11-4e6d-b47c-5a2e495e5cf4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2ea18431-ee11-4e6d-b47c-5a2e495e5cf4",
+ "signature": "1411",
+ "parish": "Jezbořice",
+ "district": "Pardubice",
+ "places": [
+  "Jezbořice",
+  "Barchov",
+  "Čepí",
+  "Jeníkovice",
+  "Klešice",
+  "Veselá",
+  "Bezděkov",
+  "Lány na Důlku",
+  "Opočínek",
+  "Staré Čívice"
+ ],
+ "place_codes": {
+  "Jezbořice": 59374,
+  "Barchov": 906,
+  "Čepí": 19585,
+  "Jeníkovice": 58378,
+  "Bezděkov": 3573,
+  "Lány na Důlku": 79073,
+  "Opočínek": 79081,
+  "Staré Čívice": 154172
+ },
+ "records": {
+  "N": "1769–1784",
+  "O": "1769–1784",
+  "Z": "1769–1784"
+ },
+ "scans": 119,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1784,
+   "months": "IV",
+   "note": "konec křtů",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1784,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1781,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1782,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1777,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1777,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1780,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1781,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1774,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1777,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1778,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1776,
+   "months": "V–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1777,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je naskenovaná od konce, roky klesají s číslem snímku. Pořadí: úmrtí, sňatky, křty.",
+  "Číslo folia tužkou = 118 − snímek.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

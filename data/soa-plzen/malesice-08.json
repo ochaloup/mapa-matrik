@@ -1,0 +1,289 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "malesice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/malesice-08",
+ "signature": "Malesice 08",
+ "parish": "Malesice",
+ "district": "Plzeň-město",
+ "places": [
+  "Malesice"
+ ],
+ "place_codes": {
+  "Malesice": 90824
+ },
+ "records": {
+  "O": "1784–1812"
+ },
+ "scans": 54,
+ "language": "latina, němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1784,
+   "months": "V–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1785,
+   "months": "II",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1785,
+   "months": "X",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1786,
+   "months": "I–VII",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1787,
+   "months": "V–X",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1788,
+   "months": "I–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1791,
+   "months": "I",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1791,
+   "months": "IX–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1792,
+   "months": "V–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1793,
+   "months": "I–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1794,
+   "months": "IV",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1794,
+   "months": "VII",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1795,
+   "months": "II",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1796,
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1797,
+   "months": "IX–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1798,
+   "months": "II",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1798,
+   "months": "II–IX",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1799,
+   "months": "V–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1800,
+   "months": "I–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1801,
+   "months": "V",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1802,
+   "months": "I–VI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1803,
+   "months": "V",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1804,
+   "months": "II–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1805,
+   "months": "I–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1806,
+   "months": "VII–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1807,
+   "months": "I",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1808,
+   "months": "I",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1808,
+   "months": "I–II",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1810,
+   "months": "X",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1811,
+   "months": "II–XI",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1812,
+   "months": "IX",
+   "place": "Malesice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1812,
+   "months": "XI",
+   "place": "Malesice",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

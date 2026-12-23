@@ -1,0 +1,302 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L40-3",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L40/3",
+ "parish": "Hlavice",
+ "district": "Liberec",
+ "places": [
+  "Hlavice",
+  "Vápno",
+  "Strážiště",
+  "Nantiškov",
+  "Benešovice",
+  "Malčice",
+  "Budíkov",
+  "Lesnovek",
+  "Cetenov",
+  "Těšnov"
+ ],
+ "place_codes": {
+  "Hlavice": 38971,
+  "Vápno": 39012,
+  "Nantiškov": 408549,
+  "Benešovice": 135721,
+  "Malčice": 187135,
+  "Budíkov": 408514,
+  "Lesnovek": 39004,
+  "Cetenov": 17639,
+  "Těšnov": 17655,
+  "Strážiště": 61336
+ },
+ "records": {
+  "N": "1834–1851"
+ },
+ "scans": 328,
+ "language": "čeština, němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1850,
+   "months": "IV–XII",
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1847,
+   "months": "I–XI",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1847,
+   "months": "VIII–XII",
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1848,
+   "months": "I–VII",
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1841,
+   "months": "II–XII",
+   "place": "Nantiškov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1842,
+   "place": "Nantiškov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1843,
+   "place": "Nantiškov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1844,
+   "months": "I–XII",
+   "place": "Nantiškov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1835,
+   "months": "VII–XII",
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1836,
+   "months": "I–II",
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1840,
+   "place": "Malčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1841,
+   "months": "I–IX",
+   "place": "Malčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1843,
+   "months": "VII–XII",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1844,
+   "months": "I–VIII",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1834,
+   "year_to": 1836,
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1840,
+   "months": "I–XII",
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1841,
+   "months": "I–IV",
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 244,
+   "type": "N",
+   "year": 1841,
+   "months": "V–XII",
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 244,
+   "type": "N",
+   "year": 1842,
+   "months": "I–VIII",
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1842,
+   "months": "IX–XII",
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1843,
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1844,
+   "months": "I–V",
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1844,
+   "months": "VII–XII",
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1845,
+   "months": "I–II",
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 249,
+   "type": "N",
+   "year": 1847,
+   "months": "XI–XII",
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 249,
+   "type": "N",
+   "year": 1848,
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 249,
+   "type": "N",
+   "year": 1849,
+   "months": "I–II",
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1851,
+   "months": "II–VII",
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1845,
+   "place": "Cetenov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1846,
+   "months": "I–XI",
+   "place": "Cetenov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1850,
+   "months": "X–XII",
+   "place": "Těšnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1851,
+   "months": "I–VII",
+   "place": "Těšnov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Společné oddíly: Hlavice se Zábrdím, Vápno s Končinou, Lesnovek s vsí Flek, Cetenov s Vystrkovem. Lesnovek má na sn. 252 ještě odkaz na křest z dubna 1852.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

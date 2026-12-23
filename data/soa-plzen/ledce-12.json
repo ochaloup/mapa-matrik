@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "ledce-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/ledce-12",
+ "signature": "Ledce 12",
+ "parish": "Ledce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Ledce",
+  "Třemošná"
+ ],
+ "place_codes": {
+  "Ledce": 79634,
+  "Třemošná": 170691
+ },
+ "records": {
+  "Z": "1804–1825",
+  "iZ": "1804–1825"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1824,
+   "months": "VIII–XII",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1825,
+   "months": "I–IX",
+   "place": "Třemošná",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "iZ",
+   "year": 1804,
+   "year_to": 1825,
+   "letters": "K–M",
+   "note": "rejstřík Třemošné",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je psaná po vsích.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

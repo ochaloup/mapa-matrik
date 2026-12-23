@@ -1,0 +1,127 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "37320152-776f-4a87-a8ee-ae0f8b92a2ac",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/37320152-776f-4a87-a8ee-ae0f8b92a2ac",
+ "signature": "R 8-9",
+ "parish": "evangelická fara Horní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov",
+  "Vlčkov",
+  "Končiny"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Vlčkov": 183831
+ },
+ "records": {
+  "Z": "1843–1853",
+  "iZ": "1843–1853"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1845,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1846,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1846,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1848,
+   "months": "V–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1849,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1849,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1850,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1851,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1843,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iZ",
+   "year": 1843,
+   "year_to": 1853,
+   "letters": "A-H",
+   "note": "začátek rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iZ",
+   "year": 1843,
+   "year_to": 1853,
+   "letters": "H-M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "iZ",
+   "year": 1843,
+   "year_to": 1853,
+   "letters": "M-S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Ves je napsaná u každého zápisu. Číslo levé strany = 2 × snímek − 8."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

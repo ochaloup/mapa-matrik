@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uherce-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/uherce-15",
+ "signature": "Úherce 15",
+ "parish": "Úherce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Líně"
+ ],
+ "place_codes": {
+  "Líně": 83852
+ },
+ "records": {
+  "N": "1869–1877"
+ },
+ "scans": 100,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1869,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1870,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1870,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1871,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1871,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1871,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1872,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1872,
+   "months": "IV–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1872,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1873,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1873,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1875,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1876,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1877,
+   "months": "V–IX",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo listu = snímek − 3.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

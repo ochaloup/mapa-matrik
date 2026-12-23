@@ -1,0 +1,261 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2809",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2809",
+ "signature": "76",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Blansko"
+ ],
+ "place_codes": {
+  "Blansko": 411531
+ },
+ "records": {
+  "O": "1701–1724",
+  "Z": "1701–1724"
+ },
+ "scans": 67,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1701,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1703,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1704,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1704,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1705,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1716,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1716,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1718,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1719,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1720,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1720,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1721,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1721,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1722,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1703,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1704,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1706,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1707,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1708,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1709,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1710,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1712,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1715,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1715,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1716,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1717,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1719,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1721,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1722,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1722,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1723,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1723,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1723,
+   "months": "XI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

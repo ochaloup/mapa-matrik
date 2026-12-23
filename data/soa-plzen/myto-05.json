@@ -1,0 +1,234 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "myto-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/myto-05",
+ "signature": "Mýto 05",
+ "parish": "Mýto",
+ "district": "Rokycany",
+ "places": [
+  "Mýto"
+ ],
+ "place_codes": {
+  "Mýto": 100935
+ },
+ "records": {
+  "N": "1770–1785",
+  "iN": "1770–1785",
+  "Z": "1784"
+ },
+ "scans": 386,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 365,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1784,
+   "letters": "F",
+   "note": "vpravo začátek G 1770–1777",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 367,
+   "type": "iN",
+   "year": 1777,
+   "year_to": 1784,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 368,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1779,
+   "letters": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 368,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1785,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 369,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1772,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 369,
+   "type": "iN",
+   "year": 1779,
+   "year_to": 1785,
+   "letters": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 370,
+   "type": "iN",
+   "year": 1773,
+   "year_to": 1777,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 371,
+   "type": "iN",
+   "year": 1777,
+   "year_to": 1782,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 372,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1774,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 372,
+   "type": "iN",
+   "year": 1782,
+   "year_to": 1785,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 375,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1785,
+   "letters": "N, O, P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 377,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1785,
+   "letters": "P–R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 379,
+   "type": "iN",
+   "year": 1776,
+   "year_to": 1782,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 380,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1785,
+   "letters": "S–T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 381,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1784,
+   "letters": "T, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 384,
+   "type": "iN",
+   "year": 1780,
+   "year_to": 1785,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 345,
+   "type": "Z",
+   "year": 1784,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1770,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1770,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1770,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1770,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1770,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1779,
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1780,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 2,
+   "type": "title",
+   "year": 1770,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1770,
+   "note": "titulní list oddílu narozených",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík celé farnosti na konci knihy.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

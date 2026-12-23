@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be948858-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be948858-f13c-102f-8255-0050568c0263",
+ "signature": "Př I 30",
+ "parish": "Přerov",
+ "district": "Přerov",
+ "places": [
+  "Přerov"
+ ],
+ "place_codes": {},
+ "records": {
+  "Z": "1880–1896"
+ },
+ "scans": 470,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1880,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1881,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1885,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

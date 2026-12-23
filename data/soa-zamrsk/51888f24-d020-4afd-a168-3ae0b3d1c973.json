@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "51888f24-d020-4afd-a168-3ae0b3d1c973",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/51888f24-d020-4afd-a168-3ae0b3d1c973",
+ "signature": "1943",
+ "parish": "Brandýs nad Orlicí",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Brandýs nad Orlicí"
+ ],
+ "place_codes": {
+  "Brandýs nad Orlicí": 9270
+ },
+ "records": {
+  "iZ": "1761–1863"
+ },
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 120,
+   "type": "iZ",
+   "year": 1821,
+   "year_to": 1834,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "iZ",
+   "year": 1777,
+   "year_to": 1809,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "iZ",
+   "year": 1766,
+   "year_to": 1852,
+   "letters": "U",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "iZ",
+   "year": 1761,
+   "year_to": 1764,
+   "letters": "V, W",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "iZ",
+   "year": 1764,
+   "year_to": 1772,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "iZ",
+   "year": 1772,
+   "year_to": 1783,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "iZ",
+   "year": 1799,
+   "year_to": 1814,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "iZ",
+   "year": 1815,
+   "year_to": 1829,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "iZ",
+   "year": 1829,
+   "year_to": 1838,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "iZ",
+   "year": 1838,
+   "year_to": 1849,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "iZ",
+   "year": 1849,
+   "year_to": 1856,
+   "letters": "V, W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "iZ",
+   "year": 1761,
+   "year_to": 1775,
+   "letters": "Z",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "iZ",
+   "year": 1828,
+   "year_to": 1863,
+   "letters": "Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Rejstřík podle písmen, uvnitř písmene po letech. Uvádí ves, den úmrtí, matriku a stranu.",
+  "Archiv uvádí i další vsi farnosti Brandýs nad Orlicí a filiálního obvodu Svatý Jiří."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

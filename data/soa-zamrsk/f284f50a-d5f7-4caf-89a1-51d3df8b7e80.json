@@ -58,6 +58,27 @@
    "by": "VitZak"
   },
   {
+   "scan": 15,
+   "type": "N",
+   "year": 1683,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1683,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1684,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
    "scan": 19,
    "type": "N",
    "year": 1684,
@@ -80,6 +101,27 @@
    "months": "III–VIII",
    "page": "60",
    "by": "VitZak"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1694,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1694,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1695,
+   "months": "I–III",
+   "by": "ochaloup"
   },
   {
    "scan": 47,
@@ -201,6 +243,20 @@
    "by": "VitZak"
   },
   {
+   "scan": 220,
+   "type": "O",
+   "year": 1685,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1686,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
    "scan": 221,
    "type": "O",
    "year": 1686,
@@ -209,12 +265,33 @@
    "by": "VitZak"
   },
   {
+   "scan": 222,
+   "type": "O",
+   "year": 1688,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 222,
+   "type": "O",
+   "year": 1689,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
    "scan": 230,
    "type": "O",
    "year": 1700,
    "year_to": 1702,
    "page": "34–35",
    "by": "VitZak"
+  },
+  {
+   "scan": 237,
+   "type": "O",
+   "year": 1706,
+   "months": "X–XI",
+   "by": "ochaloup"
   },
   {
    "scan": 238,
@@ -241,12 +318,40 @@
    "by": "VitZak"
   },
   {
+   "scan": 253,
+   "type": "O",
+   "year": 1714,
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 253,
+   "type": "O",
+   "year": 1715,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
    "scan": 264,
    "type": "O",
    "year": 1719,
    "year_to": 1720,
    "page": "102",
    "by": "VitZak"
+  },
+  {
+   "scan": 270,
+   "type": "O",
+   "year": 1721,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "O",
+   "year": 1722,
+   "months": "I–VI",
+   "by": "ochaloup"
   },
   {
    "scan": 296,
@@ -416,6 +521,12 @@
   {
    "by": "VitZak",
    "date": "2026-12-22"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
- ]
+ ],
+ "language": "čeština",
+ "notes": []
 }

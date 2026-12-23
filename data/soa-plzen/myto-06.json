@@ -7,7 +7,8 @@
  "signature": "Mýto 06, Matrika narozených Index narozených",
  "parish": "Mýto",
  "records": {
-  "N": "1792"
+  "N": "1785–1793",
+  "iN": "1785–1793"
  },
  "points": [
   {
@@ -15,15 +16,135 @@
    "type": "N",
    "year": 1792,
    "by": "pe-pan"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1790,
+   "months": "VII–IX",
+   "place": "Strašice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1791,
+   "months": "VI–IX",
+   "place": "Hůrky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1792,
+   "months": "II–IV",
+   "place": "Hůrky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1791,
+   "months": "X–XII",
+   "place": "Těně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1792,
+   "months": "I–III",
+   "place": "Těně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1793,
+   "months": "VI–X",
+   "place": "Těně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 2,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1792,
+   "letters": "A–B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "Č–D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1791,
+   "year_to": 1793,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1791,
+   "letters": "O–P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "P–R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "R–S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1793,
+   "letters": "S–T",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Kniha je psaná po vsích.",
+  "Rejstřík celé farnosti je vpředu, na snímcích 2–16.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "district": "Rokycany",
+ "language": "čeština, latina",
+ "order": "by_village",
+ "places": [
+  "Mýto",
+  "Strašice",
+  "Hůrky",
+  "Těně"
  ]
 }

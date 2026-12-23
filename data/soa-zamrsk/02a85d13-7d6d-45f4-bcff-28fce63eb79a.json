@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "02a85d13-7d6d-45f4-bcff-28fce63eb79a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/02a85d13-7d6d-45f4-bcff-28fce63eb79a",
+ "signature": "L1-12",
+ "parish": "Černilov",
+ "district": "Hradec Králové",
+ "places": [
+  "Hradec Králové"
+ ],
+ "place_codes": {
+  "Hradec Králové": 409804
+ },
+ "records": {
+  "iO": "1842–1919"
+ },
+ "scans": 42,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1842,
+   "year_to": 1918,
+   "letters": "D",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iO",
+   "year": 1858,
+   "year_to": 1875,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1911,
+   "letters": "Ch",
+   "note": "vpravo, celé písmeno",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Novodobý evangelický rejstřík oddaných pro velký počet obcí od Hradce Králové po Ústí nad Orlicí. U zápisu je číslo svazku, strana a rok, obec ne."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

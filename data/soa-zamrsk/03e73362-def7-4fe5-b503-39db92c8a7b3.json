@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 50,
+   "type": "N",
+   "year": 1766,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
    "scan": 231,
    "type": "N",
    "year": 1775,
@@ -22,6 +29,20 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Svitavy",
+ "language": "latina",
+ "order": "chronological",
+ "places": [
+  "Polička"
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Zapsané jsou společně všechny vsi farnosti."
  ]
 }

@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5316",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5316",
+ "signature": "15502",
+ "parish": "Dalečín",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Dalečín",
+  "Chudobín",
+  "Strachujov",
+  "Unčín",
+  "Velké Janovice"
+ ],
+ "place_codes": {
+  "Dalečín": 24465,
+  "Strachujov": 155900,
+  "Unčín": 174319,
+  "Velké Janovice": 178870
+ },
+ "records": {
+  "N": "1770–1870"
+ },
+ "scans": 357,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1802,
+   "months": "VIII",
+   "place": "Dalečín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1821,
+   "year_to": 1822,
+   "place": "Dalečín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1833,
+   "place": "Dalečín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1834,
+   "months": "I",
+   "place": "Dalečín",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Dalečín sn. 40–143, Chudobín sn. 145–177, Strachujov sn. 178–216, Unčín sn. 217–265, Velké Janovice sn. 267–325. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

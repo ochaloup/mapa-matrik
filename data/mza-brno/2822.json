@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2822",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2822",
+ "signature": "94",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Blansko",
+  "Hořice",
+  "Klepačov",
+  "Lažánky",
+  "Horní Lhota",
+  "Olešná",
+  "Ráječko",
+  "Těchov",
+  "Olomučany",
+  "Dolní Lhota"
+ ],
+ "place_codes": {
+  "Blansko": 411531,
+  "Hořice": 110302,
+  "Klepačov": 66150,
+  "Lažánky": 79456,
+  "Horní Lhota": 43273,
+  "Olešná": 110311,
+  "Ráječko": 138916,
+  "Těchov": 165522,
+  "Olomučany": 110957,
+  "Dolní Lhota": 29521
+ },
+ "records": {
+  "Z": "1828–1852"
+ },
+ "scans": 335,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1833,
+   "months": "VII",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1848,
+   "months": "III",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1849,
+   "months": "IV",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1852,
+   "months": "V",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1832,
+   "months": "VIII",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1832,
+   "months": "VIII",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1835,
+   "months": "II",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1842,
+   "months": "XII",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Blansko sn. 1–86, Hořice sn. 88–92, Klepačov sn. 93–148, Blansko sn. 149–152, Lažánky sn. 153–184, Horní Lhota sn. 185–201, Blansko sn. 202–206, Olešná sn. 208–217, Ráječko sn. 218–240, Těchov sn. 241–257, Olomučany sn. 258–264, Dolní Lhota sn. 265–282, Olomučany sn. 283–335. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

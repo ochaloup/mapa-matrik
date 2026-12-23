@@ -27,6 +27,13 @@
  ],
  "points": [
   {
+   "scan": 45,
+   "type": "O",
+   "year": 1899,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
    "scan": 121,
    "type": "O",
    "year": 1887,
@@ -45,6 +52,19 @@
   {
    "by": "theczechr",
    "date": "2026-11-30"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
+ ],
+ "language": "němčina",
+ "scans": 200,
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

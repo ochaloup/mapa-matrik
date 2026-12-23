@@ -1,0 +1,146 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3172",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3172",
+ "signature": "349",
+ "parish": "Jedovnice",
+ "district": "Blansko",
+ "places": [
+  "Jedovnice",
+  "Holštejn",
+  "Kotvrdovice",
+  "Lipovec",
+  "Rudice",
+  "Krasová",
+  "Senetářov",
+  "Vilémovice"
+ ],
+ "place_codes": {
+  "Jedovnice": 58157,
+  "Holštejn": 41360,
+  "Kotvrdovice": 71129,
+  "Lipovec": 84697,
+  "Rudice": 143235,
+  "Krasová": 74047,
+  "Senetářov": 147435,
+  "Vilémovice": 182036
+ },
+ "records": {
+  "Z": "1784–1839"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1784,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1785,
+   "months": "I",
+   "place": "Jedovnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1786,
+   "months": "II",
+   "place": "Jedovnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1787,
+   "months": "I–II",
+   "place": "Jedovnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1788,
+   "months": "III–XII",
+   "place": "Jedovnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1789,
+   "months": "I–IV",
+   "place": "Jedovnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1790,
+   "months": "V",
+   "place": "Jedovnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1794,
+   "months": "XII",
+   "place": "Jedovnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1808,
+   "months": "XI",
+   "place": "Jedovnice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1785,
+   "months": "II",
+   "place": "Holštejn",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1790,
+   "months": "VI",
+   "place": "Kotvrdovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1791,
+   "months": "IV",
+   "place": "Kotvrdovice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Jedovnice sn. 6–76, Holštejn sn. 77, Kotvrdovice sn. 78–115, Lipovec sn. 117, Rudice sn. 120–154, Krasová sn. 155–175, Senetářov sn. 177–212, Vilémovice sn. 213–252. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

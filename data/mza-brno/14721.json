@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14721",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14721",
+ "signature": "438",
+ "parish": "Křtiny",
+ "district": "Blansko",
+ "places": [
+  "Křtiny"
+ ],
+ "place_codes": {
+  "Křtiny": 76732
+ },
+ "records": {
+  "iO": "1784–1949"
+ },
+ "scans": 93,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 52,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1834,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "iO",
+   "year": 1898,
+   "year_to": 1949,
+   "letters": "N",
+   "note": "pravá strana",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

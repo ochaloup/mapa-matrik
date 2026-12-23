@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14370",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14370",
+ "signature": "56",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Blansko"
+ ],
+ "place_codes": {
+  "Blansko": 411531
+ },
+ "records": {
+  "N": "1905–1925"
+ },
+ "scans": 305,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1908,
+   "months": "XII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

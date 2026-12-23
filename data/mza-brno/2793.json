@@ -1,0 +1,183 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2793",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2793",
+ "signature": "47",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Blansko"
+ ],
+ "place_codes": {
+  "Blansko": 411531
+ },
+ "records": {
+  "N": "1701–1724"
+ },
+ "scans": 101,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1705,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1708,
+   "months": "XI",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1710,
+   "year_to": 1711,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1711,
+   "year_to": 1712,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1712,
+   "year_to": 1713,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1713,
+   "year_to": 1715,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1715,
+   "year_to": 1716,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1716,
+   "year_to": 1717,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1717,
+   "year_to": 1718,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1717,
+   "year_to": 1718,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1718,
+   "months": "IX",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1718,
+   "year_to": 1719,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1719,
+   "months": "XI",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1709,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1723,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1704,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1709,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1712,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1712,
+   "months": "XII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Blansko sn. 10–33. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

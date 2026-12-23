@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2791",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2791",
+ "signature": "45",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Blansko",
+  "Ráječko",
+  "Dolní Lhota",
+  "Horní Lhota",
+  "Těchov",
+  "Veselice",
+  "Suchdol",
+  "Lažánky",
+  "Olomučany",
+  "Hořice"
+ ],
+ "place_codes": {
+  "Blansko": 411531,
+  "Ráječko": 138916,
+  "Dolní Lhota": 29521,
+  "Horní Lhota": 43273,
+  "Těchov": 165522,
+  "Veselice": 177270,
+  "Suchdol": 177253,
+  "Lažánky": 79456,
+  "Olomučany": 110957,
+  "Hořice": 110302
+ },
+ "records": {
+  "N": "1647–1662"
+ },
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1647,
+   "year_to": 1652,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1655,
+   "year_to": 1656,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1658,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1648,
+   "months": "VI",
+   "place": "Ráječko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1648,
+   "year_to": 1657,
+   "place": "Těchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1657,
+   "months": "II",
+   "place": "Těchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1654,
+   "months": "VIII",
+   "place": "Suchdol",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1659,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Blansko sn. 10–18, Ráječko sn. 23–31, Dolní Lhota sn. 32–36, Horní Lhota sn. 37, Těchov sn. 39–40, Veselice sn. 41–42, Suchdol sn. 43–46, Lažánky sn. 47, Olomučany sn. 52–57, Hořice sn. 61. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

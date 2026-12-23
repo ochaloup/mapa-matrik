@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3284",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3284",
+ "signature": "416",
+ "parish": "Křtiny",
+ "district": "Blansko",
+ "places": [
+  "Křtiny"
+ ],
+ "place_codes": {
+  "Křtiny": 76732
+ },
+ "records": {
+  "N": "1734–1760"
+ },
+ "scans": 144,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1734,
+   "note": "první křty, sn. 1–4 titul a popis farnosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1734,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1734,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1735,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1735,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1737,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1739,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1740,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1740,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1742,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1745,
+   "months": "II",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

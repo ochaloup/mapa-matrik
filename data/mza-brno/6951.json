@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6951",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6951",
+ "signature": "16143",
+ "parish": "Rovečné",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Rovečné",
+  "Velké Tresné",
+  "Malé Tresné",
+  "Věstín",
+  "Věstínek",
+  "Vír"
+ ],
+ "place_codes": {
+  "Rovečné": 141992,
+  "Velké Tresné": 142000,
+  "Malé Tresné": 141984,
+  "Věstín": 181048,
+  "Věstínek": 181056,
+  "Vír": 182494
+ },
+ "records": {
+  "O": "1827–1899"
+ },
+ "scans": 141,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1831,
+   "months": "II",
+   "place": "Vír",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Rovečné sn. 1–38, Velké Tresné sn. 39–50, Malé Tresné sn. 51–60, Věstín sn. 61–68, Věstínek sn. 69–84, Vír sn. 86–121. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

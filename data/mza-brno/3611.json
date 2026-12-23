@@ -34,7 +34,8 @@
  "language": "latina",
  "order": "chronological",
  "notes": [
-  "Všechny obce farnosti společně. Rok je v nadpisu jen na začátku roku. Oddaní mají vlastní stránkování (fol. 1 = sn. 99), dvě strany na snímek. Rejstříky: N 1755–1830 kn. 796 (id 3651), O 1755–1830 kn. 799 (id 3653)."
+  "Všechny obce farnosti společně. Rok je v nadpisu jen na začátku roku. Oddaní mají vlastní stránkování (fol. 1 = sn. 99), dvě strany na snímek. Rejstříky: N 1755–1830 kn. 796 (id 3651), O 1755–1830 kn. 799 (id 3653).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ],
  "sections": [
   {
@@ -55,6 +56,27 @@
   }
  ],
  "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1755,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1756,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1759,
+   "months": "XI",
+   "by": "ochaloup"
+  },
   {
    "scan": 54,
    "type": "N",
@@ -89,6 +111,41 @@
    "by": "theczechr"
   },
   {
+   "scan": 105,
+   "type": "O",
+   "year": 1760,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1762,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1763,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1769,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
    "scan": 115,
    "type": "O",
    "year": 1772,
@@ -102,12 +159,75 @@
    "year_to": 1773,
    "note": "1773 vpravo; fol. 32–35 na sn. 115–116",
    "by": "theczechr"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1773,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1756,
+   "year_to": 1757,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1758,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1762,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1768,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1770,
+   "year_to": 1771,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1780,
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "theczechr",
    "date": "2026-11-30"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
  ]
 }

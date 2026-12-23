@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2833",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2833",
+ "signature": "109",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Blansko"
+ ],
+ "place_codes": {
+  "Blansko": 411531
+ },
+ "records": {
+  "iO": "1800–1875"
+ },
+ "scans": 70,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1849,
+   "year_to": 1856,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1803,
+   "year_to": 1843,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "iO",
+   "year": 1813,
+   "year_to": 1841,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1841,
+   "year_to": 1862,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1863,
+   "year_to": 1875,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iO",
+   "year": 1800,
+   "year_to": 1817,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iO",
+   "year": 1818,
+   "year_to": 1845,
+   "letters": "N",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

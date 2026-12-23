@@ -1,0 +1,232 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2796",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2796",
+ "signature": "50",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Blansko",
+  "Ráječko",
+  "Lažánky",
+  "Klepačov",
+  "Dolní Lhota",
+  "Těchov",
+  "Olešná",
+  "Hořice",
+  "Horní Lhota",
+  "Olomučany"
+ ],
+ "place_codes": {
+  "Blansko": 411531,
+  "Ráječko": 138916,
+  "Lažánky": 79456,
+  "Klepačov": 66150,
+  "Dolní Lhota": 29521,
+  "Těchov": 165522,
+  "Olešná": 110311,
+  "Hořice": 110302,
+  "Horní Lhota": 43273,
+  "Olomučany": 110957
+ },
+ "records": {
+  "N": "1784–1804"
+ },
+ "scans": 223,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1789,
+   "months": "VII",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1789,
+   "months": "X",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1790,
+   "months": "V",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1790,
+   "months": "IX",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1791,
+   "months": "II",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1796,
+   "months": "IV–VII",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1797,
+   "months": "II–V",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1797,
+   "months": "V–VII",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1797,
+   "months": "IX–XII",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1798,
+   "months": "I–III",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1798,
+   "months": "III–VI",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1798,
+   "months": "VII–XII",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1798,
+   "months": "XI–XII",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1799,
+   "months": "I–III",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1799,
+   "months": "III–VII",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1785,
+   "months": "X",
+   "place": "Těchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1790,
+   "months": "IX",
+   "place": "Těchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1792,
+   "months": "XI",
+   "place": "Těchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1788,
+   "months": "IV",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1790,
+   "months": "II",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1799,
+   "months": "II",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1800,
+   "months": "VII",
+   "place": "Blansko",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Blansko sn. 12–60, Ráječko sn. 62–81, Lažánky sn. 83–101, Klepačov sn. 102–122, Dolní Lhota sn. 123–133, Těchov sn. 134–145, Olešná sn. 146–152, Hořice sn. 153–157, Horní Lhota sn. 158–165, Olomučany sn. 166–206, Blansko sn. 208–222. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

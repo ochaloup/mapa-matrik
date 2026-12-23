@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3290",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3290",
+ "signature": "429",
+ "parish": "Křtiny",
+ "district": "Blansko",
+ "places": [
+  "Křtiny"
+ ],
+ "place_codes": {
+  "Křtiny": 76732
+ },
+ "records": {
+  "O": "1656–1759"
+ },
+ "scans": 105,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1724,
+   "months": "II–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1725,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1726,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1729,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1735,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1741,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1742,
+   "months": "I–VII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

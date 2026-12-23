@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9751",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9751",
+ "signature": "12061",
+ "parish": "Uherské Hradiště",
+ "district": "Uherské Hradiště",
+ "places": [
+  "Uherské Hradiště"
+ ],
+ "place_codes": {
+  "Uherské Hradiště": 412619
+ },
+ "records": {
+  "N": "1862–1879"
+ },
+ "scans": 242,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1870,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1870,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1872,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

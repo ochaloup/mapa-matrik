@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4560",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4560",
+ "signature": "2088",
+ "parish": "Vranov",
+ "district": "Brno-venkov",
+ "places": [
+  "Svatá Kateřina",
+  "Šebrov"
+ ],
+ "place_codes": {},
+ "records": {
+  "O": "1785–1898"
+ },
+ "scans": 131,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1786,
+   "place": "Šebrov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1789,
+   "place": "Šebrov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1831,
+   "place": "Šebrov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1839,
+   "year_to": 1840,
+   "place": "Šebrov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Svatá Kateřina sn. 2–46, Šebrov sn. 47–130. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
+  }
+ ]
+}

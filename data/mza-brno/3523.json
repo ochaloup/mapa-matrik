@@ -19,7 +19,8 @@
  "scans": 56,
  "order": "chronological",
  "notes": [
-  "Tištěný formulář „Geburtsbuch“, začíná 7. 9. 1785 (sn. 1)."
+  "Tištěný formulář „Geburtsbuch“, začíná 7. 9. 1785 (sn. 1).",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ],
  "points": [
   {
@@ -28,6 +29,48 @@
    "year": 1785,
    "months": "IX",
    "by": "theczechr"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1789,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1790,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1790,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1791,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1791,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1792,
+   "months": "I–V",
+   "by": "ochaloup"
   },
   {
    "scan": 14,
@@ -70,6 +113,15 @@
   {
    "by": "theczechr",
    "date": "2026-11-30"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-21"
   }
- ]
+ ],
+ "language": "němčina"
 }

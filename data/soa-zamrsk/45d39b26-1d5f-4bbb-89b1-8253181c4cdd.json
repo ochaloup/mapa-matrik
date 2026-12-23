@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "45d39b26-1d5f-4bbb-89b1-8253181c4cdd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/45d39b26-1d5f-4bbb-89b1-8253181c4cdd",
+ "signature": "R 18-11",
+ "parish": "evangelická fara Telecí",
+ "district": "Svitavy",
+ "places": [
+  "Telecí",
+  "Březiny",
+  "Sádek",
+  "Pustá Rybná",
+  "Lačnov"
+ ],
+ "place_codes": {
+  "Telecí": 165701,
+  "Březiny": 14231,
+  "Sádek": 145840,
+  "Pustá Rybná": 136891
+ },
+ "records": {
+  "O": "1861–1886",
+  "iO": "1861–1886"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1885,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1886,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "iO",
+   "year": 1861,
+   "year_to": 1886,
+   "letters": "M, N, O, P, R",
+   "note": "podle ženicha",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 203,
+   "type": "iO",
+   "year": 1861,
+   "year_to": 1886,
+   "letters": "A, B, C, D, E",
+   "note": "podle nevěsty",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "iO",
+   "year": 1861,
+   "year_to": 1886,
+   "letters": "E, F, H, Ch, J",
+   "note": "podle nevěsty",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "iO",
+   "year": 1861,
+   "year_to": 1886,
+   "letters": "J, K, L, M",
+   "note": "podle nevěsty",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "iO",
+   "year": 1861,
+   "year_to": 1886,
+   "letters": "M, N, O, P, R, S, T",
+   "note": "podle nevěsty",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "iO",
+   "year": 1861,
+   "year_to": 1886,
+   "letters": "T, V, Z",
+   "note": "podle nevěsty",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, konec knihy může být pozdější.",
+  "Dva rejstříky na konci knihy: podle ženicha a od snímku 203 podle nevěsty."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0022b5b8-c7bb-4a7b-bb61-392183e99ef2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0022b5b8-c7bb-4a7b-bb61-392183e99ef2",
+ "signature": "416",
+ "parish": "Dašice",
+ "district": "Pardubice",
+ "places": [
+  "Dašice",
+  "Hostovice",
+  "Komárov",
+  "Kostěnice",
+  "Lány u Dašic",
+  "Mnětice",
+  "Moravanský",
+  "Prachovice",
+  "Štětín",
+  "Velké Koloděje",
+  "Velkolánské",
+  "Zminný"
+ ],
+ "place_codes": {
+  "Dašice": 24791,
+  "Hostovice": 45993,
+  "Kostěnice": 70572,
+  "Lány u Dašic": 79103,
+  "Mnětice": 19984,
+  "Moravanský": 98477,
+  "Prachovice": 24805,
+  "Velké Koloděje": 179043,
+  "Velkolánské": 410462,
+  "Zminný": 193381
+ },
+ "records": {
+  "N": "1765–1787"
+ },
+ "scans": 124,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1770,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1770,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1770,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1770,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi dohromady podle data. Od prosince 1770 jsou zápisy v tabulce.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "300c468c-f724-4c3c-a997-3f3e55d33cb0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/300c468c-f724-4c3c-a997-3f3e55d33cb0",
+ "signature": "1938",
+ "parish": "Brandýs nad Orlicí",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Brandýs nad Orlicí"
+ ],
+ "place_codes": {
+  "Brandýs nad Orlicí": 9270
+ },
+ "records": {
+  "O": "1761–1830"
+ },
+ "scans": 227,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1761,
+   "months": "I–V",
+   "note": "vpravo, vlevo je vzor tabulky z roku 1770",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1761,
+   "months": "V–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1762,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1762,
+   "months": "II–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1762,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1763,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1763,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1764,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1764,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1764,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1764,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1765,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1765,
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1765,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1765,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1766,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1766,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1766,
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1766,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1766,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1766,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1767,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1767,
+   "months": "II–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1767,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1767,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1768,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1768,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1768,
+   "months": "VI–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1768,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1768,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1769,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1769,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1769,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1769,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1770,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1770,
+   "months": "II–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Ves je napsaná na okraji u zápisu.",
+  "Uprostřed zápisů bývá opsaný dispens (snímky 6, 11, 22, 25, 27)."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

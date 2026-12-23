@@ -1,0 +1,128 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mesno-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/mesno-02",
+ "signature": "Mešno 02",
+ "parish": "Mešno",
+ "district": "Rokycany",
+ "places": [
+  "Mešno",
+  "Kakejcov",
+  "Kornatice",
+  "Nevid",
+  "Příkosice"
+ ],
+ "place_codes": {
+  "Mešno": 93521,
+  "Kakejcov": 93505,
+  "Kornatice": 93513,
+  "Nevid": 104329,
+  "Příkosice": 136018
+ },
+ "records": {
+  "N": "1818–1831"
+ },
+ "scans": 86,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1820,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1821,
+   "months": "I",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1821,
+   "months": "I–IV",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1826,
+   "months": "XI–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1827,
+   "months": "I–VII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1827,
+   "months": "VII–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1827,
+   "months": "XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1828,
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1829,
+   "months": "I",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1818,
+   "place": "Příkosice",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1819,
+   "place": "Příkosice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je psaná po vsích.",
+  "Oddíl Nevid jsou strany 137–183, číslo levé strany = 2 × snímek + 36.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

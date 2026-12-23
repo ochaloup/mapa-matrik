@@ -11,6 +11,34 @@
  },
  "points": [
   {
+   "scan": 181,
+   "type": "N",
+   "year": 1836,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1836,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1837,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1837,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
    "scan": 314,
    "type": "N",
    "year": 1842,
@@ -33,6 +61,20 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Přerov",
+ "language": "němčina",
+ "order": "chronological",
+ "places": [
+  "Přerov"
+ ],
+ "scans": 370,
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

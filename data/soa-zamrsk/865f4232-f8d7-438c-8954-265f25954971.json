@@ -1,0 +1,608 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "865f4232-f8d7-438c-8954-265f25954971",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/865f4232-f8d7-438c-8954-265f25954971",
+ "signature": "1873",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Raškovice",
+  "Horní Raškovice",
+  "Chrtníky",
+  "Jedousov",
+  "Ledec",
+  "Lepějovice",
+  "Stojice",
+  "Svinčany",
+  "Svojšice",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Dolní Raškovice": 160822,
+  "Horní Raškovice": 160831,
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Ledec": 79707,
+  "Stojice": 155586,
+  "Svinčany": 160857,
+  "Svojšice": 161403,
+  "Veselí": 180645
+ },
+ "records": {
+  "Z": "1824–1850"
+ },
+ "scans": 132,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1838,
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1848,
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1850,
+   "place": "Chrtníky",
+   "note": "pokračování od VI. 1850",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1850,
+   "place": "Chrtníky",
+   "note": "pokračování od VIII. 1850",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1834,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1835,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1836,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1837,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1840,
+   "months": "I",
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1842,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1843,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1845,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1846,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1847,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1848,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1849,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1850,
+   "place": "Chrtníky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1849,
+   "place": "Svojšice",
+   "note": "pokračování od VI. 1849",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1850,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1850,
+   "place": "Svojšice",
+   "note": "pokračování",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1827,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1828,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1829,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1830,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1831,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1832,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1833,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1834,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1835,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1836,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1837,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1847,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1847,
+   "place": "Svojšice",
+   "note": "pokračování",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1848,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1849,
+   "place": "Svojšice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1824,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1825,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1826,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1827,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1828,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1829,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1830,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1831,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1832,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1833,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1834,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1846,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1847,
+   "place": "Horní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1833,
+   "place": "Ledec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1834,
+   "place": "Ledec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1835,
+   "place": "Ledec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1836,
+   "place": "Ledec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1837,
+   "place": "Ledec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1838,
+   "place": "Ledec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1839,
+   "place": "Ledec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1824,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1825,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1826,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1827,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1828,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1829,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1830,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1831,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1832,
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1824,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1825,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1826,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1832,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1833,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1834,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1843,
+   "place": "Veselí",
+   "note": "rok začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1844,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1848,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1849,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1850,
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1836,
+   "place": "Dolní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1837,
+   "place": "Dolní Raškovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1838,
+   "place": "Dolní Raškovice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Kniha je dělená po obcích. Bod je na snímku, kde v dané obci začíná nový rok.",
+  "Horní Raškovice jsou v knize nadepsané Skály, Dolní Raškovice Unter Raschkowitz.",
+  "Oddíl Svojšice zahrnuje Cihelnu.",
+  "Chrtníky pokračují od června 1850 na snímku 23 (strana 51). Svojšice pokračují od června 1849 na snímku 25 (strana 59).",
+  "Snímek 125 dole vpravo odkazuje na další pokračování Veselí."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4563",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4563",
+ "signature": "2094",
+ "parish": "Vranov",
+ "district": "Brno-venkov",
+ "places": [
+  "Vranov"
+ ],
+ "place_codes": {
+  "Vranov": 185400
+ },
+ "records": {
+  "Z": "1785–1898"
+ },
+ "scans": 118,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1790,
+   "place": "Svatá Kateřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1789,
+   "place": "Šebrov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1798,
+   "place": "Šebrov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1800,
+   "place": "Šebrov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1813,
+   "place": "Šebrov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1819,
+   "place": "Šebrov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

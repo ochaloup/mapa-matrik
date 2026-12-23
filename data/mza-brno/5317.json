@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5317",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5317",
+ "signature": "15507",
+ "parish": "Dalečín",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Dalečín"
+ ],
+ "place_codes": {
+  "Dalečín": 24465
+ },
+ "records": {
+  "Z": "1770–1872"
+ },
+ "scans": 170,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1845,
+   "year_to": 1846,
+   "place": "Dalečín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1847,
+   "months": "IX",
+   "place": "Dalečín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1850,
+   "year_to": 1851,
+   "place": "Dalečín",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Dalečín sn. 18–63. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

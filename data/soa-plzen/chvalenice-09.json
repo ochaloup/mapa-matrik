@@ -39,6 +39,48 @@
  "order": "mixed",
  "points": [
   {
+   "scan": 9,
+   "type": "N",
+   "year": 1745,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1746,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1746,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1746,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1747,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1747,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
    "scan": 32,
    "type": "N",
    "year": 1749,
@@ -71,6 +113,13 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
  ]
 }

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-38",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-38",
+ "signature": "Vejprnice 38",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Vejprnice"
+ ],
+ "place_codes": {
+  "Vejprnice": 177555
+ },
+ "records": {
+  "O": "1941"
+ },
+ "scans": 207,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1941,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1941,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1941,
+   "months": "XI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

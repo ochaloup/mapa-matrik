@@ -1,0 +1,390 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6ff624eb-e60b-40a4-a09c-19b6985fb5ce",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6ff624eb-e60b-40a4-a09c-19b6985fb5ce",
+ "signature": "6480",
+ "parish": "Česká Třebová",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Česká Třebová"
+ ],
+ "place_codes": {
+  "Česká Třebová": 411370
+ },
+ "records": {
+  "O": "1889–1904"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1894,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1895,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1895,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1896,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1896,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1896,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1896,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1896,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1896,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1896,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1896,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1896,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1896,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1896,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1896,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1896,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1896,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1896,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1896,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1896,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1897,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1897,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1897,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1897,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1897,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1897,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1897,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1897,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1897,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1897,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1897,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1897,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1897,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1897,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1897,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1897,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1897,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1897,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1897,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1898,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1898,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1898,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1898,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1898,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1898,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1898,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1898,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1898,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1898,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1898,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1898,
+   "months": "VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Sn. 125 je druhý snímek stejné strany jako sn. 124."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

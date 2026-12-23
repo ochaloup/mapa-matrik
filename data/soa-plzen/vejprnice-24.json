@@ -1,0 +1,721 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-24",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-24",
+ "signature": "Vejprnice 24",
+ "parish": "Vejprnice",
+ "district": "Plzeň-sever",
+ "places": [
+  "Křimice",
+  "Vochov"
+ ],
+ "place_codes": {
+  "Vochov": 184420
+ },
+ "records": {
+  "Z": "1861–1895"
+ },
+ "scans": 160,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1863,
+   "months": "VIII–IX",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1874,
+   "months": "XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1875,
+   "months": "VI–IX",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1875,
+   "months": "X–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1876,
+   "months": "I–V",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1876,
+   "months": "VI–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1876,
+   "months": "XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1877,
+   "months": "I–IV",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1877,
+   "months": "IV–V",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1877,
+   "months": "V–IX",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1877,
+   "months": "X–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1878,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1878,
+   "months": "III–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1878,
+   "months": "VI–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1879,
+   "months": "I",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1879,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1879,
+   "months": "IV–VII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1879,
+   "months": "VII–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1880,
+   "months": "I–II",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1880,
+   "months": "III–V",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1880,
+   "months": "VII–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1881,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1881,
+   "months": "V–VIII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1881,
+   "months": "IX–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1882,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1882,
+   "months": "IV–VII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1882,
+   "months": "VII–XI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1882,
+   "months": "XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1883,
+   "months": "I–II",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1883,
+   "months": "II–IV",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1883,
+   "months": "V–VII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1883,
+   "months": "VII–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1883,
+   "months": "XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1884,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1884,
+   "months": "III–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1884,
+   "months": "VII–XI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1884,
+   "months": "XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1885,
+   "months": "I–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1885,
+   "months": "VI–VII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1885,
+   "months": "VIII–XI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1885,
+   "months": "XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1886,
+   "months": "I–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1886,
+   "months": "VI–VIII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1886,
+   "months": "VIII–XI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1886,
+   "months": "XI–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1887,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1887,
+   "months": "IV–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1887,
+   "months": "VII–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1888,
+   "months": "I–IV",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1888,
+   "months": "IV–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1888,
+   "months": "VI–X",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1888,
+   "months": "X–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1889,
+   "months": "I",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1889,
+   "months": "III–V",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1889,
+   "months": "VI–IX",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1889,
+   "months": "IX–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1890,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1890,
+   "months": "III–VI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1890,
+   "months": "VI–VII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1890,
+   "months": "VIII–X",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1890,
+   "months": "X–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1891,
+   "months": "I–II",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1891,
+   "months": "II–IV",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1891,
+   "months": "V–IX",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1891,
+   "months": "X–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1892,
+   "months": "I",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1892,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1892,
+   "months": "III–VI",
+   "place": "Křimice",
+   "note": "pokračuje od konce knihy na sn. 159",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1895,
+   "months": "VIII–XII",
+   "place": "Křimice",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1895,
+   "months": "V–VIII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1895,
+   "months": "I–V",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1894,
+   "months": "IX–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1894,
+   "months": "III–IX",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1893,
+   "months": "XI–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1894,
+   "months": "I–III",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1893,
+   "months": "VIII–XI",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1893,
+   "months": "V–VII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1893,
+   "months": "III–IV",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1893,
+   "months": "I–II",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1892,
+   "months": "VIII–XII",
+   "place": "Křimice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1892,
+   "months": "VII–VIII",
+   "place": "Křimice",
+   "note": "pokračování ze sn. 102, dál se čte pozpátku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1861,
+   "months": "III–VI",
+   "place": "Vochov",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1861,
+   "months": "VII–VIII",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1861,
+   "months": "IX",
+   "place": "Vochov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1862,
+   "months": "I–VI",
+   "place": "Vochov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Číslo listu = snímek − 4.",
+  "Křimice pokračují po snímku 102 od konce knihy: sn. 159 je 7/1892 a sn. 148 je 12/1895.",
+  "Rejstřík je ve zvláštní knize Vejprnice 45.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

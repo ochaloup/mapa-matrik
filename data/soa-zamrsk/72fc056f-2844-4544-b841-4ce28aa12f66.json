@@ -1,0 +1,185 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "72fc056f-2844-4544-b841-4ce28aa12f66",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/72fc056f-2844-4544-b841-4ce28aa12f66",
+ "signature": "1884",
+ "parish": "Turkovice",
+ "district": "Pardubice",
+ "places": [
+  "Turkovice",
+  "Bukovina u Přelouče",
+  "Bumbalka",
+  "Podhořany u Ronova",
+  "Nový Dvůr",
+  "Rašovy",
+  "Sovolusky"
+ ],
+ "place_codes": {
+  "Turkovice": 171590,
+  "Bukovina u Přelouče": 16063,
+  "Bumbalka": 171573,
+  "Rašovy": 171581,
+  "Sovolusky": 152684
+ },
+ "records": {
+  "O": "1776–1824",
+  "iO": "1776–1824"
+ },
+ "scans": 59,
+ "language": "latina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1781,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1782,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1816,
+   "year_to": 1818,
+   "place": "Turkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1787,
+   "place": "Bukovina u Přelouče",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1809,
+   "year_to": 1819,
+   "place": "Bukovina u Přelouče",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1790,
+   "place": "Bumbalka",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1818,
+   "year_to": 1822,
+   "place": "Bumbalka",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1788,
+   "place": "Podhořany u Ronova",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1795,
+   "year_to": 1799,
+   "place": "Podhořany u Ronova",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1819,
+   "year_to": 1820,
+   "place": "Podhořany u Ronova",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1795,
+   "place": "Rašovy",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1807,
+   "place": "Sovolusky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1820,
+   "months": "II–XI",
+   "place": "Sovolusky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1821,
+   "months": "V",
+   "place": "Sovolusky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1822,
+   "months": "XI",
+   "place": "Sovolusky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1823,
+   "months": "I–IX",
+   "place": "Sovolusky",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1824,
+   "letters": "G, H, J, K",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Do října 1784 společně po datu, potom má každá ves vlastní oddíl. Rejstřík ženichů je na konci.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83c87e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83c87e-f13c-102f-8255-0050568c0263",
+ "signature": "Bi X 4",
+ "parish": "Polanka nad Odrou",
+ "district": "Ostrava-město",
+ "places": [
+  "Polanka nad Odrou"
+ ],
+ "place_codes": {
+  "Polanka nad Odrou": 414204
+ },
+ "records": {
+  "O": "1784–1858",
+  "iO": "1784–1858"
+ },
+ "scans": 114,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1857,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1857,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1858,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1858,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1858,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1858,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1858,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1858,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1858,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "iO",
+   "year": 1838,
+   "year_to": 1854,
+   "letters": "Q",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

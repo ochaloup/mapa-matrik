@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "aeca787c-5287-4f82-a36c-c019618ab0de",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/aeca787c-5287-4f82-a36c-c019618ab0de",
+ "signature": "1877",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Raškovice",
+  "Horní Raškovice",
+  "Chrtníky",
+  "Jedousov",
+  "Ledec",
+  "Lepějovice",
+  "Stojice",
+  "Svinčany",
+  "Svojšice",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Dolní Raškovice": 160822,
+  "Horní Raškovice": 160831,
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Ledec": 79707,
+  "Stojice": 155586,
+  "Svinčany": 160857,
+  "Svojšice": 161403,
+  "Veselí": 180645
+ },
+ "records": {
+  "iZ": "1824–1850"
+ },
+ "scans": 47,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 4,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1850,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1826,
+   "letters": "K",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1850,
+   "letters": "K",
+   "note": "písmeno začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1850,
+   "letters": "O",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1850,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1850,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1850,
+   "letters": "Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Přečtená je jen část knihy, snímky 4, 5, 20, 22, 31, 32, 34, 37, 38 a 45–47. Ostatní body chybí.",
+  "Rejstřík uvádí jméno zemřelého, ves, rok a stranu knihy. Od roku 1834 i den úmrtí.",
+  "Písmeno Z: začátek je na snímku 46, pokračuje na snímku 47 a roky 1843–1850 jsou na snímku 45."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

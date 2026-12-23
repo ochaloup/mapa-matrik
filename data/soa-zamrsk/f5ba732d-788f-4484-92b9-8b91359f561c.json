@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f5ba732d-788f-4484-92b9-8b91359f561c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f5ba732d-788f-4484-92b9-8b91359f561c",
+ "signature": "8243",
+ "parish": "Třebosice",
+ "district": "Pardubice",
+ "places": [
+  "Třebosice",
+  "Staré Jesenčany",
+  "Starý Mateřov",
+  "Popkovice",
+  "Blato",
+  "Dubany",
+  "Dřenice"
+ ],
+ "place_codes": {
+  "Třebosice": 155080,
+  "Staré Jesenčany": 154415,
+  "Starý Mateřov": 155071,
+  "Popkovice": 321311,
+  "Blato": 94366,
+  "Dubany": 155063
+ },
+ "records": {
+  "iZ": "1784–1902"
+ },
+ "scans": 97,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 25,
+   "type": "iZ",
+   "year": 1794,
+   "year_to": 1814,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iZ",
+   "year": 1814,
+   "year_to": 1832,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iZ",
+   "year": 1833,
+   "year_to": 1856,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iZ",
+   "year": 1856,
+   "year_to": 1866,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iZ",
+   "year": 1866,
+   "year_to": 1885,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1885,
+   "year_to": 1896,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iZ",
+   "year": 1897,
+   "year_to": 1902,
+   "letters": "H",
+   "note": "vlevo, konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iZ",
+   "year": 1789,
+   "year_to": 1851,
+   "letters": "I, J",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iZ",
+   "year": 1788,
+   "year_to": 1800,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "iZ",
+   "year": 1826,
+   "year_to": 1845,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "iZ",
+   "year": 1846,
+   "year_to": 1866,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "iZ",
+   "year": 1866,
+   "year_to": 1889,
+   "letters": "P",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík zemřelých podle písmen, uvnitř písmene po letech. Číslo listu vpravo nahoře = číslo snímku.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

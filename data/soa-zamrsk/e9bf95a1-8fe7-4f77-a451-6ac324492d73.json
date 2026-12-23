@@ -1,0 +1,145 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e9bf95a1-8fe7-4f77-a451-6ac324492d73",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e9bf95a1-8fe7-4f77-a451-6ac324492d73",
+ "signature": "529A",
+ "parish": "Horní Roveň",
+ "district": "Pardubice",
+ "places": [
+  "Horní Roveň",
+  "Dolní Roveň",
+  "Litětiny",
+  "Platěnice",
+  "Moravany",
+  "Slepotice",
+  "Lipec"
+ ],
+ "place_codes": {
+  "Horní Roveň": 43974,
+  "Dolní Roveň": 30082,
+  "Litětiny": 85286,
+  "Platěnice": 98493,
+  "Moravany": 98485,
+  "Slepotice": 150495,
+  "Lipec": 150479
+ },
+ "records": {
+  "iN": "1706–1790"
+ },
+ "scans": 117,
+ "language": "čeština, latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1706,
+   "year_to": 1712,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1706,
+   "year_to": 1720,
+   "letters": "C, Č, Ch",
+   "note": "jména na C, Č i Ch dohromady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1758,
+   "year_to": 1790,
+   "letters": "D",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iN",
+   "year": 1706,
+   "year_to": 1715,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "year": 1716,
+   "year_to": 1736,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "iN",
+   "year": 1737,
+   "year_to": 1761,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1762,
+   "year_to": 1787,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "iN",
+   "year": 1735,
+   "year_to": 1784,
+   "letters": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "iN",
+   "year": 1706,
+   "year_to": 1709,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "iN",
+   "year": 1710,
+   "year_to": 1719,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "iN",
+   "year": 1720,
+   "year_to": 1728,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "iN",
+   "year": 1760,
+   "year_to": 1769,
+   "letters": "W",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů podle písmen, uvnitř písmene po letech. U jména je otec, ves, den a měsíc, strana matriky chybí.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

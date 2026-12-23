@@ -7,7 +7,8 @@
  "signature": "Rokycany 31, Matrika zemřelých Index zemřelých",
  "parish": "Rokycany",
  "records": {
-  "Z": "1817–1827"
+  "Z": "1815–1844",
+  "iZ": "1815–1844"
  },
  "points": [
   {
@@ -23,15 +24,108 @@
    "year": 1827,
    "months": "VI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1827,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1828,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1828,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "iZ",
+   "letters": "G–H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 251,
+   "type": "iZ",
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 252,
+   "type": "iZ",
+   "letters": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 253,
+   "type": "iZ",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 254,
+   "type": "iZ",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 255,
+   "type": "iZ",
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "iZ",
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 262,
+   "type": "iZ",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 263,
+   "type": "iZ",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 264,
+   "type": "iZ",
+   "letters": "S",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "chronological",
+ "places": [
+  "Rokycany"
+ ],
+ "scans": 268
 }

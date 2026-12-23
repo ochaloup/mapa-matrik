@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a5cbaa6c-25ac-4737-aec0-874986494cf3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a5cbaa6c-25ac-4737-aec0-874986494cf3",
+ "signature": "1356",
+ "parish": "Sebranice",
+ "district": "Svitavy",
+ "places": [
+  "Sebranice",
+  "Kaliště",
+  "Lezník",
+  "Lubná",
+  "Pohora",
+  "Střítež",
+  "Široký Důl"
+ ],
+ "place_codes": {
+  "Sebranice": 146382,
+  "Lezník": 80829,
+  "Lubná": 88013,
+  "Střítež": 157872,
+  "Široký Důl": 162663
+ },
+ "records": {
+  "N": "1664–1736",
+  "O": "1664–1736",
+  "Z": "1664–1736"
+ },
+ "scans": 495,
+ "language": "čeština, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1688,
+   "months": "III–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1688,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1688,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1688,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1689,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1696,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1699,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1699,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1701,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1702,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 268,
+   "type": "N",
+   "year": 1729,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 268,
+   "type": "N",
+   "year": 1730,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi dohromady podle data.",
+  "Číslo folia vpravo = snímek − 5.",
+  "Křty na sn. 50 (září a říjen) nemají na straně napsaný rok, proto tu bod chybí.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

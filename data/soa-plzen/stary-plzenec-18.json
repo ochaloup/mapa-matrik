@@ -7,21 +7,595 @@
  "signature": "Starý Plzenec 18",
  "parish": "Starý Plzenec",
  "records": {
-  "O": "1844"
+  "O": "1834–1858"
  },
  "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1834,
+   "months": "X",
+   "place": "Černice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1835,
+   "months": "II–V",
+   "place": "Černice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1836,
+   "months": "V–XI",
+   "place": "Černice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1837,
+   "months": "I–IX",
+   "place": "Černice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1839,
+   "months": "VIII",
+   "place": "Černice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1840,
+   "months": "II–V",
+   "place": "Černice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1840,
+   "months": "XI",
+   "place": "Černice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1841,
+   "months": "V–XI",
+   "place": "Černice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1842,
+   "months": "II–V",
+   "place": "Černice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1858,
+   "months": "II",
+   "note": "všechny vsi dohromady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1836,
+   "months": "I",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1837,
+   "months": "I",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1837,
+   "months": "II",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1838,
+   "months": "I–V",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1839,
+   "months": "I–IX",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1840,
+   "months": "X",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1841,
+   "months": "VI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1841,
+   "months": "X",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1842,
+   "months": "VIII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1843,
+   "months": "I",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1843,
+   "months": "II",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1844,
+   "months": "II",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1845,
+   "months": "V",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1846,
+   "months": "IX",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1847,
+   "months": "II",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1848,
+   "months": "II–XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1849,
+   "months": "II–VII",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1849,
+   "months": "XI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1850,
+   "months": "I–VI",
+   "place": "Mokrouše",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1851,
+   "months": "II–X",
+   "place": "Mokrouše",
+   "note": "poslední zápis je z Koterova",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1834,
+   "months": "IX–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1835,
+   "months": "I",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1835,
+   "months": "I–VI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1835,
+   "months": "VIII–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1836,
+   "months": "I–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1837,
+   "months": "I",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1837,
+   "months": "I–X",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1838,
+   "months": "VII–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1839,
+   "months": "I",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1839,
+   "months": "VI–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1840,
+   "months": "I–V",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1840,
+   "months": "VI–IX",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1840,
+   "months": "X–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1841,
+   "months": "II–VIII",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1841,
+   "months": "X–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1841,
+   "months": "XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1842,
+   "months": "IV",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1842,
+   "months": "VII–X",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1842,
+   "months": "XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1843,
+   "months": "I",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1843,
+   "months": "I–IX",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1843,
+   "months": "XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1844,
+   "months": "I–II",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
   {
    "scan": 116,
    "type": "O",
    "year": 1844,
    "by": "schranka"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1844,
+   "months": "XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1845,
+   "months": "I–IX",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1846,
+   "months": "II",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1846,
+   "months": "II–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1847,
+   "months": "I–II",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1847,
+   "months": "II–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1848,
+   "months": "I–II",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1848,
+   "months": "II–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1848,
+   "months": "XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1849,
+   "months": "II–XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1849,
+   "months": "XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1850,
+   "months": "I–V",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1850,
+   "months": "XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1851,
+   "months": "I–II",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1851,
+   "months": "XI",
+   "place": "Tymákov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1852,
+   "months": "II–VII",
+   "place": "Tymákov",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
- "scans": 137
+ "scans": 137,
+ "district": "Plzeň-město",
+ "language": "čeština",
+ "order": "by_village",
+ "places": [
+  "Černice",
+  "Mokrouše",
+  "Tymákov",
+  "Koterov",
+  "Letkov",
+  "Lhůta",
+  "Sedlec"
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl, poslední léta jsou zapsaná společně na volných stranách.",
+  "Číslo levé strany = 2 × snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ]
 }

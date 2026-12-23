@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4224b426-9b51-4c94-8ecc-da26c9832169",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4224b426-9b51-4c94-8ecc-da26c9832169",
+ "signature": "2078",
+ "parish": "Ústí nad Orlicí",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Hylváty"
+ ],
+ "place_codes": {
+  "Hylváty": 175331
+ },
+ "records": {
+  "N": "1845–1869",
+  "O": "1845–1869",
+  "Z": "1845–1869"
+ },
+ "scans": 203,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1851,
+   "months": "IV–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha jen pro Hylváty, úmrtí mají vlastní oddíl a stránkování.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

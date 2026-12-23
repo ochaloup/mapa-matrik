@@ -1,0 +1,178 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83cc84-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83cc84-f13c-102f-8255-0050568c0263",
+ "signature": "Bi XI 3",
+ "parish": "Poruba",
+ "district": "Ostrava-město",
+ "places": [
+  "Poruba",
+  "Martinov",
+  "Pustkovec",
+  "Svinov",
+  "Třebovice",
+  "Vřesina"
+ ],
+ "place_codes": {
+  "Poruba": 414085,
+  "Martinov": 115371,
+  "Pustkovec": 115304,
+  "Svinov": 414212,
+  "Třebovice": 115436,
+  "Vřesina": 186686
+ },
+ "records": {
+  "N": "1732–1771",
+  "Z": "1732–1771",
+  "O": "1732–1771"
+ },
+ "scans": 190,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1762,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1763,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1765,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1765,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1766,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1766,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1766,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1767,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1734,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1736,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1744,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1744,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1745,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1747,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1748,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1753,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1755,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1759,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1762,
+   "months": "VI–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1760,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Celá fara dohromady, obec je ve sloupci. Křty jsou do sn. 107, od sn. 108 sňatky.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

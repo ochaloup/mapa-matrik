@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "18ef88a1-0e77-4704-88a3-703c2a09d0fd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/18ef88a1-0e77-4704-88a3-703c2a09d0fd",
+ "signature": "4417",
+ "parish": "Svinčany",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Raškovice",
+  "Horní Raškovice",
+  "Chrtníky",
+  "Jedousov",
+  "Ledec",
+  "Lepějovice",
+  "Stojice",
+  "Svinčany",
+  "Svojšice",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Dolní Raškovice": 160822,
+  "Horní Raškovice": 160831,
+  "Chrtníky": 52370,
+  "Jedousov": 58122,
+  "Ledec": 79707,
+  "Stojice": 155586,
+  "Svinčany": 160857,
+  "Svojšice": 161403,
+  "Veselí": 180645
+ },
+ "records": {
+  "iN": "1844–1892"
+ },
+ "scans": 82,
+ "language": "čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1844,
+   "year_to": 1892,
+   "letters": "J",
+   "note": "písmeno začíná na dřívějším snímku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iN",
+   "year": 1871,
+   "year_to": 1880,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "iN",
+   "year": 1880,
+   "year_to": 1889,
+   "letters": "S",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Přečtená je jen část knihy, snímky 30. Ostatní body chybí.",
+  "Snímek 30 má u písmene J roky 1867–1879.",
+  "Rejstřík uvádí jméno dítěte a otce, ves, den a rok narození, písmeno a stranu knihy."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

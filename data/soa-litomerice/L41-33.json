@@ -1,0 +1,359 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L41-33",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L41/33",
+ "parish": "Hodkovice nad Mohelkou",
+ "district": "Liberec",
+ "places": [
+  "Bezděčín",
+  "Jílové",
+  "Pelíkovice",
+  "Petrašovice",
+  "Radoňovice",
+  "Radostín",
+  "Záskalí",
+  "Žďárek"
+ ],
+ "place_codes": {
+  "Jílové": 3417,
+  "Petrašovice": 119644,
+  "Radoňovice": 40355,
+  "Radostín": 138321,
+  "Záskalí": 40363,
+  "Bezděčín": 3409,
+  "Žďárek": 40371
+ },
+ "records": {
+  "Z": "1833–1865"
+ },
+ "scans": 255,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1848,
+   "months": "II–XII",
+   "place": "Bezděčín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1849,
+   "months": "I–VIII",
+   "place": "Bezděčín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1836,
+   "months": "XII",
+   "place": "Jílové",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1837,
+   "place": "Jílové",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1838,
+   "months": "I–VI",
+   "place": "Jílové",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1833,
+   "months": "VI–XII",
+   "place": "Pelíkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1834,
+   "place": "Pelíkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1835,
+   "months": "I–II",
+   "place": "Pelíkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1847,
+   "months": "III–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1847,
+   "months": "XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1848,
+   "months": "I–VIII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1848,
+   "months": "VIII–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1849,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1850,
+   "months": "I–II",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1850,
+   "months": "II–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1851,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1852,
+   "months": "I–IV",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1855,
+   "months": "V–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1856,
+   "months": "I–VI",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1863,
+   "months": "I–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1864,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1865,
+   "months": "I–III",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1834,
+   "months": "VI–XII",
+   "place": "Radoňovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1835,
+   "place": "Radoňovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1836,
+   "place": "Radoňovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1837,
+   "months": "I–II",
+   "place": "Radoňovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1839,
+   "months": "II–XII",
+   "place": "Radostín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1840,
+   "place": "Radostín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1841,
+   "place": "Radostín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1842,
+   "place": "Radostín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1843,
+   "place": "Radostín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1844,
+   "place": "Radostín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1845,
+   "place": "Radostín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1846,
+   "place": "Radostín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1847,
+   "months": "I–IV",
+   "place": "Radostín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1850,
+   "months": "X–XII",
+   "place": "Záskalí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1851,
+   "months": "I–XII",
+   "place": "Záskalí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1836,
+   "months": "VIII–XII",
+   "place": "Žďárek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1837,
+   "place": "Žďárek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1838,
+   "place": "Žďárek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1839,
+   "months": "I–III",
+   "place": "Žďárek",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

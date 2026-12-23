@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "cizkov-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/cizkov-01",
+ "signature": "Čížkov 01",
+ "parish": "Čížkov",
+ "district": "Plzeň-jih",
+ "places": [
+  "Čížkov",
+  "Čečovice",
+  "Měrčín",
+  "Zahrádka",
+  "Chynín",
+  "Přešín",
+  "Železný Újezd",
+  "Číčov",
+  "Mladý Smolivec",
+  "Starý Smolivec",
+  "Budislavice",
+  "Dožice",
+  "Radošice"
+ ],
+ "place_codes": {
+  "Čížkov": 24074,
+  "Měrčín": 18813,
+  "Zahrádka": 24091,
+  "Chynín": 196231,
+  "Přešín": 196240,
+  "Železný Újezd": 196258,
+  "Číčov": 23515,
+  "Mladý Smolivec": 97195,
+  "Starý Smolivec": 97209,
+  "Budislavice": 97187,
+  "Dožice": 31461,
+  "Radošice": 138495,
+  "Čečovice": 18791
+ },
+ "records": {
+  "N": "1701–1714",
+  "iN": "1701–1714"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 109,
+   "type": "iN",
+   "year": 1701,
+   "year_to": 1714,
+   "letters": "A–B",
+   "note": "vpravo, začátek rejstříku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "iN",
+   "year": 1701,
+   "year_to": 1714,
+   "letters": "B–H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "iN",
+   "year": 1701,
+   "year_to": 1714,
+   "letters": "H–K",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík pokřtěných dětí jsou strany 204–208 na konci knihy.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

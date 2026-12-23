@@ -1,0 +1,149 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "51698742-058c-429d-a797-f60f67c79e7b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/51698742-058c-429d-a797-f60f67c79e7b",
+ "signature": "984",
+ "parish": "Chrudim",
+ "district": "Chrudim",
+ "places": [
+  "Chrudim",
+  "Bylany",
+  "Dřenice",
+  "Kočí",
+  "Markovice",
+  "Orel",
+  "Sobětuchy",
+  "Topol",
+  "Trpišov",
+  "Třibřichy",
+  "Vestec",
+  "Vlčnov",
+  "Slatiňany",
+  "Škrovád"
+ ],
+ "place_codes": {
+  "Bylany": 16560,
+  "Dřenice": 32832,
+  "Kočí": 67636,
+  "Orel": 112089,
+  "Sobětuchy": 151963,
+  "Topol": 67644,
+  "Trpišov": 160717,
+  "Třibřichy": 32859,
+  "Vlčnov": 112097,
+  "Slatiňany": 149799,
+  "Škrovád": 149802
+ },
+ "records": {
+  "iO": "1647–1784"
+ },
+ "scans": 82,
+ "language": "čeština, latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 14,
+   "type": "iO",
+   "year": 1748,
+   "year_to": 1778,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1729,
+   "year_to": 1765,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1688,
+   "year_to": 1706,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "iO",
+   "year": 1706,
+   "year_to": 1726,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1727,
+   "year_to": 1744,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1744,
+   "year_to": 1759,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iO",
+   "year": 1648,
+   "year_to": 1684,
+   "letters": "L",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iO",
+   "year": 1753,
+   "year_to": 1784,
+   "letters": "N",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iO",
+   "year": 1647,
+   "year_to": 1662,
+   "letters": "P",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "iO",
+   "year": 1665,
+   "year_to": 1690,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iO",
+   "year": 1692,
+   "year_to": 1716,
+   "letters": "P",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík oddaných podle písmen, uvnitř písmene po letech.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

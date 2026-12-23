@@ -1,0 +1,193 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2813",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2813",
+ "signature": "77",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Blansko",
+  "Těchov",
+  "Hořice",
+  "Horní Lhota",
+  "Olomučany"
+ ],
+ "place_codes": {
+  "Blansko": 411531,
+  "Těchov": 165522,
+  "Hořice": 110302,
+  "Horní Lhota": 43273,
+  "Olomučany": 110957
+ },
+ "records": {
+  "O": "1784–1834"
+ },
+ "scans": 212,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1785,
+   "months": "V",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1785,
+   "months": "XI",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1786,
+   "months": "I–II",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1787,
+   "months": "II–XI",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1789,
+   "months": "XI",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1790,
+   "months": "I–XI",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1791,
+   "months": "X",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1792,
+   "months": "II–XI",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1795,
+   "months": "II",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1797,
+   "months": "II",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1808,
+   "months": "VI",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1817,
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1825,
+   "months": "I",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1787,
+   "months": "I",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1809,
+   "months": "XI",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1804,
+   "months": "VIII",
+   "place": "Těchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1821,
+   "months": "VI",
+   "place": "Těchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1830,
+   "months": "II",
+   "place": "Těchov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Blansko sn. 5–65, Těchov sn. 149–158, Hořice sn. 166–169, Horní Lhota sn. 170–174, Olomučany sn. 180–208. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

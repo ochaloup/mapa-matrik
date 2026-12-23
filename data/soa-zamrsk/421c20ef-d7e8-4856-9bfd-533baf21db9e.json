@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "421c20ef-d7e8-4856-9bfd-533baf21db9e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/421c20ef-d7e8-4856-9bfd-533baf21db9e",
+ "signature": "1932",
+ "parish": "Brandýs nad Orlicí",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Brandýs nad Orlicí"
+ ],
+ "place_codes": {
+  "Brandýs nad Orlicí": 9270
+ },
+ "records": {
+  "N": "1761–1784"
+ },
+ "scans": 161,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1769,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1770,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1773,
+   "months": "VIII–X",
+   "note": "rok podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1774,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Filiální kostel Svatý Jiří je zapsaný společně, ves je u každého zápisu.",
+  "Údaj archivu uvádí ještě řadu vsí farnosti.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -7,9 +7,16 @@
  "signature": "Starý Plzenec 33",
  "parish": "Starý Plzenec",
  "records": {
-  "O": "1902"
+  "O": "1892–1902"
  },
  "points": [
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1892,
+   "months": "X",
+   "by": "ochaloup"
+  },
   {
    "scan": 231,
    "type": "O",
@@ -21,7 +28,24 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
- "scans": 251
+ "scans": 251,
+ "district": "Plzeň-město",
+ "language": "čeština",
+ "order": "chronological",
+ "places": [
+  "Starý Plzenec",
+  "Tymákov",
+  "Koterov",
+  "Černice"
+ ],
+ "notes": [
+  "Číslo listu = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ]
 }

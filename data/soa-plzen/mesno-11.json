@@ -1,0 +1,346 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mesno-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/mesno-11",
+ "signature": "Mešno 11",
+ "parish": "Mešno",
+ "district": "Rokycany",
+ "places": [
+  "Mešno",
+  "Kakejcov",
+  "Kornatice",
+  "Nevid",
+  "Příkosice"
+ ],
+ "place_codes": {
+  "Mešno": 93521,
+  "Kakejcov": 93505,
+  "Kornatice": 93513,
+  "Nevid": 104329,
+  "Příkosice": 136018
+ },
+ "records": {
+  "O": "1851–1891"
+ },
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1853,
+   "months": "XI",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1854,
+   "months": "X",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1854,
+   "months": "XI",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1856,
+   "months": "I",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1856,
+   "months": "VII",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1857,
+   "months": "XI",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1862,
+   "months": "VI–XI",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1864,
+   "months": "XI",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1865,
+   "months": "V",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1866,
+   "months": "V–XI",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1866,
+   "months": "XI",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1867,
+   "months": "III",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1868,
+   "months": "II",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1884,
+   "months": "II",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1884,
+   "months": "XI",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1885,
+   "months": "VI",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1885,
+   "months": "VI–XI",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1886,
+   "months": "X–XI",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1887,
+   "months": "I–II",
+   "place": "Mešno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1856,
+   "months": "IX–X",
+   "place": "Kakejcov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1860,
+   "months": "I",
+   "place": "Kakejcov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1861,
+   "months": "I–VI",
+   "place": "Kakejcov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1851,
+   "months": "VI",
+   "place": "Kornatice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1852,
+   "months": "XI",
+   "place": "Kornatice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1854,
+   "months": "I–II",
+   "place": "Kornatice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1855,
+   "months": "II",
+   "place": "Kornatice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1856,
+   "months": "I",
+   "place": "Kornatice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1856,
+   "months": "VI",
+   "place": "Kornatice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1858,
+   "months": "V",
+   "place": "Kornatice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1856,
+   "months": "VI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1857,
+   "months": "IV",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1854,
+   "months": "IX",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1855,
+   "months": "VII",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1856,
+   "months": "XI",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1857,
+   "months": "XI",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1858,
+   "months": "II",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1881,
+   "months": "X",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1882,
+   "months": "X–XI",
+   "place": "Příkosice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je psaná po vsích.",
+  "Oddíl Nevid jsou listy 112–155.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

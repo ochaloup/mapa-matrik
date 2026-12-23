@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b1d31fe0-a363-43cf-aa61-8f999ad771c4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b1d31fe0-a363-43cf-aa61-8f999ad771c4",
+ "signature": "417",
+ "parish": "Dašice",
+ "district": "Pardubice",
+ "places": [
+  "Dašice",
+  "Hostovice",
+  "Komárov",
+  "Kostěnice",
+  "Lány u Dašic",
+  "Mnětice",
+  "Moravanský",
+  "Prachovice",
+  "Štětín",
+  "Velké Koloděje",
+  "Velkolánské",
+  "Zminný"
+ ],
+ "place_codes": {
+  "Dašice": 24791,
+  "Hostovice": 45993,
+  "Kostěnice": 70572,
+  "Lány u Dašic": 79103,
+  "Mnětice": 19984,
+  "Moravanský": 98477,
+  "Prachovice": 24805,
+  "Velké Koloděje": 179043,
+  "Velkolánské": 410462,
+  "Zminný": 193381
+ },
+ "records": {
+  "N": "1765–1791",
+  "O": "1765–1791",
+  "Z": "1765–1791"
+ },
+ "scans": 181,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1786,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1765,
+   "months": "I–II",
+   "note": "začátek úmrtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1774,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1779,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1779,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1780,
+   "months": "I–IV",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty, sňatky a úmrtí mají vlastní oddíly.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

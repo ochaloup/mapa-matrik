@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "824",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/824",
+ "signature": "12144",
+ "parish": "Staré Město",
+ "district": "Uherské Hradiště",
+ "places": [
+  "Staré Město"
+ ],
+ "place_codes": {
+  "Staré Město": 412651
+ },
+ "records": {
+  "Z": "1884–1913"
+ },
+ "scans": 353,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1887,
+   "months": "IX",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

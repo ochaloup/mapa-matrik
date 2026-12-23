@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9781",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9781",
+ "signature": "12124",
+ "parish": "Staré Město",
+ "district": "Uherské Hradiště",
+ "places": [
+  "Staré Město"
+ ],
+ "place_codes": {
+  "Staré Město": 412651
+ },
+ "records": {
+  "N": "1796–1834"
+ },
+ "scans": 275,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1800,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1815,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1816,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1823,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1823,
+   "months": "III–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1831,
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

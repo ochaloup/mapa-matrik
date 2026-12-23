@@ -1,0 +1,197 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uherce-30",
+ "url": "https://www.portafontium.eu/register/soap-pn/uherce-30",
+ "signature": "Úherce 30",
+ "parish": "Úherce",
+ "district": "Plzeň-sever",
+ "places": [
+  "Kamenný Újezd",
+  "Nýřany"
+ ],
+ "place_codes": {
+  "Kamenný Újezd": 108472,
+  "Nýřany": 406554
+ },
+ "records": {
+  "iN": "1786–1900"
+ },
+ "scans": 114,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "iN",
+   "year": 1790,
+   "year_to": 1898,
+   "place": "Kamenný Újezd",
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 3,
+   "type": "iN",
+   "year": 1797,
+   "year_to": 1877,
+   "place": "Kamenný Újezd",
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1888,
+   "year_to": 1900,
+   "place": "Kamenný Újezd",
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1817,
+   "year_to": 1884,
+   "place": "Kamenný Újezd",
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1865,
+   "year_to": 1878,
+   "place": "Nýřany",
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1869,
+   "year_to": 1875,
+   "place": "Nýřany",
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1889,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1790,
+   "year_to": 1877,
+   "place": "Nýřany",
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "iN",
+   "year": 1877,
+   "year_to": 1890,
+   "place": "Nýřany",
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iN",
+   "year": 1890,
+   "year_to": 1892,
+   "place": "Nýřany",
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1863,
+   "place": "Nýřany",
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "iN",
+   "year": 1863,
+   "year_to": 1874,
+   "place": "Nýřany",
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "iN",
+   "year": 1874,
+   "year_to": 1879,
+   "place": "Nýřany",
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "iN",
+   "year": 1879,
+   "year_to": 1883,
+   "place": "Nýřany",
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "iN",
+   "year": 1883,
+   "year_to": 1887,
+   "place": "Nýřany",
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iN",
+   "year": 1887,
+   "year_to": 1891,
+   "place": "Nýřany",
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "year": 1890,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "year": 1861,
+   "year_to": 1893,
+   "place": "Nýřany",
+   "letters": "U",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

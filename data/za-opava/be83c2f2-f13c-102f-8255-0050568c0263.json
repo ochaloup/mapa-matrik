@@ -1,0 +1,128 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83c2f2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be83c2f2-f13c-102f-8255-0050568c0263",
+ "signature": "Bi IX 6",
+ "parish": "Plesná",
+ "district": "Ostrava-město",
+ "places": [
+  "Plesná",
+  "Děhylov",
+  "Dobroslavice",
+  "Jilešovice",
+  "Martinov",
+  "Pustkovec"
+ ],
+ "place_codes": {
+  "Plesná": 414093,
+  "Martinov": 115371,
+  "Pustkovec": 115304
+ },
+ "records": {
+  "Z": "1830–1863"
+ },
+ "scans": 171,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1830,
+   "months": "V",
+   "place": "Děhylov",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1848,
+   "months": "I",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1849,
+   "months": "VI",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1851,
+   "months": "X",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1852,
+   "months": "VIII",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1857,
+   "year_to": 1858,
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1860,
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1861,
+   "months": "IX",
+   "place": "Děhylov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1831,
+   "months": "VIII",
+   "place": "Martinov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1844,
+   "months": "IV",
+   "place": "Martinov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1855,
+   "months": "IX",
+   "place": "Martinov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

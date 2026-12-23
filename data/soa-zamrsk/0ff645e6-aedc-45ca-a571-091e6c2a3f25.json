@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0ff645e6-aedc-45ca-a571-091e6c2a3f25",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0ff645e6-aedc-45ca-a571-091e6c2a3f25",
+ "signature": "4443",
+ "parish": "Turkovice",
+ "district": "Pardubice",
+ "places": [
+  "Turkovice",
+  "Bílý Kámen",
+  "Březinka",
+  "Bukovina u Přelouče",
+  "Holotín",
+  "Hošťalovice",
+  "Licomělice",
+  "Podhořany u Ronova",
+  "Rašovy",
+  "Sovolusky"
+ ],
+ "place_codes": {
+  "Turkovice": 171590,
+  "Bukovina u Přelouče": 16063,
+  "Holotín": 155578,
+  "Rašovy": 171581,
+  "Sovolusky": 152684
+ },
+ "records": {
+  "iN": "1775–1863"
+ },
+ "scans": 84,
+ "language": "latina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1815,
+   "letters": "J",
+   "note": "příjmení Jelínek, řazeno po vsích",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "year": 1803,
+   "year_to": 1837,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "year": 1776,
+   "year_to": 1783,
+   "letters": "H",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1814,
+   "letters": "H",
+   "note": "řazeno po vsích",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "iN",
+   "year": 1787,
+   "year_to": 1853,
+   "letters": "J",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1775,
+   "year_to": 1800,
+   "letters": "K",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "year": 1821,
+   "year_to": 1863,
+   "letters": "N",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1842,
+   "year_to": 1862,
+   "letters": "R",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů podle písmen. Starší zápisy jsou uvnitř písmene po vsích, roky se tam proto opakují.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

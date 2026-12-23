@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mesno-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/mesno-07",
+ "signature": "Mešno 07",
+ "parish": "Mešno",
+ "district": "Rokycany",
+ "places": [
+  "Mešno"
+ ],
+ "place_codes": {
+  "Mešno": 93521
+ },
+ "records": {
+  "iZ": "1786–1949"
+ },
+ "scans": 61,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 14,
+   "type": "iZ",
+   "year": 1889,
+   "year_to": 1921,
+   "letters": "E",
+   "note": "přibližně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iZ",
+   "year": 1786,
+   "year_to": 1941,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iZ",
+   "year": 1817,
+   "year_to": 1869,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iZ",
+   "year": 1918,
+   "year_to": 1949,
+   "letters": "H",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iZ",
+   "year": 1788,
+   "year_to": 1797,
+   "letters": "K",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "iZ",
+   "year": 1797,
+   "year_to": 1817,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iZ",
+   "year": 1818,
+   "year_to": 1839,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iZ",
+   "year": 1839,
+   "year_to": 1856,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iZ",
+   "year": 1857,
+   "year_to": 1869,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iZ",
+   "year": 1869,
+   "year_to": 1878,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iZ",
+   "year": 1878,
+   "year_to": 1896,
+   "letters": "K",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík zemřelých.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

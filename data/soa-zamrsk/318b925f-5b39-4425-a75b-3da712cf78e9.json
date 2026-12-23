@@ -1,0 +1,262 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "318b925f-5b39-4425-a75b-3da712cf78e9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/318b925f-5b39-4425-a75b-3da712cf78e9",
+ "signature": "3122",
+ "parish": "Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Horní Sloupnice",
+  "Dolní Sloupnice",
+  "Džbánov"
+ ],
+ "place_codes": {
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Džbánov": 34339
+ },
+ "records": {
+  "N": "1826–1871"
+ },
+ "scans": 579,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1836,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1838,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1840,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 330,
+   "type": "N",
+   "year": 1843,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 380,
+   "type": "N",
+   "year": 1845,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 430,
+   "type": "N",
+   "year": 1847,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 450,
+   "type": "N",
+   "year": 1848,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 465,
+   "type": "N",
+   "year": 1849,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 485,
+   "type": "N",
+   "year": 1851,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 500,
+   "type": "N",
+   "year": 1851,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 505,
+   "type": "N",
+   "year": 1851,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 505,
+   "type": "N",
+   "year": 1852,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 518,
+   "type": "N",
+   "year": 1836,
+   "months": "IV–V",
+   "place": "Džbánov",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 519,
+   "type": "N",
+   "year": 1836,
+   "months": "VI–XI",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 520,
+   "type": "N",
+   "year": 1836,
+   "months": "XII",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 520,
+   "type": "N",
+   "year": 1837,
+   "months": "II",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 524,
+   "type": "N",
+   "year": 1838,
+   "months": "VI–VII",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 527,
+   "type": "N",
+   "year": 1839,
+   "months": "IV–XII",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 528,
+   "type": "N",
+   "year": 1840,
+   "months": "I–V",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 529,
+   "type": "N",
+   "year": 1840,
+   "months": "VII–XI",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 530,
+   "type": "N",
+   "year": 1841,
+   "months": "I–II",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 531,
+   "type": "N",
+   "year": 1841,
+   "months": "III",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 532,
+   "type": "N",
+   "year": 1841,
+   "months": "IV",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 533,
+   "type": "N",
+   "year": 1841,
+   "months": "V–VI",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 536,
+   "type": "N",
+   "year": 1842,
+   "months": "VII–XI",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 536,
+   "type": "N",
+   "year": 1843,
+   "months": "I",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 539,
+   "type": "N",
+   "year": 1844,
+   "months": "I–III",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 540,
+   "type": "N",
+   "year": 1844,
+   "months": "IX–X",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 540,
+   "type": "N",
+   "year": 1845,
+   "months": "I–II",
+   "place": "Džbánov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Horní a Dolní Sloupnice jsou zapsané společně, ves je v posledním sloupci.",
+  "Džbánov má od roku 1836 vlastní oddíl od snímku 518. Podle poznámky v knize je v letech 1828–1836 společně se Sloupnicí od strany 17.",
+  "Číslo strany = snímek − 4 (snímky 150–465), od snímku 485 snímek − 5.",
+  "V knize jsou i křty evangelíků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

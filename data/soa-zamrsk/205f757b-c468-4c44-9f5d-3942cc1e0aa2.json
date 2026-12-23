@@ -1,0 +1,299 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "205f757b-c468-4c44-9f5d-3942cc1e0aa2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/205f757b-c468-4c44-9f5d-3942cc1e0aa2",
+ "signature": "2059",
+ "parish": "Svatý Jiří",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Svatý Jiří",
+  "Jehnědí",
+  "Oucmanice",
+  "Loučky"
+ ],
+ "place_codes": {
+  "Svatý Jiří": 107603,
+  "Jehnědí": 58190,
+  "Oucmanice": 117056,
+  "Loučky": 87033
+ },
+ "records": {
+  "Z": "1807–1847"
+ },
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1815,
+   "months": "II–X",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1825,
+   "months": "VI–XII",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1826,
+   "months": "I–XI",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1827,
+   "months": "I–II",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1827,
+   "months": "III–XI",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1828,
+   "months": "II–III",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1828,
+   "months": "VII–XI",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1829,
+   "months": "IV–X",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1829,
+   "months": "XII",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1830,
+   "months": "I–XII",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1831,
+   "months": "I–XII",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1832,
+   "months": "II–XII",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1833,
+   "months": "I–VI",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1833,
+   "months": "VII–XI",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1834,
+   "months": "I–IV",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1834,
+   "months": "IV–XII",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1835,
+   "months": "I–III",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1846,
+   "months": "I–V",
+   "place": "Jehnědí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "title",
+   "year": 1807,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1807,
+   "months": "II–X",
+   "place": "Svatý Jiří",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1808,
+   "months": "III–XI",
+   "place": "Svatý Jiří",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1809,
+   "months": "XII",
+   "place": "Svatý Jiří",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1810,
+   "months": "I–VI",
+   "place": "Svatý Jiří",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1812,
+   "months": "X",
+   "place": "Svatý Jiří",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1813,
+   "months": "II–VIII",
+   "place": "Svatý Jiří",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1814,
+   "months": "II–XII",
+   "place": "Svatý Jiří",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1815,
+   "months": "I–II",
+   "place": "Svatý Jiří",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1829,
+   "months": "I–IX",
+   "place": "Oucmanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1830,
+   "months": "IV",
+   "place": "Oucmanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1807,
+   "months": "IV–IX",
+   "place": "Loučky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1808,
+   "months": "V–VIII",
+   "place": "Loučky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1809,
+   "months": "II–XII",
+   "place": "Loučky",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Každá ves má vlastní oddíl.",
+  "V oddílu Jehnědí je číslo strany (Pag.) = snímek + 10.",
+  "Nadpis roku bývá podle vojenského roku od listopadu. Body mají rok kalendářní.",
+  "Archiv uvádí i rejstřík zemřelých.",
+  "Podle štítku jsou v knize i Sítiny a Hrádek."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

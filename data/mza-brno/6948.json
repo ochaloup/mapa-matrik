@@ -16,12 +16,47 @@
    "year": 1786,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1806,
+   "year_to": 1807,
+   "place": "Vír",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1807,
+   "year_to": 1808,
+   "place": "Vír",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Žďár nad Sázavou",
+ "language": "němčina",
+ "order": "by_village",
+ "places": [
+  "Rovečné",
+  "Velké Tresné",
+  "Malé Tresné",
+  "Věstín",
+  "Věstínek",
+  "Vír"
+ ],
+ "scans": 159,
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
  ]
 }

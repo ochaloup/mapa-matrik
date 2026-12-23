@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-53",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-53",
+ "signature": "Starý Plzenec 53",
+ "parish": "Starý Plzenec",
+ "district": "Plzeň-město",
+ "places": [
+  "Sedlec"
+ ],
+ "place_codes": {
+  "Sedlec": 155144
+ },
+ "records": {
+  "Z": "1894"
+ },
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1894,
+   "months": "VI–XII",
+   "place": "Sedlec",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

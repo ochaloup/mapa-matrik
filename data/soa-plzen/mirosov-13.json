@@ -1,0 +1,215 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mirosov-13",
+ "url": "https://www.portafontium.eu/register/soap-pn/mirosov-13",
+ "signature": "Mirošov 13",
+ "parish": "Mirošov",
+ "district": "Rokycany",
+ "places": [
+  "Mirošov",
+  "Dobřív",
+  "Hrádek",
+  "Pavlovsko",
+  "Příkosice",
+  "Nová Huť",
+  "Veselá",
+  "Myť"
+ ],
+ "place_codes": {
+  "Mirošov": 95427,
+  "Dobřív": 28002,
+  "Hrádek": 47309,
+  "Pavlovsko": 28029,
+  "Příkosice": 136018,
+  "Nová Huť": 47317,
+  "Veselá": 180521,
+  "Myť": 95435
+ },
+ "records": {
+  "O": "1811–1831",
+  "iO": "1811–1831"
+ },
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1811,
+   "months": "IX",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1812,
+   "months": "IX",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1813,
+   "months": "I–VIII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1816,
+   "months": "VI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1816,
+   "months": "VII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1818,
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1819,
+   "months": "II",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1820,
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1821,
+   "months": "I–XII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1822,
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1823,
+   "months": "I–II",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1823,
+   "months": "XI",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1824,
+   "months": "II–VII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1825,
+   "months": "VII",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1826,
+   "months": "V–IX",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1827,
+   "months": "IX",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1828,
+   "months": "II",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1829,
+   "months": "II",
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1830,
+   "months": "XI",
+   "place": "Nová Huť",
+   "note": "konec oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1831,
+   "place": "Nová Huť",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "iO",
+   "year": 1811,
+   "year_to": 1831,
+   "letters": "V–W",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha je psaná po vsích.",
+  "Strany oddílů: Mirošov 2–59, Dobřív 94–135, Hrádek 190–215, Pavlovsko 240–247, Příkosice 272–297, Nová Huť 330–341, Veselá 374–397, Myť 424–435.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Snímky 128 (X) a 129 (Y) jsou bez zápisů."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

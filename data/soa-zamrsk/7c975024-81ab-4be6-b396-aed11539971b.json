@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7c975024-81ab-4be6-b396-aed11539971b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7c975024-81ab-4be6-b396-aed11539971b",
+ "signature": "1594",
+ "parish": "Borová",
+ "district": "Svitavy",
+ "places": [
+  "Borová",
+  "Oldřiš"
+ ],
+ "place_codes": {
+  "Borová": 7722,
+  "Oldřiš": 110094
+ },
+ "records": {
+  "Z": "1787–1832"
+ },
+ "scans": 260,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "title",
+   "year": 1787,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1788,
+   "months": "I–XII",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1789,
+   "months": "I",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1794,
+   "months": "IX–XII",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1795,
+   "months": "I–VII",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1796,
+   "months": "I–V",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1802,
+   "months": "V–XII",
+   "place": "Borová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1803,
+   "months": "I–XII",
+   "place": "Borová",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Číslo listu vpravo = snímek − 4.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

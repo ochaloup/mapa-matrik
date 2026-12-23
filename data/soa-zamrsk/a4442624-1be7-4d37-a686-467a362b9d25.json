@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a4442624-1be7-4d37-a686-467a362b9d25",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a4442624-1be7-4d37-a686-467a362b9d25",
+ "signature": "518",
+ "parish": "Horní Roveň",
+ "district": "Pardubice",
+ "places": [
+  "Horní Roveň",
+  "Dolní Roveň",
+  "Litětiny",
+  "Platěnice",
+  "Moravany"
+ ],
+ "place_codes": {
+  "Horní Roveň": 43974,
+  "Dolní Roveň": 30082,
+  "Litětiny": 85286,
+  "Platěnice": 98493,
+  "Moravany": 98485
+ },
+ "records": {
+  "N": "1781–1785",
+  "O": "1781–1785",
+  "Z": "1781–1785"
+ },
+ "scans": 75,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1784,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1781,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1782,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1782,
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1782,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–IV",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty, sňatky a úmrtí mají vlastní oddíly s vlastním stránkováním.",
+  "Číslo folia tužkou = snímek − 22.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

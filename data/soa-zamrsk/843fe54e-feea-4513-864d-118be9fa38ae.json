@@ -1,0 +1,133 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "843fe54e-feea-4513-864d-118be9fa38ae",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/843fe54e-feea-4513-864d-118be9fa38ae",
+ "signature": "R 11-11",
+ "parish": "evangelická (helvetská) fara Chvaletice",
+ "district": "Pardubice",
+ "places": [
+  "Chvaletice"
+ ],
+ "place_codes": {
+  "Chvaletice": 165697
+ },
+ "records": {
+  "Z": "1791–1846"
+ },
+ "scans": 139,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1823,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1829,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1829,
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1830,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1830,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1831,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1831,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1831,
+   "months": "VI–XI",
+   "note": "konec přibližně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1831,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1832,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1832,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1832,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1838,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1840,
+   "months": "IX–X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Ves je napsaná u každého zápisu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -7,23 +7,756 @@
  "signature": "Rokycany 27, Matrika zemřelých",
  "parish": "Rokycany",
  "records": {
-  "Z": "1780"
+  "Z": "1771–1784"
  },
  "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1772,
+   "months": "II–IV",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1780,
+   "months": "III–VIII",
+   "place": "Rokycany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1777,
+   "months": "VIII–XII",
+   "place": "Rokycany",
+   "note": "předměstí Pátek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1778,
+   "months": "II",
+   "place": "Rokycany",
+   "note": "předměstí Pátek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1771,
+   "months": "IX–XI",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1771,
+   "months": "XI–XII",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1772,
+   "months": "I",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1772,
+   "months": "II–III",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1772,
+   "months": "III–IV",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV–VI",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1772,
+   "months": "VII–XI",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1773,
+   "months": "I",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1774,
+   "months": "VI–XII",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1775,
+   "months": "IV–XII",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1776,
+   "months": "III–XII",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1777,
+   "months": "II–VII",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1777,
+   "months": "VIII–XII",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1778,
+   "months": "V–VIII",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1779,
+   "months": "I–XII",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1780,
+   "months": "I–IX",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1781,
+   "months": "VII–X",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1782,
+   "months": "II–VI",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1782,
+   "months": "VI–XII",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–XI",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1783,
+   "months": "XI–XII",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1784,
+   "months": "II–III",
+   "place": "Rokycany",
+   "note": "předměstí Kamení",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1771,
+   "months": "IX–XII",
+   "place": "Litohlavy",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1772,
+   "months": "I",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1772,
+   "months": "I–V",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1775,
+   "months": "XI",
+   "place": "Litohlavy",
+   "note": "na snímku jsou i starší zápisy téhož roku",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1776,
+   "months": "I–X",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1777,
+   "months": "X",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1778,
+   "months": "IV–IX",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1779,
+   "months": "II–VII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1779,
+   "months": "VIII–XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1780,
+   "months": "I–VI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
   {
    "scan": 83,
    "type": "Z",
    "year": 1780,
    "by": "pe-pan"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1782,
+   "months": "VII–XII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–VIII",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1771,
+   "months": "IX–XII",
+   "place": "Borek",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1772,
+   "months": "II",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1773,
+   "months": "III–IV",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1774,
+   "months": "II–X",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1775,
+   "months": "VII–XII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1776,
+   "months": "V",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1777,
+   "months": "III",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1780,
+   "months": "II–V",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1781,
+   "months": "II–XII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1782,
+   "months": "III–IV",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1783,
+   "months": "VIII–XII",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1784,
+   "months": "I–IV",
+   "place": "Borek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1772,
+   "months": "III–VII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1773,
+   "months": "X",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1774,
+   "months": "VIII–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1775,
+   "months": "IX",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1776,
+   "months": "V",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1777,
+   "months": "II–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1780,
+   "months": "XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1781,
+   "months": "II–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1782,
+   "months": "XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1771,
+   "months": "IX–XII",
+   "place": "Kamenný Újezd",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1772,
+   "months": "I",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1772,
+   "months": "I–X",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1773,
+   "months": "I–VI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1773,
+   "months": "X",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1774,
+   "months": "I–XI",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1775,
+   "months": "III–X",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1775,
+   "months": "XI–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1776,
+   "months": "I",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1777,
+   "months": "III–VIII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1777,
+   "months": "IX–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1778,
+   "months": "I–X",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1779,
+   "months": "II–IV",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1779,
+   "months": "XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1780,
+   "months": "II–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1781,
+   "months": "II–IX",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1782,
+   "months": "I–IX",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1782,
+   "months": "X",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–XII",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1784,
+   "months": "I–III",
+   "place": "Kamenný Újezd",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1771,
+   "months": "X–XII",
+   "place": "Klabava",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1772,
+   "months": "II–III",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1778,
+   "months": "VI–XI",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1779,
+   "months": "V–IX",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1780,
+   "months": "III–VII",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1781,
+   "months": "II–VII",
+   "place": "Klabava",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Každá ves i předměstí má vlastní oddíl: město Rokycany, předměstí Pátek, předměstí Kamení (snímky 62–73), Litohlavy (75–84), Borek (86–92), Kocanda (94–96), Kamenný Újezd (98–105) a Klabava (od 106)."
+ ],
+ "district": "Rokycany",
+ "language": "latina",
+ "order": "chronological",
+ "places": [
+  "Rokycany",
+  "Litohlavy",
+  "Borek",
+  "Kocanda",
+  "Kamenný Újezd",
+  "Klabava"
  ]
 }

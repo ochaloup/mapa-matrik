@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "63936301-ecb1-4c40-979f-7e0a0c20d97f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/63936301-ecb1-4c40-979f-7e0a0c20d97f",
+ "signature": "R 8-4",
+ "parish": "Dolní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Dolní Sloupnice",
+  "Horní Sloupnice",
+  "Vlčkov",
+  "Džbánov"
+ ],
+ "place_codes": {
+  "Dolní Sloupnice": 30171,
+  "Horní Sloupnice": 44121,
+  "Vlčkov": 183831
+ },
+ "records": {
+  "N": "1869–1879"
+ },
+ "scans": 157,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1872,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1872,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1872,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1872,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1872,
+   "months": "X",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Evangelická matrika (reformovaný sbor). Všechny vsi dohromady po datu.",
+  "Číslo folia = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

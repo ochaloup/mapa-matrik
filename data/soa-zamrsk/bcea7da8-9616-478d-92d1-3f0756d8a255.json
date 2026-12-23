@@ -1,0 +1,241 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bcea7da8-9616-478d-92d1-3f0756d8a255",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bcea7da8-9616-478d-92d1-3f0756d8a255",
+ "signature": "883",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Morašice",
+  "Vápenný Podol"
+ ],
+ "place_codes": {
+  "Morašice": 98361,
+  "Vápenný Podol": 176940
+ },
+ "records": {
+  "iO": "1730–1808"
+ },
+ "scans": 53,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "year": 1730,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1731,
+   "year_to": 1753,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1754,
+   "year_to": 1799,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1800,
+   "year_to": 1806,
+   "letters": "B",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1730,
+   "year_to": 1777,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iO",
+   "year": 1731,
+   "year_to": 1757,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "year": 1758,
+   "year_to": 1808,
+   "letters": "G",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "year": 1731,
+   "year_to": 1750,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1751,
+   "year_to": 1776,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "year": 1777,
+   "year_to": 1803,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1732,
+   "year_to": 1805,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "iO",
+   "year": 1806,
+   "letters": "J",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iO",
+   "year": 1730,
+   "year_to": 1746,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "iO",
+   "year": 1747,
+   "year_to": 1769,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1770,
+   "year_to": 1789,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1789,
+   "year_to": 1808,
+   "letters": "K",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1732,
+   "year_to": 1789,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iO",
+   "year": 1803,
+   "year_to": 1807,
+   "letters": "L",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1730,
+   "year_to": 1759,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1804,
+   "year_to": 1808,
+   "letters": "M",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iO",
+   "year": 1731,
+   "year_to": 1755,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1756,
+   "year_to": 1808,
+   "letters": "N",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "iO",
+   "year": 1730,
+   "year_to": 1743,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1745,
+   "year_to": 1766,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1766,
+   "year_to": 1789,
+   "letters": "P",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík sňatků jen z přifařených vsí, bez města.",
+  "Nové písmeno začíná na pravé straně.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

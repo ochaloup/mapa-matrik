@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9341bd4b-28a2-425d-942d-3aebb2258ad0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9341bd4b-28a2-425d-942d-3aebb2258ad0",
+ "signature": "7922",
+ "parish": "Ústí nad Orlicí",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Ústí nad Orlicí"
+ ],
+ "place_codes": {
+  "Ústí nad Orlicí": 411361
+ },
+ "records": {
+  "iZ": "1823–1918"
+ },
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 60,
+   "type": "iZ",
+   "year": 1881,
+   "year_to": 1890,
+   "letters": "K",
+   "note": "vpravo vložený list s lety 1886–1890",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "iZ",
+   "year": 1856,
+   "year_to": 1861,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1917,
+   "letters": "G",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "iZ",
+   "year": 1825,
+   "year_to": 1890,
+   "letters": "H",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "iZ",
+   "year": 1872,
+   "year_to": 1918,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "iZ",
+   "year": 1845,
+   "year_to": 1886,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "iZ",
+   "year": 1884,
+   "year_to": 1917,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "iZ",
+   "year": 1824,
+   "year_to": 1836,
+   "letters": "S, Š",
+   "note": "vpravo, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "iZ",
+   "year": 1836,
+   "year_to": 1862,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "iZ",
+   "year": 1862,
+   "year_to": 1883,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "iZ",
+   "year": 1883,
+   "year_to": 1902,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "iZ",
+   "year": 1903,
+   "year_to": 1918,
+   "letters": "S, Š",
+   "note": "konec písmene, pokračuje na vloženém listu vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "iZ",
+   "year": 1909,
+   "year_to": 1914,
+   "letters": "T",
+   "note": "vpravo pod vloženým listem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "iZ",
+   "year": 1839,
+   "year_to": 1904,
+   "letters": "I, J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "iZ",
+   "year": 1826,
+   "year_to": 1916,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "iZ",
+   "year": 1897,
+   "year_to": 1917,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Rejstřík podle písmen, uvnitř písmene po letech. Uvádí den úmrtí, matriku a stranu, ves neuvádí.",
+  "Archiv uvádí i Hylváty, Dlouhou Třebovou, Černovír, Kerhartice a Oldřichovice.",
+  "V knize je víc abeced za sebou, každá pro jinou skupinu matrik, proto se písmena opakují."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

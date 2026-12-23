@@ -1,0 +1,795 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mesno-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/mesno-12",
+ "signature": "Mešno 12",
+ "parish": "Mešno",
+ "district": "Rokycany",
+ "places": [
+  "Mešno",
+  "Kakejcov",
+  "Kornatice",
+  "Nevid",
+  "Příkosice"
+ ],
+ "place_codes": {
+  "Mešno": 93521,
+  "Kakejcov": 93505,
+  "Kornatice": 93513,
+  "Nevid": 104329,
+  "Příkosice": 136018
+ },
+ "records": {
+  "Z": "1847–1892"
+ },
+ "scans": 232,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1847,
+   "months": "III–IX",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1847,
+   "months": "X–XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1848,
+   "months": "I–V",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1848,
+   "months": "VI–IX",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1849,
+   "months": "I",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1849,
+   "months": "III–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1849,
+   "months": "XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1850,
+   "months": "III–V",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1851,
+   "months": "I–VI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1851,
+   "months": "VIII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1852,
+   "months": "VI–VIII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1852,
+   "months": "XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1853,
+   "months": "I–IV",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1853,
+   "months": "V",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1854,
+   "months": "I–II",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1854,
+   "months": "VII–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1854,
+   "months": "XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1855,
+   "months": "I–IV",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1855,
+   "months": "IV–VIII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1855,
+   "months": "VIII–IX",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1856,
+   "months": "I–II",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1856,
+   "months": "II–IV",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1857,
+   "months": "II–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1858,
+   "months": "I–X",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1858,
+   "months": "XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1859,
+   "months": "III–IX",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1858,
+   "months": "XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1859,
+   "months": "III–IX",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1860,
+   "months": "I–VI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1860,
+   "months": "IX–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1861,
+   "months": "I–III",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1861,
+   "months": "V–XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1862,
+   "months": "I",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1862,
+   "months": "II–V",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1862,
+   "months": "VII–XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1863,
+   "months": "I–II",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1863,
+   "months": "VI–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1864,
+   "months": "III",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1864,
+   "months": "V–VIII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1864,
+   "months": "X",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1865,
+   "months": "II–IV",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1865,
+   "months": "V–XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1865,
+   "months": "XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1866,
+   "months": "II–III",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1867,
+   "months": "V",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1867,
+   "months": "V–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1867,
+   "months": "XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1868,
+   "months": "I–V",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1868,
+   "months": "V–VIII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1869,
+   "months": "I–V",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1869,
+   "months": "V–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1870,
+   "months": "II–VI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1870,
+   "months": "VI–X",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1871,
+   "months": "I–II",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1871,
+   "months": "II–IX",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1872,
+   "months": "III–VI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1872,
+   "months": "VII–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1873,
+   "months": "III",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1873,
+   "months": "III–X",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1873,
+   "months": "XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1874,
+   "months": "I–X",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1874,
+   "months": "X–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1875,
+   "months": "III–XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1875,
+   "months": "XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1876,
+   "months": "VII–XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1876,
+   "months": "XI–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1877,
+   "months": "V–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1878,
+   "months": "I–VI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1878,
+   "months": "VI–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1879,
+   "months": "I–X",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1880,
+   "months": "IV–V",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1880,
+   "months": "V–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1881,
+   "months": "I",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1881,
+   "months": "II–VI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1882,
+   "months": "V–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1883,
+   "months": "I–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1884,
+   "months": "I–VII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1884,
+   "months": "IX–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1885,
+   "months": "VI–X",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1886,
+   "months": "I–VI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1886,
+   "months": "IX",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1887,
+   "months": "III–VI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1887,
+   "months": "VI–XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1888,
+   "months": "I–IV",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1888,
+   "months": "VI–X",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1889,
+   "months": "V–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1890,
+   "months": "III",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1890,
+   "months": "VII–XII",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1891,
+   "months": "III–X",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1891,
+   "months": "XI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1892,
+   "months": "I–III",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1892,
+   "months": "II–VI",
+   "place": "Nevid",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1847,
+   "months": "V–XII",
+   "place": "Kakejcov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1848,
+   "months": "IV",
+   "place": "Kakejcov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl. Nevid je na snímcích 100–155 a jde od března 1847 do června 1892, Kakejcov začíná na snímku 156. Ostatní vsi jsem nečetl.",
+  "Folio je vytištěné vpravo nahoře a je o jednu vyšší než číslo snímku až do snímku 115 (snímek 100 má folio 101). Snímek 116 je tatáž dvoustrana jako 115 s vloženým ohlášením ke sňatku z roku 1861, odtud se folio rovná číslu snímku.",
+  "V letech 1847–1849 je část zápisů psaná kurentem, ale česky."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

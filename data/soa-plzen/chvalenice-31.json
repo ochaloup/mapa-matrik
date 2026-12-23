@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chvalenice-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/chvalenice-31",
+ "signature": "Chválenice 31",
+ "parish": "Chválenice",
+ "district": "Plzeň-město",
+ "places": [
+  "Chválenice"
+ ],
+ "place_codes": {
+  "Chválenice": 54950
+ },
+ "records": {
+  "iZ": "1755–1840"
+ },
+ "scans": 75,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 10,
+   "type": "iZ",
+   "year": 1830,
+   "year_to": 1840,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iZ",
+   "year": 1827,
+   "year_to": 1839,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "iZ",
+   "year": 1755,
+   "year_to": 1810,
+   "letters": "J",
+   "note": "vpravo, písař píše J i jako G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "iZ",
+   "year": 1799,
+   "year_to": 1838,
+   "letters": "J",
+   "note": "vpravo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iZ",
+   "year": 1838,
+   "year_to": 1840,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iZ",
+   "year": 1809,
+   "year_to": 1830,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "iZ",
+   "year": 1832,
+   "year_to": 1840,
+   "letters": "L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "iZ",
+   "year": 1756,
+   "year_to": 1784,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "year": 1788,
+   "year_to": 1840,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iZ",
+   "year": 1755,
+   "year_to": 1763,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iZ",
+   "year": 1763,
+   "year_to": 1802,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "iZ",
+   "year": 1822,
+   "year_to": 1840,
+   "letters": "N",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík zemřelých celé farnosti založený roku 1807; sloupce svazek, list, jméno, stáří, ves, rok a den.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

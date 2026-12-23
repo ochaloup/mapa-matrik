@@ -7,9 +7,205 @@
  "signature": "Rokycany 15, Matrika narozených Index narozených",
  "parish": "Rokycany",
  "records": {
-  "N": "1861"
+  "N": "1854–1861"
  },
  "points": [
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1859,
+   "months": "V–VII",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1859,
+   "months": "VII–VIII",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1859,
+   "months": "VIII–IX",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1859,
+   "months": "IX–XI",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1860,
+   "months": "II–III",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1860,
+   "months": "VIII",
+   "place": "Klabava",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1861,
+   "months": "III",
+   "place": "Klabava",
+   "note": "dole odkaz: ostatní viz str. 51",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1854,
+   "months": "IV–V",
+   "place": "Kocanda",
+   "note": "začátek oddílu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1855,
+   "months": "II–VII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1855,
+   "months": "X",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1856,
+   "months": "I",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1856,
+   "months": "VI–IX",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1856,
+   "months": "X",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1857,
+   "months": "III–VI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1857,
+   "months": "VII–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1858,
+   "months": "IV",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1858,
+   "months": "VII–XII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1859,
+   "months": "II–III",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1859,
+   "months": "III–XI",
+   "place": "Kocanda",
+   "note": "je tu i zápis z Kamenného Újezda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1860,
+   "months": "VI–X",
+   "place": "Kocanda",
+   "note": "je tu i zápis z Klabavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1860,
+   "months": "XI",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1861,
+   "months": "II–VIII",
+   "place": "Kocanda",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1854,
+   "months": "II–III",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1854,
+   "months": "IX–XI",
+   "place": "Litohlavy",
+   "by": "ochaloup"
+  },
   {
    "scan": 174,
    "type": "N",
@@ -22,9 +218,23 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "district": "Rokycany",
+ "language": "čeština",
+ "order": "chronological",
+ "places": [
+  "Klabava",
+  "Kocanda",
+  "Litohlavy"
+ ],
+ "scans": 268
 }

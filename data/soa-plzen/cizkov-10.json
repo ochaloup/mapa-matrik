@@ -1,0 +1,163 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "cizkov-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/cizkov-10",
+ "signature": "Čížkov 10",
+ "parish": "Čížkov",
+ "district": "Plzeň-jih",
+ "places": [
+  "Čížkov",
+  "Čečovice",
+  "Měrčín",
+  "Zahrádka",
+  "Chynín",
+  "Přešín",
+  "Železný Újezd",
+  "Číčov",
+  "Mladý Smolivec",
+  "Starý Smolivec",
+  "Budislavice",
+  "Dožice",
+  "Radošice"
+ ],
+ "place_codes": {
+  "Čížkov": 24074,
+  "Měrčín": 18813,
+  "Zahrádka": 24091,
+  "Chynín": 196231,
+  "Přešín": 196240,
+  "Železný Újezd": 196258,
+  "Číčov": 23515,
+  "Mladý Smolivec": 97195,
+  "Starý Smolivec": 97209,
+  "Budislavice": 97187,
+  "Dožice": 31461,
+  "Radošice": 138495,
+  "Čečovice": 18791
+ },
+ "records": {
+  "O": "1723–1750"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1723,
+   "months": "I",
+   "note": "začátek knihy",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1723,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1723,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1724,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1724,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1724,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1725,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1725,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1725,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1725,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1726,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1726,
+   "months": "VI–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1726,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1727,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1727,
+   "months": "X–XI",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi jsou dohromady podle data, ves je psaná na okraji.",
+  "Číslo folia = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

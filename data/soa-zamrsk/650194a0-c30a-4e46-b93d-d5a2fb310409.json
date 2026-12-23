@@ -1,0 +1,126 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "650194a0-c30a-4e46-b93d-d5a2fb310409",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/650194a0-c30a-4e46-b93d-d5a2fb310409",
+ "signature": "4442",
+ "parish": "Turkovice",
+ "district": "Pardubice",
+ "places": [
+  "Turkovice",
+  "Bílý Kámen",
+  "Březinka",
+  "Bukovina u Přelouče",
+  "Holotín",
+  "Hošťalovice"
+ ],
+ "place_codes": {
+  "Turkovice": 171590,
+  "Bukovina u Přelouče": 16063,
+  "Holotín": 155578
+ },
+ "records": {
+  "iZ": "1775–1875"
+ },
+ "scans": 77,
+ "language": "latina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 14,
+   "type": "iZ",
+   "year": 1775,
+   "year_to": 1875,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "iZ",
+   "year": 1775,
+   "year_to": 1875,
+   "letters": "G",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "iZ",
+   "year": 1775,
+   "year_to": 1875,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iZ",
+   "year": 1775,
+   "year_to": 1875,
+   "letters": "H, J",
+   "note": "vlevo konec H s lety od 1861, vpravo začátek J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "iZ",
+   "year": 1775,
+   "year_to": 1860,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "iZ",
+   "year": 1861,
+   "year_to": 1875,
+   "letters": "J",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iZ",
+   "year": 1775,
+   "year_to": 1875,
+   "letters": "P",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "iZ",
+   "year": 1775,
+   "year_to": 1875,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iZ",
+   "year": 1775,
+   "year_to": 1875,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iZ",
+   "year": 1839,
+   "year_to": 1860,
+   "letters": "P",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík zemřelých podle písmen. Starší zápisy mají jen knihu, ves a stranu, mladší i datum.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

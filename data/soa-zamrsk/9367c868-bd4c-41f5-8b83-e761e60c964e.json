@@ -1,0 +1,478 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9367c868-bd4c-41f5-8b83-e761e60c964e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9367c868-bd4c-41f5-8b83-e761e60c964e",
+ "signature": "881",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Heřmanův Městec"
+ ],
+ "place_codes": {
+  "Heřmanův Městec": 38733
+ },
+ "records": {
+  "iN": "1656–1808"
+ },
+ "scans": 170,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1695,
+   "year_to": 1711,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1712,
+   "year_to": 1731,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1749,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "iN",
+   "year": 1749,
+   "year_to": 1764,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1764,
+   "year_to": 1779,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1779,
+   "year_to": 1793,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1794,
+   "year_to": 1807,
+   "letters": "B",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1761,
+   "year_to": 1780,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1687,
+   "year_to": 1740,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "year": 1773,
+   "year_to": 1807,
+   "letters": "F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1687,
+   "year_to": 1729,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "year": 1729,
+   "year_to": 1759,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1759,
+   "year_to": 1778,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "year": 1778,
+   "year_to": 1795,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1666,
+   "year_to": 1691,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1691,
+   "year_to": 1710,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "year": 1710,
+   "year_to": 1728,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "iN",
+   "year": 1728,
+   "year_to": 1742,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1754,
+   "year_to": 1760,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "iN",
+   "year": 1760,
+   "year_to": 1766,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "iN",
+   "year": 1767,
+   "year_to": 1774,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1774,
+   "year_to": 1781,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "year": 1781,
+   "year_to": 1787,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1787,
+   "year_to": 1794,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "year": 1807,
+   "year_to": 1808,
+   "letters": "H",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "iN",
+   "year": 1656,
+   "year_to": 1678,
+   "letters": "I",
+   "note": "začátek písmene, I a J dohromady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "iN",
+   "year": 1719,
+   "year_to": 1768,
+   "letters": "I",
+   "note": "I a J dohromady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "iN",
+   "year": 1768,
+   "year_to": 1804,
+   "letters": "I",
+   "note": "I a J dohromady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "iN",
+   "year": 1804,
+   "year_to": 1807,
+   "letters": "I",
+   "note": "konec písmene, I a J dohromady",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1656,
+   "year_to": 1662,
+   "letters": "K",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "iN",
+   "year": 1662,
+   "year_to": 1679,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "iN",
+   "year": 1680,
+   "year_to": 1690,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "iN",
+   "year": 1691,
+   "year_to": 1704,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "iN",
+   "year": 1704,
+   "year_to": 1716,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "iN",
+   "year": 1716,
+   "year_to": 1725,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "iN",
+   "year": 1726,
+   "year_to": 1733,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "iN",
+   "year": 1733,
+   "year_to": 1742,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1751,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "iN",
+   "year": 1751,
+   "year_to": 1758,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "year": 1758,
+   "year_to": 1764,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "iN",
+   "year": 1764,
+   "year_to": 1769,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "iN",
+   "year": 1769,
+   "year_to": 1773,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "iN",
+   "year": 1774,
+   "year_to": 1779,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "iN",
+   "year": 1779,
+   "year_to": 1785,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "iN",
+   "year": 1768,
+   "year_to": 1774,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "iN",
+   "year": 1798,
+   "year_to": 1803,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "iN",
+   "year": 1656,
+   "year_to": 1676,
+   "letters": "T",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "iN",
+   "year": 1677,
+   "year_to": 1708,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 144,
+   "type": "iN",
+   "year": 1709,
+   "year_to": 1735,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 148,
+   "type": "iN",
+   "year": 1778,
+   "year_to": 1788,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "iN",
+   "year": 1665,
+   "year_to": 1686,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "iN",
+   "year": 1687,
+   "year_to": 1705,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "iN",
+   "year": 1723,
+   "year_to": 1738,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "iN",
+   "year": 1776,
+   "year_to": 1788,
+   "letters": "W",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík křtů města Heřmanův Městec a přifařených vsí. Na dvoustraně jsou čtyři sloupce: rok, měsíc a den, příjmení a jméno dítěte s obcí, strana matriky.",
+  "Pod písmenem jdou jména podle data, ne podle abecedy. Obec je zkratkou za jménem („Hm.“ je Heřmanův Městec).",
+  "Písmena I a J jsou dohromady. Pod I jsou i nemanželské děti (Illegitimi) a děti neznámých rodičů (Ignoti, Incerti), nejvíc před rokem 1730.",
+  "Římská číslice před stranou je číslo matriky, od roku 1710 je u prvního zápisu ve sloupci.",
+  "Na snímcích 48 a 62 je na stránce nahoře seznam bratrů a sester náboženského bratrstva z roku 1774.",
+  "Zmapováno 54 snímků, ostatní jsem nečetl."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

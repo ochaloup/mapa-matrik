@@ -1,0 +1,713 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L159-1",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L159/1",
+ "parish": "Světlá pod Ještědem",
+ "district": "Liberec",
+ "places": [
+  "Světlá pod Ještědem",
+  "Bystrá",
+  "Hodky",
+  "Horka",
+  "Javorník",
+  "Jiříčkov",
+  "Modlibohov",
+  "Padouchov",
+  "Paseky",
+  "Proseč pod Ještědem",
+  "Rašovka",
+  "Rozstání",
+  "Vesec"
+ ],
+ "place_codes": {
+  "Světlá pod Ještědem": 160571,
+  "Hodky": 160555,
+  "Horka": 408565,
+  "Javorník": 133221,
+  "Jiříčkov": 317870,
+  "Modlibohov": 97799,
+  "Padouchov": 133230,
+  "Proseč pod Ještědem": 133248,
+  "Rašovka": 162515,
+  "Rozstání": 142468,
+  "Vesec": 408492
+ },
+ "records": {
+  "N": "1755–1783",
+  "O": "1755–1829"
+ },
+ "scans": 330,
+ "language": "latina, němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1756,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1758,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1759,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1760,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1760,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1760,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1760,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1760,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1760,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1761,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1761,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1762,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1764,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1764,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1764,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1764,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1764,
+   "year_to": 1765,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1765,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1765,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1765,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1766,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1769,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1769,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1769,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1770,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1770,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1770,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1770,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1771,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1781,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "iN",
+   "year": 1755,
+   "year_to": 1782,
+   "letters": "S–Z",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "title",
+   "year": 1755,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1755,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1755,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1756,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1756,
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1756,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1757,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1757,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1757,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1758,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1758,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1758,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1759,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1759,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1759,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1760,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1760,
+   "months": "II–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1760,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1760,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1761,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1761,
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1761,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1762,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1762,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1763,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1763,
+   "year_to": 1764,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1764,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "O",
+   "year": 1764,
+   "year_to": 1765,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1766,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1766,
+   "year_to": 1767,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1767,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1768,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1769,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1769,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1771,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1776,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1782,
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1783,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 235,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1822,
+   "place": "Bystrá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1828,
+   "place": "Jiříčkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1796,
+   "place": "Horka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 245,
+   "type": "O",
+   "year": 1821,
+   "year_to": 1828,
+   "place": "Hodky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1789,
+   "place": "Modlibohov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1813,
+   "place": "Javorník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 255,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1792,
+   "place": "Paseky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 255,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1829,
+   "place": "Padouchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1789,
+   "place": "Proseč pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1809,
+   "place": "Proseč pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "O",
+   "year": 1815,
+   "year_to": 1816,
+   "place": "Proseč pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1811,
+   "place": "Rašovka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 275,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1789,
+   "place": "Rozstání",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1814,
+   "year_to": 1824,
+   "place": "Rozstání",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 285,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1793,
+   "place": "Světlá pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "O",
+   "year": 1828,
+   "year_to": 1829,
+   "place": "Světlá pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 291,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1789,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 292,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1811,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 293,
+   "type": "O",
+   "year": 1815,
+   "year_to": 1826,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 294,
+   "type": "O",
+   "year": 1827,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 295,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1801,
+   "place": "Jiříčkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1824,
+   "place": "Proseč pod Ještědem",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty a sňatky do roku 1783 latinsky podle data, sňatky od roku 1784 německy po obcích. Rejstřík křtů končí na sn. 175.",
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-11",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/11",
+ "parish": "Český Dub",
+ "district": "Liberec",
+ "places": [
+  "Český Dub",
+  "Starý Dub",
+  "Vlčetín",
+  "Malý Dub",
+  "Kněžičky",
+  "Roveň"
+ ],
+ "place_codes": {
+  "Starý Dub": 97811,
+  "Vlčetín": 3905,
+  "Malý Dub": 22888,
+  "Kněžičky": 22861,
+  "Roveň": 187143
+ },
+ "records": {
+  "N": "1836–1852"
+ },
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1836,
+   "months": "I–II",
+   "place": "Český Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1844,
+   "months": "VI",
+   "place": "Český Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1849,
+   "months": "I",
+   "place": "Český Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1846,
+   "months": "X–XII",
+   "place": "Starý Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1849,
+   "months": "XI",
+   "place": "Český Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1849,
+   "months": "II–IV",
+   "place": "Vlčetín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1850,
+   "months": "XII",
+   "place": "Malý Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1851,
+   "months": "I–III",
+   "place": "Malý Dub",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 330,
+   "type": "N",
+   "year": 1850,
+   "months": "XI–XII",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 330,
+   "type": "N",
+   "year": 1851,
+   "months": "I–VI",
+   "place": "Kněžičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 347,
+   "type": "N",
+   "year": 1839,
+   "months": "II–III",
+   "place": "Roveň",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 348,
+   "type": "N",
+   "year": 1839,
+   "months": "III–X",
+   "place": "Roveň",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "N",
+   "year": 1840,
+   "months": "III–VIII",
+   "place": "Roveň",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 365,
+   "type": "N",
+   "year": 1846,
+   "months": "XI–XII",
+   "place": "Roveň",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 365,
+   "type": "N",
+   "year": 1847,
+   "months": "I–III",
+   "place": "Roveň",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Starý Dub má nadpis Altaicha, Malý Dub nadpis Daubí.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

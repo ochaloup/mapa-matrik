@@ -1,0 +1,230 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L40-1",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L40/1",
+ "parish": "Hlavice",
+ "district": "Liberec",
+ "places": [
+  "Hlavice",
+  "Benešovice",
+  "Kozmice",
+  "Lísky",
+  "Budíkov"
+ ],
+ "place_codes": {
+  "Hlavice": 38971,
+  "Benešovice": 135721,
+  "Lísky": 135739,
+  "Budíkov": 408514,
+  "Kozmice": 61298
+ },
+ "records": {
+  "N": "1772–1801"
+ },
+ "scans": 218,
+ "language": "latina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1774,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1778,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1779,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1779,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1779,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1779,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1780,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1780,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1780,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1781,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1781,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1782,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1783,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1784,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1795,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1795,
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1796,
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1797,
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1798,
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1799,
+   "months": "I–IV",
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1799,
+   "place": "Kozmice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1800,
+   "place": "Kozmice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1801,
+   "months": "I–III",
+   "place": "Kozmice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1795,
+   "place": "Lísky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1799,
+   "months": "V–XII",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1800,
+   "months": "I–XI",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Do roku 1784 latinsky a chronologicky za celou farnost, potom česky s oddíly po vsích.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

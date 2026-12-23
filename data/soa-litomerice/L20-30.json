@@ -1,0 +1,198 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-30",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/30",
+ "parish": "Bílá",
+ "district": "Liberec",
+ "places": [
+  "Bílá",
+  "Březová",
+  "Hradčany",
+  "Loukovičky"
+ ],
+ "place_codes": {
+  "Bílá": 3883,
+  "Březová": 187119,
+  "Hradčany": 46647,
+  "Loukovičky": 22870
+ },
+ "records": {
+  "N": "1882–1910"
+ },
+ "scans": 507,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1890,
+   "months": "VI–XII",
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1885,
+   "months": "VIII–XII",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1886,
+   "months": "I–VI",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1898,
+   "months": "III–X",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1898,
+   "months": "XII",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1899,
+   "months": "I–III",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1899,
+   "months": "VI–X",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1909,
+   "months": "XI–XII",
+   "place": "Hradčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1910,
+   "months": "I–XII",
+   "place": "Hradčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "N",
+   "year": 1900,
+   "months": "VIII–XII",
+   "place": "Loukovičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "N",
+   "year": 1901,
+   "place": "Loukovičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "N",
+   "year": 1902,
+   "months": "I–III",
+   "place": "Loukovičky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 450,
+   "type": "iN",
+   "year": 1910,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 470,
+   "type": "iN",
+   "year": 1900,
+   "year_to": 1906,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 475,
+   "type": "iN",
+   "year": 1882,
+   "year_to": 1896,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 476,
+   "type": "iN",
+   "year": 1892,
+   "year_to": 1898,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 477,
+   "type": "iN",
+   "year": 1897,
+   "year_to": 1901,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 478,
+   "type": "iN",
+   "year": 1901,
+   "year_to": 1910,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 480,
+   "type": "iN",
+   "year": 1882,
+   "year_to": 1906,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 490,
+   "type": "iN",
+   "year": 1892,
+   "year_to": 1903,
+   "letters": "R–Ř",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Březová má nadpis Bzové.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

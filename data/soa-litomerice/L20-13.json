@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-13",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/13",
+ "parish": "Český Dub",
+ "district": "Liberec",
+ "places": [
+  "Český Dub"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1862–1877"
+ },
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 553,
+   "type": "N",
+   "year": 1876,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 573,
+   "type": "N",
+   "year": 1877,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 588,
+   "type": "N",
+   "year": 1877,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 588,
+   "type": "N",
+   "year": 1878,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 589,
+   "type": "iN",
+   "year": 1862,
+   "year_to": 1877,
+   "letters": "A–A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 590,
+   "type": "iN",
+   "year": 1862,
+   "year_to": 1877,
+   "letters": "B–B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 593,
+   "type": "iN",
+   "year": 1862,
+   "year_to": 1877,
+   "letters": "D–E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 610,
+   "type": "iN",
+   "year": 1862,
+   "year_to": 1877,
+   "letters": "S–T",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Na konci abecední rejstřík. Poslední křest je z 1. 1. 1878 (narození 31. 12. 1877).",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

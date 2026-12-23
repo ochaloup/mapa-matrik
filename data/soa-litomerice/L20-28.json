@@ -1,0 +1,194 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-28",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/28",
+ "parish": "Bílá",
+ "district": "Liberec",
+ "places": [
+  "Bílá",
+  "Bohumileč",
+  "Dehtáry",
+  "Libíč",
+  "Radvanice",
+  "Vorklebice"
+ ],
+ "place_codes": {
+  "Bílá": 3883,
+  "Bohumileč": 82775,
+  "Libíč": 82783,
+  "Radvanice": 67512,
+  "Vorklebice": 67539,
+  "Dehtáry": 46639
+ },
+ "records": {
+  "O": "1854–1884"
+ },
+ "scans": 216,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1864,
+   "months": "I–VI",
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1867,
+   "months": "X–XII",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1868,
+   "months": "I–VI",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1855,
+   "months": "II–XII",
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1856,
+   "months": "I–VI",
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1857,
+   "months": "II–VI",
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1869,
+   "months": "V–XII",
+   "place": "Radvanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1870,
+   "months": "I–II",
+   "place": "Radvanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1872,
+   "months": "II–XII",
+   "place": "Radvanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1873,
+   "months": "I–VIII",
+   "place": "Radvanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1856,
+   "months": "XI–XII",
+   "place": "Vorklebice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1857,
+   "place": "Vorklebice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1858,
+   "place": "Vorklebice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1859,
+   "months": "I–VIII",
+   "place": "Vorklebice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "iO",
+   "year": 1854,
+   "year_to": 1884,
+   "letters": "E–F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "iO",
+   "year": 1854,
+   "year_to": 1884,
+   "letters": "M–N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "iO",
+   "year": 1854,
+   "year_to": 1884,
+   "letters": "O–P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "iO",
+   "year": 1854,
+   "year_to": 1884,
+   "letters": "Q–R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "iO",
+   "year": 1854,
+   "year_to": 1884,
+   "letters": "S–S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Na konci rejstřík ženichů.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

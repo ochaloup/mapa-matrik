@@ -1,0 +1,362 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "31-12",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "31/12",
+ "parish": "Dolní Jiřetín",
+ "district": "Most",
+ "places": [
+  "Záluží"
+ ],
+ "place_codes": {
+  "Záluží": 190845
+ },
+ "records": {
+  "Z": "1879–1913"
+ },
+ "scans": 198,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1895,
+   "months": "VII–VIII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1895,
+   "months": "VIII–IX",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1898,
+   "months": "IV–V",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1899,
+   "months": "III–IV",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1899,
+   "months": "IV",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1901,
+   "months": "XII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1902,
+   "months": "I",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1902,
+   "months": "I–III",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1902,
+   "months": "III–V",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1902,
+   "months": "VI–VII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1902,
+   "months": "VII–VIII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1902,
+   "months": "VIII–IX",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1902,
+   "months": "IX–X",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1902,
+   "months": "X–XI",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1902,
+   "months": "XI–XII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1903,
+   "months": "I–II",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1903,
+   "months": "II–IV",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1903,
+   "months": "IV",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1903,
+   "months": "IV–VI",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1903,
+   "months": "VI–VIII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1903,
+   "months": "VIII–IX",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1903,
+   "months": "X–XI",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1903,
+   "months": "XI–XII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1904,
+   "months": "I",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1904,
+   "months": "I–III",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1904,
+   "months": "III–VI",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1904,
+   "months": "VI–VIII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1904,
+   "months": "VIII–IX",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1904,
+   "months": "IX–XII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1906,
+   "months": "IV–V",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1906,
+   "months": "V–VII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1906,
+   "months": "VII–VIII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1906,
+   "months": "VIII–XI",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1906,
+   "months": "XI–XII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1906,
+   "months": "XII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1906,
+   "months": "XII",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1907,
+   "months": "I–III",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1907,
+   "months": "III–IV",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1907,
+   "months": "IV–V",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1910,
+   "months": "I–III",
+   "place": "Záluží",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1913,
+   "months": "II–IV",
+   "place": "Záluží",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Stránkováno po stranách: od sn. 118 je číslo levé strany dvojnásobek čísla snímku.",
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

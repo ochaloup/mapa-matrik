@@ -1,0 +1,260 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-26",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/26",
+ "parish": "Bílá",
+ "district": "Liberec",
+ "places": [
+  "Bílá",
+  "Bohumileč",
+  "Březová",
+  "Hradčany",
+  "Libíč",
+  "Podhora"
+ ],
+ "place_codes": {
+  "Bílá": 3883,
+  "Bohumileč": 82775,
+  "Březová": 187119,
+  "Hradčany": 46647,
+  "Libíč": 82783,
+  "Podhora": 135755
+ },
+ "records": {
+  "N": "1860–1881"
+ },
+ "scans": 475,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1864,
+   "months": "X–XII",
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1865,
+   "months": "I–III",
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1869,
+   "months": "IX–XII",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1870,
+   "months": "I–V",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1870,
+   "months": "VIII–X",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1871,
+   "months": "VI–VIII",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1871,
+   "months": "XI–XII",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1872,
+   "months": "I–V",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1864,
+   "months": "X–XII",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1865,
+   "months": "I–III",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1868,
+   "months": "IX–XII",
+   "place": "Hradčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1869,
+   "months": "I–II",
+   "place": "Hradčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1866,
+   "months": "VI–X",
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1866,
+   "months": "XII",
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1867,
+   "months": "I–IX",
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1867,
+   "months": "XII",
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1868,
+   "months": "I–VI",
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "N",
+   "year": 1861,
+   "months": "IX–XII",
+   "place": "Podhora",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 350,
+   "type": "N",
+   "year": 1862,
+   "months": "I–VIII",
+   "place": "Podhora",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 446,
+   "type": "iN",
+   "year": 1860,
+   "year_to": 1881,
+   "letters": "E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 448,
+   "type": "iN",
+   "year": 1860,
+   "year_to": 1876,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 449,
+   "type": "iN",
+   "year": 1876,
+   "year_to": 1881,
+   "letters": "G",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 450,
+   "type": "iN",
+   "year": 1860,
+   "year_to": 1864,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 456,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1878,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 459,
+   "type": "iN",
+   "year": 1861,
+   "year_to": 1869,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 460,
+   "type": "iN",
+   "year": 1868,
+   "year_to": 1879,
+   "letters": "M–N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 464,
+   "type": "iN",
+   "year": 1860,
+   "year_to": 1881,
+   "letters": "P–R",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Rejstřík je na konci knihy.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

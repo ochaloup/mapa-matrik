@@ -1,0 +1,268 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L41-23",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L41/23",
+ "parish": "Hodkovice nad Mohelkou",
+ "district": "Liberec",
+ "places": [
+  "Petrašovice",
+  "Bohdánkov",
+  "Kohoutovice",
+  "Vesec"
+ ],
+ "place_codes": {
+  "Petrašovice": 119644,
+  "Bohdánkov": 119628,
+  "Kohoutovice": 119636,
+  "Vesec": 119652
+ },
+ "records": {
+  "N": "1824–1875"
+ },
+ "scans": 194,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1825,
+   "months": "II–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1826,
+   "months": "I–VIII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1826,
+   "months": "X–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1827,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1828,
+   "months": "I–V",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1828,
+   "months": "VI–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1829,
+   "months": "I–VII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1830,
+   "months": "X–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1831,
+   "months": "I",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1832,
+   "months": "I–VII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1833,
+   "months": "V–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1834,
+   "months": "I",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1840,
+   "months": "XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1841,
+   "months": "I–II",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1842,
+   "months": "II–IV",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1842,
+   "months": "VII–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1843,
+   "months": "I–II",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1844,
+   "months": "V–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1854,
+   "months": "VIII–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1855,
+   "months": "I–IX",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1874,
+   "place": "Bohdánkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1875,
+   "months": "I–XII",
+   "place": "Bohdánkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1857,
+   "months": "VIII–XII",
+   "place": "Bohdánkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1858,
+   "months": "I",
+   "place": "Bohdánkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1855,
+   "months": "II–XI",
+   "place": "Kohoutovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1861,
+   "months": "IX–XII",
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1862,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1863,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1864,
+   "months": "I–III",
+   "place": "Vesec",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

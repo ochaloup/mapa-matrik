@@ -1,0 +1,178 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L40-4",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L40/4",
+ "parish": "Hlavice",
+ "district": "Liberec",
+ "places": [
+  "Benešovice",
+  "Budíkov",
+  "Cetenov",
+  "Hlavice",
+  "Doleček",
+  "Vápno"
+ ],
+ "place_codes": {
+  "Benešovice": 135721,
+  "Budíkov": 408514,
+  "Cetenov": 17639,
+  "Hlavice": 38971,
+  "Doleček": 408620,
+  "Vápno": 39012
+ },
+ "records": {
+  "N": "1852–1865"
+ },
+ "scans": 361,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1863,
+   "months": "VI–XII",
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1864,
+   "months": "I",
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1858,
+   "months": "II–IV",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1864,
+   "months": "I–VI",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1865,
+   "months": "VI–XI",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1852,
+   "months": "I–XII",
+   "place": "Cetenov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1853,
+   "months": "I",
+   "place": "Cetenov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1855,
+   "months": "III–XII",
+   "place": "Cetenov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1856,
+   "months": "I–XII",
+   "place": "Cetenov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1858,
+   "months": "I–XI",
+   "place": "Cetenov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1865,
+   "months": "I–IV",
+   "place": "Cetenov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1863,
+   "months": "II–XI",
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1862,
+   "months": "X–XII",
+   "place": "Doleček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1863,
+   "place": "Doleček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1864,
+   "place": "Doleček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1865,
+   "months": "I–VIII",
+   "place": "Doleček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1857,
+   "months": "V–IX",
+   "place": "Vápno",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Společné oddíly: Cetenov s Vystrkovem a místem Šourov, Vápno s Končinou.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

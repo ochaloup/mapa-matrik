@@ -1,0 +1,741 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L40-11",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L40/11",
+ "parish": "Hlavice",
+ "district": "Liberec",
+ "places": [
+  "Hlavice",
+  "Vápno",
+  "Lesnovek",
+  "Lísky",
+  "Doleček",
+  "Nantiškov",
+  "Nesvačily",
+  "Strážiště",
+  "Kozmice",
+  "Dolánky"
+ ],
+ "place_codes": {
+  "Hlavice": 38971,
+  "Vápno": 39012,
+  "Lesnovek": 39004,
+  "Lísky": 135739,
+  "Doleček": 408620,
+  "Nantiškov": 408549,
+  "Nesvačily": 135747,
+  "Dolánky": 408603,
+  "Strážiště": 61336,
+  "Kozmice": 61298
+ },
+ "records": {
+  "Z": "1801–1873"
+ },
+ "scans": 429,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1813,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1813,
+   "year_to": 1815,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1815,
+   "year_to": 1818,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1822,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1826,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1828,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1830,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1831,
+   "year_to": 1833,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1865,
+   "year_to": 1867,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1867,
+   "year_to": 1869,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1869,
+   "year_to": 1871,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1872,
+   "year_to": 1873,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1802,
+   "year_to": 1804,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1806,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1808,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1809,
+   "year_to": 1810,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1812,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1814,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1819,
+   "year_to": 1823,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1828,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1830,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1833,
+   "year_to": 1835,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1839,
+   "year_to": 1841,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1843,
+   "year_to": 1845,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1845,
+   "year_to": 1847,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1847,
+   "year_to": 1849,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1849,
+   "year_to": 1850,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1850,
+   "year_to": 1851,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1811,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1869,
+   "year_to": 1873,
+   "place": "Kozmice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1809,
+   "year_to": 1811,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1845,
+   "year_to": 1847,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1854,
+   "year_to": 1856,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1858,
+   "year_to": 1859,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1859,
+   "year_to": 1861,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1861,
+   "year_to": 1862,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1862,
+   "year_to": 1863,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1864,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1864,
+   "year_to": 1865,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1865,
+   "year_to": 1867,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1867,
+   "year_to": 1869,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1864,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1869,
+   "year_to": 1870,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1864,
+   "year_to": 1865,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1865,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1866,
+   "year_to": 1867,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1871,
+   "year_to": 1873,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1840,
+   "year_to": 1845,
+   "place": "Mohelka",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1854,
+   "year_to": 1860,
+   "place": "Nantiškov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1826,
+   "place": "Nesvačily",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1839,
+   "place": "Lísky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1847,
+   "year_to": 1854,
+   "place": "Doleček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1864,
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1873,
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1803,
+   "year_to": 1810,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1833,
+   "year_to": 1850,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1805,
+   "year_to": 1807,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1822,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 253,
+   "type": "Z",
+   "year": 1823,
+   "year_to": 1828,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 254,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1831,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1832,
+   "year_to": 1834,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1835,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1843,
+   "year_to": 1844,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1846,
+   "year_to": 1848,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1848,
+   "year_to": 1850,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1851,
+   "year_to": 1853,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1853,
+   "year_to": 1854,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 268,
+   "type": "Z",
+   "year": 1855,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1856,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1856,
+   "year_to": 1858,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1861,
+   "year_to": 1862,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 278,
+   "type": "Z",
+   "year": 1864,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1869,
+   "year_to": 1871,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 283,
+   "type": "Z",
+   "year": 1871,
+   "year_to": 1873,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1867,
+   "year_to": 1869,
+   "place": "Lísky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1873,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1810,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1844,
+   "year_to": 1847,
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 323,
+   "type": "Z",
+   "year": 1837,
+   "year_to": 1843,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 324,
+   "type": "Z",
+   "year": 1844,
+   "year_to": 1849,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "Z",
+   "year": 1850,
+   "year_to": 1855,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "Z",
+   "year": 1857,
+   "year_to": 1861,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "Z",
+   "year": 1861,
+   "year_to": 1864,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 330,
+   "type": "Z",
+   "year": 1873,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1802,
+   "year_to": 1810,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1832,
+   "place": "Dolánky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 412,
+   "type": "Z",
+   "year": 1868,
+   "year_to": 1869,
+   "place": "Náhlov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 424,
+   "type": "Z",
+   "year": 1863,
+   "year_to": 1865,
+   "place": "Dolánky",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl.",
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

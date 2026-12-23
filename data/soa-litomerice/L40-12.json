@@ -1,0 +1,586 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L40-12",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L40/12",
+ "parish": "Hlavice",
+ "district": "Liberec",
+ "places": [
+  "Hlavice",
+  "Strážiště",
+  "Kozmice",
+  "Lesnovek",
+  "Vápno",
+  "Malčice",
+  "Lísky",
+  "Benešovice",
+  "Přibyslavice",
+  "Vrtky",
+  "Budíkov",
+  "Hrubý Lesnov"
+ ],
+ "place_codes": {
+  "Hlavice": 38971,
+  "Lesnovek": 39004,
+  "Vápno": 39012,
+  "Malčice": 187135,
+  "Lísky": 135739,
+  "Benešovice": 135721,
+  "Přibyslavice": 135763,
+  "Vrtky": 135771,
+  "Budíkov": 408514,
+  "Hrubý Lesnov": 38989,
+  "Kozmice": 61298,
+  "Strážiště": 61336
+ },
+ "records": {
+  "Z": "1874–1912"
+ },
+ "scans": 291,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1891,
+   "year_to": 1894,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1888,
+   "year_to": 1892,
+   "place": "Kozmice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1877,
+   "months": "I–XII",
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1878,
+   "months": "I–IV",
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1898,
+   "year_to": 1900,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1891,
+   "year_to": 1894,
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1875,
+   "year_to": 1876,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1894,
+   "year_to": 1896,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1874,
+   "year_to": 1876,
+   "place": "Malčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1889,
+   "year_to": 1892,
+   "place": "Lísky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1887,
+   "year_to": 1893,
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1905,
+   "months": "III–XII",
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1906,
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1907,
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1908,
+   "months": "I–III",
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1882,
+   "year_to": 1885,
+   "place": "Přibyslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1896,
+   "months": "III–XII",
+   "place": "Přibyslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1897,
+   "place": "Přibyslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1898,
+   "place": "Přibyslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1899,
+   "months": "I–X",
+   "place": "Přibyslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1876,
+   "year_to": 1879,
+   "place": "Vrtky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1899,
+   "months": "X–XII",
+   "place": "Vrtky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1900,
+   "place": "Vrtky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1901,
+   "place": "Vrtky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1902,
+   "place": "Vrtky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1903,
+   "place": "Vrtky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1904,
+   "months": "I–IX",
+   "place": "Vrtky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1877,
+   "months": "XI–XII",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1878,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1879,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1880,
+   "months": "I–IV",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1894,
+   "months": "III–XII",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1895,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1896,
+   "months": "I",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1899,
+   "months": "VI–XII",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1900,
+   "months": "I–X",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1902,
+   "months": "II–XII",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1903,
+   "months": "I–VI",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1904,
+   "months": "XII",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1905,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1906,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1907,
+   "months": "I–II",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1889,
+   "year_to": 1891,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1891,
+   "year_to": 1893,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1893,
+   "months": "IX–XII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1894,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1895,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1896,
+   "months": "I–IX",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1897,
+   "months": "I–XII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1898,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1899,
+   "months": "I–VIII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1899,
+   "months": "IX–XII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1900,
+   "months": "I–XI",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1900,
+   "months": "XII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1901,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1902,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1903,
+   "months": "I–IV",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1903,
+   "months": "V–XII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1904,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1905,
+   "months": "I–V",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "year": 1905,
+   "months": "XII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "year": 1906,
+   "months": "I–XII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1907,
+   "months": "I–XII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1908,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1909,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1910,
+   "months": "I–X",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1910,
+   "months": "X–XII",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1911,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1912,
+   "months": "I–X",
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Končiny jsou společně s Vápnem.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

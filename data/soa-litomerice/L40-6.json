@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L40-6",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L40/6",
+ "parish": "Hlavice",
+ "district": "Liberec",
+ "places": [
+  "Kozmice",
+  "Nantiškov",
+  "Budíkov"
+ ],
+ "place_codes": {
+  "Nantiškov": 408549,
+  "Budíkov": 408514,
+  "Kozmice": 61298
+ },
+ "records": {
+  "N": "1888–1900"
+ },
+ "scans": 245,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1892,
+   "months": "II–XII",
+   "place": "Kozmice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1893,
+   "place": "Kozmice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1894,
+   "months": "I–IV",
+   "place": "Kozmice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1892,
+   "place": "Nantiškov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1892,
+   "months": "IX–XII",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1893,
+   "months": "I–IV",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1893,
+   "months": "V–IX",
+   "place": "Budíkov",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Kozmice mají společný oddíl s Mohelkou. Sn. 150 je zčásti zakrytý vloženou vyhláškou.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L41-9",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L41/9",
+ "parish": "Hodkovice nad Mohelkou",
+ "district": "Liberec",
+ "places": [
+  "Hodkovice nad Mohelkou",
+  "Bezděčín",
+  "Gestřaby",
+  "Jílové",
+  "Jeřmanice",
+  "Kocourov",
+  "Pelíkovice",
+  "Petrašovice"
+ ],
+ "place_codes": {
+  "Hodkovice nad Mohelkou": 40347,
+  "Jílové": 3417,
+  "Jeřmanice": 58581,
+  "Kocourov": 408328,
+  "Petrašovice": 119644,
+  "Bezděčín": 3409
+ },
+ "records": {
+  "O": "1775–1799"
+ },
+ "scans": 109,
+ "language": "latina, němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1777,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1778,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1782,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1783,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1788,
+   "months": "VII–XI",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1793,
+   "months": "XI–XII",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1794,
+   "months": "I–II",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1798,
+   "months": "II–VI",
+   "place": "Hodkovice nad Mohelkou",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1797,
+   "months": "II–XII",
+   "place": "Bezděčín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1798,
+   "place": "Bezděčín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1799,
+   "months": "I–VI",
+   "place": "Bezděčín",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1785,
+   "months": "XI",
+   "place": "Gestřaby",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1795,
+   "months": "XI–XII",
+   "place": "Jílové",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1796,
+   "place": "Jílové",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1797,
+   "place": "Jílové",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1798,
+   "place": "Jílové",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1799,
+   "months": "I–V",
+   "place": "Jílové",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1785,
+   "months": "X–XII",
+   "place": "Jeřmanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1786,
+   "months": "I–III",
+   "place": "Jeřmanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1786,
+   "months": "I–XII",
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1787,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1788,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1789,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1790,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1791,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1792,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1793,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1794,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1795,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1796,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1797,
+   "place": "Kocourov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1786,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1792,
+   "months": "II–XII",
+   "place": "Pelíkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1793,
+   "months": "I–XI",
+   "place": "Pelíkovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1785,
+   "months": "XI–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1786,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1787,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1788,
+   "months": "I–XI",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1789,
+   "months": "I–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1790,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1791,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1792,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1793,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1794,
+   "months": "I–XI",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1794,
+   "months": "XI–XII",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1795,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1796,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1797,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1798,
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1799,
+   "months": "I",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1799,
+   "months": "XI",
+   "place": "Petrašovice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Do léta 1784 latinsky a chronologicky za celou farnost, potom německy s oddíly po vsích. Bezděčín (nadpis Bösching ?) a Gestřaby jsou určeny s nejistotou, oddíl na sn. 75 nemá nadpis.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

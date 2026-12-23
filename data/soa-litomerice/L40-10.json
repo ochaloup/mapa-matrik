@@ -1,0 +1,353 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L40-10",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L40/10",
+ "parish": "Hlavice",
+ "district": "Liberec",
+ "places": [
+  "Hlavice",
+  "Benešovice",
+  "Budíkov",
+  "Cetenov",
+  "Dolánky",
+  "Doleček",
+  "Hrubý Lesnov",
+  "Kozmice",
+  "Lesnovek",
+  "Lísky",
+  "Malčice",
+  "Nantiškov",
+  "Náhlov",
+  "Nesvačily",
+  "Přibyslavice",
+  "Strážiště",
+  "Těšnov",
+  "Vápno",
+  "Vrtky",
+  "Všelibice"
+ ],
+ "place_codes": {
+  "Hlavice": 38971,
+  "Benešovice": 135721,
+  "Budíkov": 408514,
+  "Cetenov": 17639,
+  "Dolánky": 408603,
+  "Doleček": 408620,
+  "Hrubý Lesnov": 38989,
+  "Lesnovek": 39004,
+  "Lísky": 135739,
+  "Malčice": 187135,
+  "Nantiškov": 408549,
+  "Nesvačily": 135747,
+  "Přibyslavice": 135763,
+  "Těšnov": 17655,
+  "Vápno": 39012,
+  "Vrtky": 135771,
+  "Všelibice": 187151,
+  "Strážiště": 61336,
+  "Kozmice": 61298,
+  "Náhlov": 318442
+ },
+ "records": {
+  "Z": "1772–1801"
+ },
+ "scans": 123,
+ "language": "latina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1772,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1777,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1780,
+   "year_to": 1781,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1789,
+   "place": "Hlavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1788,
+   "place": "Doleček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1796,
+   "place": "Nantiškov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1791,
+   "place": "Končina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1786,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1797,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1786,
+   "place": "Kozmice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1797,
+   "place": "Kozmice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1788,
+   "place": "Vrtky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1801,
+   "place": "Vrtky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1801,
+   "place": "Přibyslavice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1799,
+   "place": "Lísky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1801,
+   "place": "Malčice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1790,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1801,
+   "place": "Strážiště",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1801,
+   "place": "Nesvačily",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1794,
+   "place": "Pytlíkův Mlýn",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1796,
+   "place": "Těšnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1796,
+   "place": "Dolánky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1792,
+   "place": "Cetenov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1801,
+   "place": "Lesnovek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "place": "Náhlov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1799,
+   "place": "Náhlov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1795,
+   "place": "Benešovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1790,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1794,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1801,
+   "place": "Hrubý Lesnov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1788,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1796,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1800,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1801,
+   "place": "Budíkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1791,
+   "place": "Všelibice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1800,
+   "place": "Všelibice",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Do roku 1784 latinsky podle data, potom česky po obcích.",
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

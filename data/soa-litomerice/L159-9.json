@@ -1,0 +1,717 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L159-9",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L159/9",
+ "parish": "Světlá pod Ještědem",
+ "district": "Liberec",
+ "places": [
+  "Světlá pod Ještědem",
+  "Hodky",
+  "Javorník",
+  "Modlibohov",
+  "Padouchov",
+  "Paseky",
+  "Proseč pod Ještědem",
+  "Vesec",
+  "Vystrkov"
+ ],
+ "place_codes": {
+  "Světlá pod Ještědem": 160571,
+  "Hodky": 160555,
+  "Javorník": 133221,
+  "Modlibohov": 97799,
+  "Padouchov": 133230,
+  "Proseč pod Ještědem": 133248,
+  "Vystrkov": 408611,
+  "Vesec": 408492
+ },
+ "records": {
+  "Z": "1755–1829"
+ },
+ "scans": 223,
+ "language": "němčina, latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1824,
+   "place": "Hodky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1805,
+   "year_to": 1812,
+   "place": "Javorník",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1789,
+   "place": "Modlibohov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1818,
+   "place": "Modlibohov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1811,
+   "place": "Padouchov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1793,
+   "place": "Paseky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1794,
+   "place": "Paseky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1795,
+   "place": "Paseky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1796,
+   "place": "Paseky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1797,
+   "months": "I–V",
+   "place": "Paseky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1823,
+   "place": "Proseč pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1824,
+   "place": "Proseč pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1825,
+   "months": "I–IV",
+   "place": "Proseč pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1821,
+   "place": "Světlá pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1822,
+   "place": "Světlá pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1823,
+   "place": "Světlá pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1824,
+   "place": "Světlá pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1825,
+   "place": "Světlá pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1826,
+   "place": "Světlá pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1827,
+   "place": "Světlá pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1828,
+   "months": "I–II",
+   "place": "Světlá pod Ještědem",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1789,
+   "months": "VII–XII",
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1790,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1791,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1792,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1793,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1794,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1795,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1796,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1797,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1798,
+   "months": "I–XI",
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1811,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1812,
+   "months": "XII",
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1813,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1814,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1815,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1816,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1817,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1818,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1819,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1820,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1821,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1822,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1823,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1824,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1825,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1826,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1827,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1828,
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1829,
+   "months": "I–VI",
+   "place": "Vesec",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1785,
+   "months": "XI–XII",
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1786,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1787,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1788,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1789,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1790,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1791,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1792,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1793,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1794,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1795,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1796,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1797,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1798,
+   "months": "I–X",
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1818,
+   "months": "IV–XII",
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1819,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1820,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1821,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1822,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1823,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1824,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1825,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1826,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1827,
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1828,
+   "months": "I–III",
+   "place": "Vystrkov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1772,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1773,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1774,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1775,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1776,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1777,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1778,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1779,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1780,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1781,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "iZ",
+   "year": 1755,
+   "year_to": 1829,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 203,
+   "type": "iZ",
+   "year": 1755,
+   "year_to": 1829,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "iZ",
+   "year": 1755,
+   "year_to": 1829,
+   "letters": "C–E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 210,
+   "type": "iZ",
+   "year": 1755,
+   "year_to": 1829,
+   "letters": "L–M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 212,
+   "type": "iZ",
+   "year": 1755,
+   "year_to": 1829,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 213,
+   "type": "iZ",
+   "year": 1755,
+   "year_to": 1829,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 215,
+   "type": "iZ",
+   "year": 1755,
+   "year_to": 1829,
+   "letters": "R–S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 220,
+   "type": "iZ",
+   "year": 1755,
+   "year_to": 1829,
+   "letters": "T–W",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Od roku 1784 oddíly po vsích. Abecední rejstřík od sn. 202 odkazuje na strany.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

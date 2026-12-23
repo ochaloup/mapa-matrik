@@ -1,0 +1,190 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-2",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/2",
+ "parish": "Český Dub",
+ "district": "Liberec",
+ "places": [
+  "Český Dub"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1697–1707",
+  "O": "1717"
+ },
+ "scans": 327,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1703,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1703,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1704,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1704,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 318,
+   "type": "O",
+   "year": 1717,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 319,
+   "type": "O",
+   "year": 1717,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1697,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1698,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1698,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1699,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1700,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1701,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1702,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1703,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1703,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1704,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1705,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1706,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1702,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1703,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1704,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1705,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1706,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1707,
+   "months": "I–III",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Křty, potom sňatky (konec na sn. 319), od sn. 320 zvlášť nemanželské děti (Kinder so unehelich geboren worden) a na sn. 327 děti z rodin rasů a katů.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

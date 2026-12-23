@@ -1,0 +1,194 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L111-18",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L111/18",
+ "parish": "Osečná",
+ "district": "Liberec",
+ "places": [
+  "Lázně Kundratice"
+ ],
+ "place_codes": {
+  "Lázně Kundratice": 112771
+ },
+ "records": {
+  "N": "1828–1844",
+  "O": "1835–1849",
+  "Z": "1825–1842"
+ },
+ "scans": 142,
+ "language": "němčina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1828,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1843,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1844,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1846,
+   "months": "II–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1847,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1848,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1849,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1835,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1825,
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1825,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1826,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1826,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1827,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1827,
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1828,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1828,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1828,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1829,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1839,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1840,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1841,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1841,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1842,
+   "months": "I–XII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Kniha jen pro Lázně Kundratice (Kunnersdorf): křty, sňatky, úmrtí. Sňatky z let 1846–1849 (sn. 90) jsou před sňatky z roku 1835 (sn. 105). Sn. 135 je prázdný.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

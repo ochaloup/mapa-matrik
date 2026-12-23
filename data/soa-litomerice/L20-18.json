@@ -1,0 +1,187 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-18",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/18",
+ "parish": "Český Dub",
+ "district": "Liberec",
+ "places": [
+  "Český Dub"
+ ],
+ "place_codes": {},
+ "records": {
+  "O": "1852–1895"
+ },
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1857,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1863,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1870,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1871,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1872,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1872,
+   "months": "VI–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1875,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1882,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1883,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1891,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "O",
+   "year": 1895,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 303,
+   "type": "O",
+   "year": 1895,
+   "months": "VIII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 306,
+   "type": "iO",
+   "year": 1855,
+   "year_to": 1895,
+   "letters": "A",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 307,
+   "type": "iO",
+   "year": 1852,
+   "year_to": 1874,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 308,
+   "type": "iO",
+   "year": 1875,
+   "year_to": 1895,
+   "letters": "B",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 309,
+   "type": "iO",
+   "year": 1852,
+   "year_to": 1895,
+   "letters": "C",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 310,
+   "type": "iO",
+   "year": 1860,
+   "year_to": 1895,
+   "letters": "D–E",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 316,
+   "type": "iO",
+   "year": 1852,
+   "year_to": 1895,
+   "letters": "K–L",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 317,
+   "type": "iO",
+   "year": 1852,
+   "year_to": 1877,
+   "letters": "M",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 318,
+   "type": "iO",
+   "year": 1852,
+   "year_to": 1895,
+   "letters": "M–N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 320,
+   "type": "iO",
+   "year": 1852,
+   "year_to": 1895,
+   "letters": "P–R",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rejstřík od sn. 306.",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

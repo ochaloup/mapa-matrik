@@ -1,0 +1,236 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L40-7",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L40/7",
+ "parish": "Hlavice",
+ "district": "Liberec",
+ "places": [
+  "Končina",
+  "Vápno"
+ ],
+ "place_codes": {
+  "Vápno": 39012
+ },
+ "records": {
+  "O": "1784–1828"
+ },
+ "scans": 133,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1800,
+   "place": "Končina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1826,
+   "months": "II–XII",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1827,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1828,
+   "months": "I",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1828,
+   "months": "VI–XI",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1784,
+   "months": "XI–XII",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1785,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1786,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1787,
+   "months": "I–V",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1787,
+   "months": "VI–XII",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1788,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1789,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1790,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1791,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1792,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1793,
+   "months": "I–II",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1793,
+   "months": "VI–XII",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1794,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1795,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1796,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1797,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1798,
+   "months": "I–X",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1800,
+   "months": "II–XII",
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1801,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1802,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1803,
+   "place": "Vápno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1804,
+   "months": "I–VII",
+   "place": "Vápno",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích. Sňatky z let 1826–1828 (sn. 46–47) jsou ve společném oddílu Končina a Vápno před staršími sňatky z Vápna (sn. 48–51).",
+  "Prohlédnuta jen část snímků; roky v records jen podle přečtených zápisů, kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

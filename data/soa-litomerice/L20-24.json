@@ -1,0 +1,534 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L20-24",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L20/24",
+ "parish": "Bílá",
+ "district": "Liberec",
+ "places": [
+  "Bílá",
+  "Bohumileč",
+  "Březová",
+  "Dehtáry",
+  "Hradčany",
+  "Libíč",
+  "Lísky",
+  "Podhora",
+  "Podjestřábí",
+  "Radvanice",
+  "Trávníček",
+  "Vorklebice"
+ ],
+ "place_codes": {
+  "Bílá": 3883,
+  "Bohumileč": 82775,
+  "Březová": 187119,
+  "Hradčany": 46647,
+  "Libíč": 82783,
+  "Lísky": 135739,
+  "Podhora": 135755,
+  "Podjestřábí": 408522,
+  "Radvanice": 67512,
+  "Trávníček": 46671,
+  "Vorklebice": 67539,
+  "Dehtáry": 46639
+ },
+ "records": {
+  "N": "1816–1835"
+ },
+ "scans": 187,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1816,
+   "months": "III–XII",
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1817,
+   "months": "I",
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1834,
+   "months": "X–XII",
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1835,
+   "months": "I–II",
+   "place": "Bílá",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1834,
+   "months": "X–XII",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1835,
+   "months": "I–VI",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1835,
+   "months": "VI–VII",
+   "place": "Bohumileč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1816,
+   "months": "X–XII",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1817,
+   "months": "I–IV",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1817,
+   "months": "IX–XII",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1818,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1819,
+   "months": "I–VIII",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1822,
+   "months": "XI–XII",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1823,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1824,
+   "months": "I–VI",
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1824,
+   "year_to": 1825,
+   "place": "Březová",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1816,
+   "months": "I–VII",
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1816,
+   "months": "X–XII",
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1817,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1818,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1819,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1820,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1821,
+   "months": "I–XII",
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1822,
+   "year_to": 1824,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1825,
+   "year_to": 1826,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1829,
+   "year_to": 1831,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1831,
+   "year_to": 1832,
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1832,
+   "months": "XII",
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1833,
+   "months": "I–VII",
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1833,
+   "months": "XI–XII",
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1834,
+   "months": "I–XI",
+   "place": "Dehtáry",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1824,
+   "year_to": 1827,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1828,
+   "year_to": 1831,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1833,
+   "year_to": 1835,
+   "place": "Libíč",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1816,
+   "months": "IX–XII",
+   "place": "Podjestřábí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1817,
+   "place": "Podjestřábí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1818,
+   "place": "Podjestřábí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1819,
+   "place": "Podjestřábí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1820,
+   "place": "Podjestřábí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1821,
+   "months": "I–II",
+   "place": "Podjestřábí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1829,
+   "place": "Podjestřábí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1830,
+   "year_to": 1834,
+   "place": "Podjestřábí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1817,
+   "year_to": 1821,
+   "place": "Lísky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1817,
+   "year_to": 1821,
+   "place": "Podhora",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1828,
+   "place": "Lísky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1828,
+   "place": "Podhora",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1829,
+   "year_to": 1833,
+   "place": "Lísky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1829,
+   "year_to": 1833,
+   "place": "Podhora",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1818,
+   "year_to": 1822,
+   "place": "Radvanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1831,
+   "year_to": 1833,
+   "place": "Radvanice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1826,
+   "months": "X–XII",
+   "place": "Hradčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1827,
+   "months": "I–XII",
+   "place": "Hradčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1816,
+   "months": "VI–VIII",
+   "place": "Trávníček",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1831,
+   "year_to": 1834,
+   "place": "Vorklebice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "iN",
+   "year": 1816,
+   "year_to": 1835,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 181,
+   "type": "iN",
+   "year": 1816,
+   "year_to": 1835,
+   "letters": "O–P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "iN",
+   "year": 1816,
+   "year_to": 1835,
+   "letters": "P–R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "iN",
+   "year": 1816,
+   "year_to": 1835,
+   "letters": "R",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "iN",
+   "year": 1816,
+   "year_to": 1835,
+   "letters": "S",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "iN",
+   "year": 1816,
+   "year_to": 1835,
+   "letters": "T",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "iN",
+   "year": 1816,
+   "year_to": 1835,
+   "letters": "W–Z",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl. Podhora a Lísky mají oddíl společný. Rejstřík je na konci knihy.",
+  "Prohlédnuta jen část snímků."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

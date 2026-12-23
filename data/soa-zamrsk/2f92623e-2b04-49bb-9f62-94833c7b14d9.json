@@ -1,0 +1,171 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2f92623e-2b04-49bb-9f62-94833c7b14d9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2f92623e-2b04-49bb-9f62-94833c7b14d9",
+ "signature": "1213",
+ "parish": "České Heřmanice",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "České Heřmanice",
+  "Dolní Sloupnice",
+  "Horní Sloupnice",
+  "Džbánov",
+  "Borová"
+ ],
+ "place_codes": {
+  "České Heřmanice": 22560,
+  "Borová": 22551,
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Džbánov": 34339
+ },
+ "records": {
+  "N": "1745–1772",
+  "O": "1745–1772",
+  "Z": "1745–1772"
+ },
+ "language": "čeština, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1746,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1747,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1747,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1749,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1749,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1769,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1770,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1770,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1770,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 302,
+   "type": "Z",
+   "year": 1757,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1757,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1757,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1758,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1758,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1759,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "Z",
+   "year": 1761,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 353,
+   "type": "Z",
+   "year": 1767,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 353,
+   "type": "Z",
+   "year": 1768,
+   "months": "I–II",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Ves je napsaná na okraji u zápisu.",
+  "V části let jsou zápisy česky, později latinsky.",
+  "Zápisy z obvodu kaple ve Vračovicích jsou společně s ostatními."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

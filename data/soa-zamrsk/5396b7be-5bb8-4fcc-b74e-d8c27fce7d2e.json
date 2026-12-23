@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5396b7be-5bb8-4fcc-b74e-d8c27fce7d2e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5396b7be-5bb8-4fcc-b74e-d8c27fce7d2e",
+ "signature": "1412",
+ "parish": "Jezbořice",
+ "district": "Pardubice",
+ "places": [
+  "Jezbořice",
+  "Čepí",
+  "Barchov",
+  "Klešice"
+ ],
+ "place_codes": {
+  "Jezbořice": 59374,
+  "Čepí": 19585,
+  "Barchov": 906
+ },
+ "records": {
+  "N": "1784–1800"
+ },
+ "scans": 74,
+ "language": "čeština, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1788,
+   "months": "IX–X",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1789,
+   "months": "III–X",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1795,
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1796,
+   "months": "I",
+   "place": "Jezbořice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1787,
+   "months": "III–IX",
+   "note": "ves není na straně napsaná, podle pořadí asi Klešice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1788,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1788,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1789,
+   "months": "V–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1790,
+   "months": "II",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl, vsi jsou podle abecedy.",
+  "Číslo strany: vpravo = snímek + 28 (sn. 47–54), snímek + 29 (sn. 61–62).",
+  "Oddíl Jezbořice na sn. 47 a 54 je určen podle pořadí vsí a rodin, název vsi na straně není.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

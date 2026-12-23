@@ -1,0 +1,523 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8bd266ae-08a6-447f-9fe7-ac81c516f45c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8bd266ae-08a6-447f-9fe7-ac81c516f45c",
+ "signature": "1675",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička",
+  "Horní Předměstí",
+  "Jelínek",
+  "Sádek",
+  "Kamenec u Poličky"
+ ],
+ "place_codes": {
+  "Horní Předměstí": 125377,
+  "Jelínek": 320862,
+  "Sádek": 145840,
+  "Kamenec u Poličky": 62413
+ },
+ "records": {
+  "Z": "1784–1806"
+ },
+ "scans": 245,
+ "language": "čeština, němčina, latina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1798,
+   "months": "IX–XII",
+   "place": "Jelínek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1802,
+   "months": "VIII–X",
+   "place": "Jelínek",
+   "note": "konec oddílu, od 1/1803 v nové matrice na str. 359",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1784,
+   "months": "XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1786,
+   "months": "I",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1786,
+   "months": "I–XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1786,
+   "months": "XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1787,
+   "months": "I–V",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1787,
+   "months": "VII–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1788,
+   "months": "I–V",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1788,
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1789,
+   "months": "II–III",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1789,
+   "months": "IV–IX",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1789,
+   "months": "X–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1790,
+   "months": "II–X",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1790,
+   "months": "X–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–II",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1791,
+   "months": "II–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1791,
+   "months": "XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1792,
+   "months": "II–VIII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1792,
+   "months": "VIII–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1793,
+   "months": "I–V",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1793,
+   "months": "VII–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1794,
+   "months": "I–III",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1794,
+   "months": "III–VII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1794,
+   "months": "VIII–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1795,
+   "months": "I",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1795,
+   "months": "II–VI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1795,
+   "months": "VI–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1796,
+   "months": "II",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1796,
+   "months": "II–XI",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1797,
+   "months": "I–IX",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1797,
+   "months": "IX–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1798,
+   "months": "I–V",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1798,
+   "months": "VI–XII",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1799,
+   "months": "I–IV",
+   "place": "Sádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1799,
+   "months": "IV–XII",
+   "place": "Sádek",
+   "note": "konec oddílu, pokračování v nové matrice na str. 369",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1784,
+   "months": "XII",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–X",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1785,
+   "months": "XI",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1786,
+   "months": "II–XI",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1787,
+   "months": "II",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1787,
+   "months": "II–IX",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1788,
+   "months": "IV",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1788,
+   "months": "V–XII",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1789,
+   "months": "II–III",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1789,
+   "months": "III–V",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1789,
+   "months": "VI–XII",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1790,
+   "months": "I",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1790,
+   "months": "I–VII",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1790,
+   "months": "VIII–XII",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–VI",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1791,
+   "months": "IX–XII",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1792,
+   "months": "II–V",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1792,
+   "months": "V–XII",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1792,
+   "months": "XII",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1793,
+   "months": "II–XI",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1795,
+   "months": "VII–X",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1796,
+   "months": "I–VII",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1797,
+   "months": "III–XI",
+   "place": "Kamenec u Poličky",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly podle vsí: Jelínek končí na sn. 166, Sádek sn. 167–188, Kamenec od sn. 189. V oddílu Kamenec jsou i zápisy z Nového Kamence (poznámka u čísla domu).",
+  "Číslo folia (tužkou nahoře) = snímek − 1.",
+  "Rozsah let je podle údaje archivu, prohlédnuty jen snímky 166–200, 205 a 207."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9764",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9764",
+ "signature": "12087",
+ "parish": "Uherské Hradiště",
+ "district": "Uherské Hradiště",
+ "places": [
+  "Staré Město"
+ ],
+ "place_codes": {
+  "Staré Město": 412651
+ },
+ "records": {
+  "Z": "1784–1804"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1791,
+   "months": "XI",
+   "place": "Staré Město",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1792,
+   "months": "I",
+   "place": "Staré Město",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1798,
+   "months": "III",
+   "place": "Staré Město",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1802,
+   "months": "X",
+   "place": "Staré Město",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1803,
+   "months": "IX",
+   "place": "Staré Město",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Staré Město sn. 97–140. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

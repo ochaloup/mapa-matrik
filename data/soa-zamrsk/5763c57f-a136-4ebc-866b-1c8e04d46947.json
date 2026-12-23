@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5763c57f-a136-4ebc-866b-1c8e04d46947",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5763c57f-a136-4ebc-866b-1c8e04d46947",
+ "signature": "854",
+ "parish": "Heřmanův Městec",
+ "district": "Chrudim",
+ "places": [
+  "Heřmanův Městec",
+  "Klešice",
+  "Kostelec u Heřmanova Městce",
+  "Rozhovice",
+  "Úherčice",
+  "Vyžice",
+  "Morašice"
+ ],
+ "place_codes": {
+  "Heřmanův Městec": 38733,
+  "Klešice": 66168,
+  "Kostelec u Heřmanova Městce": 70262,
+  "Rozhovice": 142247,
+  "Úherčice": 172791,
+  "Vyžice": 189031,
+  "Morašice": 98361
+ },
+ "records": {
+  "N": "1674–1692",
+  "O": "1674–1692",
+  "Z": "1674–1692"
+ },
+ "scans": 182,
+ "language": "čeština, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1689,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Rok na sn. 119 není na straně napsaný, je podle rejstříku křtů sign. 881.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

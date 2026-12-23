@@ -1,0 +1,259 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "11da8864-e041-480c-bf20-63ba5f166a55",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/11da8864-e041-480c-bf20-63ba5f166a55",
+ "signature": "1212",
+ "parish": "České Heřmanice",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "České Heřmanice",
+  "Dolní Sloupnice",
+  "Horní Sloupnice",
+  "Džbánov",
+  "Borová"
+ ],
+ "place_codes": {
+  "České Heřmanice": 22560,
+  "Borová": 22551,
+  "Horní Sloupnice": 44121,
+  "Dolní Sloupnice": 30171,
+  "Džbánov": 34339
+ },
+ "records": {
+  "N": "1711–1744",
+  "O": "1711–1744",
+  "Z": "1711–1744",
+  "iO": "1711–1744"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1715,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1726,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1727,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1716,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1717,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1738,
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 273,
+   "type": "iO",
+   "year": 1730,
+   "year_to": 1744,
+   "letters": "B",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 273,
+   "type": "iO",
+   "year": 1711,
+   "year_to": 1712,
+   "letters": "C, Č, Ch",
+   "note": "vpravo dole, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 274,
+   "type": "iO",
+   "year": 1713,
+   "year_to": 1726,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 275,
+   "type": "iO",
+   "year": 1726,
+   "year_to": 1743,
+   "letters": "C, Č, Ch",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 276,
+   "type": "iO",
+   "year": 1743,
+   "year_to": 1744,
+   "letters": "C, Č, Ch",
+   "note": "vlevo nahoře, konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 276,
+   "type": "iO",
+   "year": 1711,
+   "year_to": 1724,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 277,
+   "type": "iO",
+   "year": 1725,
+   "year_to": 1740,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 278,
+   "type": "iO",
+   "year": 1740,
+   "year_to": 1744,
+   "letters": "D",
+   "note": "vlevo, konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 278,
+   "type": "iO",
+   "year": 1711,
+   "year_to": 1744,
+   "letters": "F",
+   "note": "celé písmeno",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 281,
+   "type": "iO",
+   "year": 1717,
+   "year_to": 1725,
+   "letters": "J",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "iO",
+   "year": 1740,
+   "year_to": 1744,
+   "letters": "J",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 284,
+   "type": "iO",
+   "year": 1711,
+   "year_to": 1719,
+   "letters": "H",
+   "note": "vpravo dole, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 285,
+   "type": "iO",
+   "year": 1719,
+   "year_to": 1733,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 286,
+   "type": "iO",
+   "year": 1733,
+   "year_to": 1744,
+   "letters": "H",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 287,
+   "type": "iO",
+   "year": 1711,
+   "year_to": 1721,
+   "letters": "K",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 288,
+   "type": "iO",
+   "year": 1721,
+   "year_to": 1728,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 290,
+   "type": "iO",
+   "year": 1734,
+   "year_to": 1740,
+   "letters": "K",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 291,
+   "type": "iO",
+   "year": 1740,
+   "year_to": 1744,
+   "letters": "K",
+   "note": "konec písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 291,
+   "type": "iO",
+   "year": 1711,
+   "year_to": 1723,
+   "letters": "L",
+   "note": "vpravo dole, začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 300,
+   "type": "iO",
+   "year": 1718,
+   "year_to": 1725,
+   "letters": "S, Š",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Ves je napsaná na okraji u zápisu.",
+  "Rejstřík oddaných podle písmen je mezi oddíly oddaných a zemřelých.",
+  "Oddíl zemřelých začíná před snímkem 310, na prohlédnutých snímcích 310 a 330 není napsaný rok."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

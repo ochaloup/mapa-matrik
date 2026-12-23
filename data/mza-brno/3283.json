@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3283",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3283",
+ "signature": "415",
+ "parish": "Křtiny",
+ "district": "Blansko",
+ "places": [
+  "Křtiny"
+ ],
+ "place_codes": {
+  "Křtiny": 76732
+ },
+ "records": {
+  "N": "1696–1733"
+ },
+ "scans": 134,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1703,
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1703,
+   "months": "IV–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1705,
+   "months": "II–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1709,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1726,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1727,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1729,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1729,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1730,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1731,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1732,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1733,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

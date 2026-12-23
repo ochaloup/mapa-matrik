@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2818",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2818",
+ "signature": "79",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Blansko",
+  "Hořice",
+  "Klepačov",
+  "Lažánky",
+  "Horní Lhota",
+  "Olešná",
+  "Ráječko",
+  "Těchov",
+  "Dolní Lhota",
+  "Olomučany"
+ ],
+ "place_codes": {
+  "Blansko": 411531,
+  "Hořice": 110302,
+  "Klepačov": 66150,
+  "Lažánky": 79456,
+  "Horní Lhota": 43273,
+  "Olešná": 110311,
+  "Ráječko": 138916,
+  "Těchov": 165522,
+  "Dolní Lhota": 29521,
+  "Olomučany": 110957
+ },
+ "records": {
+  "O": "1853–1882"
+ },
+ "scans": 411,
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1867,
+   "months": "I",
+   "place": "Blansko",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 234,
+   "type": "O",
+   "year": 1853,
+   "months": "V",
+   "place": "Horní Lhota",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Oddíly po obcích: Blansko sn. 1–151, Hořice sn. 152–157, Klepačov sn. 159–191, Lažánky sn. 192–233, Horní Lhota sn. 234–255, Olešná sn. 256–269, Ráječko sn. 270–299, Těchov sn. 302–332, Dolní Lhota sn. 333–352, Olomučany sn. 353–411. Hranice oddílů jsou přibližné.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "21d9220c-ed04-4f71-a769-9817a0246781",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/21d9220c-ed04-4f71-a769-9817a0246781",
+ "signature": "R 8-1A",
+ "parish": "evangelická fara Horní Sloupnice",
+ "district": "Svitavy",
+ "places": [
+  "Nasavrky",
+  "Skořenice"
+ ],
+ "place_codes": {
+  "Nasavrky": 101648,
+  "Skořenice": 148521
+ },
+ "records": {
+  "N": "1790–1847"
+ },
+ "scans": 152,
+ "language": "čeština, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1797,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1804,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1811,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1821,
+   "months": "I",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Svázané jednotlivé listy s výpisy křtů, obvykle jeden zápis na snímek, z mnoha obcí na Choceňsku a Litomyšlsku."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

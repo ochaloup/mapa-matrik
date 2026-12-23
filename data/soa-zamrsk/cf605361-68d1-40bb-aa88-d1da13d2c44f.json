@@ -1,0 +1,179 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cf605361-68d1-40bb-aa88-d1da13d2c44f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cf605361-68d1-40bb-aa88-d1da13d2c44f",
+ "signature": "429",
+ "parish": "Dašice",
+ "district": "Pardubice",
+ "places": [
+  "Mnětice"
+ ],
+ "place_codes": {
+  "Mnětice": 19984
+ },
+ "records": {
+  "N": "1784–1836",
+  "O": "1784–1836",
+  "Z": "1784–1836",
+  "iN": "1784–1836",
+  "iO": "1784–1836",
+  "iZ": "1784–1836"
+ },
+ "scans": 67,
+ "language": "němčina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1789,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1792,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1793,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1835,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1836,
+   "months": "I",
+   "note": "konec křtů",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1790,
+   "note": "začátek sňatků",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1792,
+   "year_to": 1795,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1823,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1786,
+   "note": "začátek úmrtí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1791,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1794,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1799,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1807,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1807,
+   "year_to": 1814,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1822,
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1835,
+   "letters": "D, E, F",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1836,
+   "letters": "F, G, H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1835,
+   "letters": "L, M, N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1836,
+   "letters": "S",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Pořadí oddílů: křty, sňatky, společný rejstřík křtů, sňatků a úmrtí (sn. 48–54), úmrtí.",
+  "Číslo folia tužkou = snímek − 2.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

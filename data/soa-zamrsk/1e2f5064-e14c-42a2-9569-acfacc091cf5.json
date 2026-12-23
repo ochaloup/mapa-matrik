@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1e2f5064-e14c-42a2-9569-acfacc091cf5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1e2f5064-e14c-42a2-9569-acfacc091cf5",
+ "signature": "1652",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "places": [
+  "Polička"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1642–1764"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 352,
+   "type": "N",
+   "year": 1734,
+   "months": "II–V",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Zapsané jsou společně všechny vsi farnosti, ves je ve vlastním sloupci.",
+  "Číslo folia tužkou = snímek − 4."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

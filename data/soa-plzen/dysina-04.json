@@ -7,9 +7,389 @@
  "signature": "Dýšina 04, Matrika narozených",
  "parish": "Dýšina",
  "records": {
-  "N": "1798–1802"
+  "N": "1784–1808"
  },
  "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1784,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1784,
+   "months": "V–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1784,
+   "months": "VII–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1784,
+   "months": "VIII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1784,
+   "months": "XI–XII",
+   "place": "Dýšina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1785,
+   "months": "II–IX",
+   "place": "Dýšina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1808,
+   "months": "XII",
+   "place": "Dýšina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1784,
+   "months": "X–XII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1785,
+   "months": "I–XII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1785,
+   "months": "XII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1786,
+   "months": "I–XII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1787,
+   "months": "I",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1787,
+   "months": "II–X",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1787,
+   "months": "X–XII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1788,
+   "months": "II–V",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1788,
+   "months": "VII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1789,
+   "months": "I–X",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1789,
+   "months": "X–XII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1790,
+   "months": "I–XII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1791,
+   "months": "II–XII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1792,
+   "months": "I–VII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1792,
+   "months": "VII–XII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1793,
+   "months": "I–IV",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1793,
+   "months": "V–XII",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1794,
+   "months": "I–II",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1784,
+   "months": "XI–XII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1785,
+   "months": "I–III",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1785,
+   "months": "III–IX",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1785,
+   "months": "XI–XII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1786,
+   "months": "I–II",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1786,
+   "months": "III–XII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1787,
+   "months": "I",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1787,
+   "months": "II–XI",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1788,
+   "months": "I",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1788,
+   "months": "I–VIII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1788,
+   "months": "IX–XI",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1789,
+   "months": "I–XII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1790,
+   "months": "I–XII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1790,
+   "months": "XII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1791,
+   "months": "I–X",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1791,
+   "months": "X–XII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1792,
+   "months": "I–X",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1792,
+   "months": "XI–XII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1793,
+   "months": "I–X",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1793,
+   "months": "X–XII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1794,
+   "months": "I–VIII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1794,
+   "months": "VIII–XII",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1795,
+   "months": "I–IX",
+   "place": "Chrást",
+   "by": "ochaloup"
+  },
   {
    "scan": 90,
    "type": "N",
@@ -18,20 +398,431 @@
    "by": "pe-pan"
   },
   {
+   "scan": 150,
+   "type": "N",
+   "year": 1808,
+   "months": "VIII–X",
+   "place": "Ejpovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1811,
+   "months": "VIII",
+   "place": "Ejpovice",
+   "note": "dodatečný zápis",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1784,
+   "months": "X–XI",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1785,
+   "months": "I–XI",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1785,
+   "months": "XI–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1786,
+   "months": "I–VII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1786,
+   "months": "IX–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1787,
+   "months": "I–II",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1787,
+   "months": "II–X",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1788,
+   "months": "IV–VIII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1788,
+   "months": "IX–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1789,
+   "months": "I–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1790,
+   "months": "I–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1791,
+   "months": "I–II",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1791,
+   "months": "III–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1792,
+   "months": "III–X",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1792,
+   "months": "XI",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1793,
+   "months": "I–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1794,
+   "months": "II",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1794,
+   "months": "IV–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1795,
+   "months": "III–VI",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1795,
+   "months": "VII–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1796,
+   "months": "II–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1797,
+   "months": "I–X",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1798,
+   "months": "III–V",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1798,
+   "months": "VIII–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1799,
+   "months": "III–VII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1799,
+   "months": "VII–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1800,
+   "months": "I–VII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1800,
+   "months": "VIII–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1801,
+   "months": "II–XI",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
    "scan": 165,
    "type": "N",
    "year": 1802,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1802,
+   "months": "III–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1803,
+   "months": "I–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1804,
+   "months": "I–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1804,
+   "months": "XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1805,
+   "months": "I–X",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1805,
+   "months": "X",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1806,
+   "months": "I–V",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1806,
+   "months": "VIII–XII",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1807,
+   "months": "III",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1807,
+   "months": "V–IX",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1808,
+   "months": "I–III",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1808,
+   "months": "IV–XI",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Do října 1784 jsou narození společní pro celou faru, potom má každá ves vlastní oddíl s vlastním číslováním stran.",
+  "Do roku 1788 jsou zápisy latinsky, potom česky, datum zůstává většinou latinsky.",
+  "Přečetl jsem jen snímky 5–9, 43–52, 74–86 a 150–173, oddíly Bušovice, Chrást a Ejpovice jsou ve skutečnosti delší.",
+  "Na snímku 3 je hřbet a na snímku 4 předsádka se štítkem knihy."
+ ],
+ "district": "Plzeň-město",
+ "language": "latina",
+ "order": "mixed",
+ "sections": [
+  {
+   "scans": "5–8",
+   "type": "N",
+   "years": "1784"
+  },
+  {
+   "scans": "9–43",
+   "type": "N",
+   "years": "1784–1808",
+   "places": [
+    "Dýšina"
+   ]
+  },
+  {
+   "scans": "44–52",
+   "type": "N",
+   "years": "1784–1794",
+   "places": [
+    "Bušovice"
+   ]
+  },
+  {
+   "scans": "74–86",
+   "type": "N",
+   "years": "1784–1795",
+   "places": [
+    "Chrást"
+   ]
+  },
+  {
+   "scans": "150–151",
+   "type": "N",
+   "years": "1808–1811",
+   "places": [
+    "Ejpovice"
+   ]
+  },
+  {
+   "scans": "152–173",
+   "type": "N",
+   "years": "1784–1808",
+   "places": [
+    "Červený Hrádek"
+   ]
+  }
+ ],
+ "places": [
+  "Dýšina",
+  "Bušovice",
+  "Chrást",
+  "Ejpovice",
+  "Červený Hrádek"
+ ],
+ "scans": 222
 }

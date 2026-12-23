@@ -1,0 +1,197 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "66c77c2e-860e-43b3-871c-73a3c198ccc8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/66c77c2e-860e-43b3-871c-73a3c198ccc8",
+ "signature": "1847",
+ "parish": "Rohovládova Bělá",
+ "district": "Pardubice",
+ "places": [
+  "Rohovládova Bělá",
+  "Vlčí Habřina"
+ ],
+ "place_codes": {
+  "Rohovládova Bělá": 140449,
+  "Vlčí Habřina": 183695
+ },
+ "records": {
+  "Z": "1811–1828"
+ },
+ "language": "latina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1811,
+   "months": "I–XII",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1812,
+   "months": "I–XII",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1813,
+   "months": "I–II",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1813,
+   "months": "III–X",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1813,
+   "months": "X–XII",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1814,
+   "months": "I–XI",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1815,
+   "months": "I",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1815,
+   "months": "V–XII",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1816,
+   "months": "II–XI",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1816,
+   "months": "XII",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1817,
+   "months": "II–V",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1817,
+   "months": "VI–XII",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1818,
+   "months": "I–XI",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1819,
+   "months": "II–XII",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1820,
+   "months": "I–XI",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1821,
+   "months": "I–II",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1821,
+   "months": "III–XII",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1822,
+   "months": "I–IV",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1822,
+   "months": "VII–X",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1823,
+   "months": "I–IV",
+   "place": "Vlčí Habřina",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Každá ves má vlastní oddíl. Přečtený je jen oddíl Vlčí Habřina.",
+  "Číslo folia = snímek + 2.",
+  "Kniha má podle archivu i další vsi farnosti."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

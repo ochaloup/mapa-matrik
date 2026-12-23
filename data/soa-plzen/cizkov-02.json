@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "cizkov-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/cizkov-02",
+ "signature": "Čížkov 02",
+ "parish": "Čížkov",
+ "district": "Plzeň-jih",
+ "places": [
+  "Čížkov",
+  "Čečovice",
+  "Měrčín",
+  "Zahrádka",
+  "Chynín",
+  "Přešín",
+  "Železný Újezd",
+  "Číčov",
+  "Mladý Smolivec",
+  "Starý Smolivec",
+  "Budislavice",
+  "Dožice",
+  "Radošice"
+ ],
+ "place_codes": {
+  "Čížkov": 24074,
+  "Měrčín": 18813,
+  "Zahrádka": 24091,
+  "Chynín": 196231,
+  "Přešín": 196240,
+  "Železný Újezd": 196258,
+  "Číčov": 23515,
+  "Mladý Smolivec": 97195,
+  "Starý Smolivec": 97209,
+  "Budislavice": 97187,
+  "Dožice": 31461,
+  "Radošice": 138495,
+  "Čečovice": 18791
+ },
+ "records": {
+  "O": "–1722"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1720,
+   "months": "VII–XI",
+   "note": "rok je podle návaznosti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1721,
+   "months": "V–XI",
+   "note": "začátek přibližně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1721,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1721,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1722,
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1722,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1722,
+   "months": "XI",
+   "note": "konec knihy",
+   "by": "ochaloup"
+  }
+ ],
+ "notes": [
+  "Všechny vsi jsou dohromady podle data, ves je psaná na okraji.",
+  "Od roku 1723 pokračuje kniha Čížkov 10.",
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu."
+ ],
+ "sources": [
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
+  }
+ ]
+}

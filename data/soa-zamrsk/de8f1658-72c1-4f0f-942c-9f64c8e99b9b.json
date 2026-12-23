@@ -13,28 +13,20 @@
  },
  "points": [
   {
-   "scan": 18,
-   "type": "iO",
-   "year": 1791,
-   "year_to": 1827,
-   "letters": "J",
-   "by": "vmachek"
+   "scan": 50,
+   "type": "iN",
+   "year": 1834,
+   "year_to": 1846,
+   "letters": "B",
+   "by": "ochaloup"
   },
   {
-   "scan": 19,
-   "type": "iO",
-   "year": 1827,
-   "year_to": 1872,
-   "letters": "J",
-   "by": "vmachek"
-  },
-  {
-   "scan": 29,
-   "type": "iO",
-   "year": 1791,
-   "year_to": 1821,
-   "letters": "N",
-   "by": "vmachek"
+   "scan": 70,
+   "type": "iN",
+   "year": 1792,
+   "year_to": 1861,
+   "letters": "G",
+   "by": "ochaloup"
   },
   {
    "scan": 75,
@@ -75,10 +67,118 @@
    "by": "vmachek"
   },
   {
+   "scan": 130,
+   "type": "iN",
+   "year": 1836,
+   "year_to": 1876,
+   "letters": "W",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1793,
+   "year_to": 1828,
+   "letters": "D",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "year": 1791,
+   "year_to": 1827,
+   "letters": "J",
+   "by": "vmachek"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "year": 1827,
+   "year_to": 1872,
+   "letters": "J",
+   "by": "vmachek"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1874,
+   "year_to": 1879,
+   "letters": "J",
+   "note": "roky přibližně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1835,
+   "year_to": 1873,
+   "letters": "L",
+   "note": "začátek přibližně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "iO",
+   "year": 1791,
+   "year_to": 1821,
+   "letters": "N",
+   "by": "vmachek"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1822,
+   "year_to": 1850,
+   "letters": "N",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "year": 1822,
+   "year_to": 1873,
+   "letters": "T",
+   "note": "vpravo, začátek přibližně",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "year": 1870,
+   "year_to": 1878,
+   "letters": "S",
+   "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
    "scan": 138,
    "type": "iZ",
    "letters": "A",
    "by": "vmachek"
+  },
+  {
+   "scan": 140,
+   "type": "iZ",
+   "year": 1792,
+   "letters": "C,",
+   "note": "začátek písmene",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 141,
+   "type": "iZ",
+   "year": 1849,
+   "letters": "C,",
+   "note": "vlevo starší roky",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 142,
+   "type": "iZ",
+   "year": 1849,
+   "year_to": 1866,
+   "letters": "C,",
+   "by": "ochaloup"
   },
   {
    "scan": 143,
@@ -91,6 +191,14 @@
    "type": "iZ",
    "letters": "F–G",
    "by": "vmachek"
+  },
+  {
+   "scan": 148,
+   "type": "iZ",
+   "year": 1834,
+   "year_to": 1878,
+   "letters": "E",
+   "by": "ochaloup"
   },
   {
    "scan": 153,
@@ -109,6 +217,14 @@
    "type": "iZ",
    "letters": "K",
    "by": "vmachek"
+  },
+  {
+   "scan": 160,
+   "type": "iZ",
+   "year": 1852,
+   "year_to": 1866,
+   "letters": "K",
+   "by": "ochaloup"
   },
   {
    "scan": 163,
@@ -167,6 +283,29 @@
   {
    "by": "vmachek",
    "date": "2026-11-13"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-23"
   }
+ ],
+ "district": "Havlíčkův Brod",
+ "language": "němčina, latina, čeština",
+ "order": "mixed",
+ "places": [
+  "Horní Studenec",
+  "Hudeč",
+  "Nový Studenec",
+  "Podmoklany",
+  "Rovný",
+  "Stružinec",
+  "Údavy",
+  "Zálesí",
+  "Dlouhý",
+  "Kocourov"
+ ],
+ "notes": [
+  "Prohlédnuta jen část snímků, rozsah let je podle údaje archivu.",
+  "Údaj archivu uvádí i Odraneč a Sychrov."
  ]
 }

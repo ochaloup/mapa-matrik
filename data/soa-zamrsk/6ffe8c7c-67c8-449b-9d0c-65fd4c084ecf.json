@@ -89,14 +89,14 @@
    "scan": 7,
    "type": "O",
    "year": 1772,
-   "months": "X",
+   "months": "IX–X",
    "by": "ochaloup"
   },
   {
    "scan": 8,
    "type": "O",
    "year": 1772,
-   "months": "XI",
+   "months": "X–XI",
    "by": "ochaloup"
   },
   {
@@ -110,14 +110,14 @@
    "scan": 9,
    "type": "O",
    "year": 1773,
-   "months": "V–X",
+   "months": "II–X",
    "by": "ochaloup"
   },
   {
    "scan": 10,
    "type": "O",
    "year": 1773,
-   "months": "XI",
+   "months": "X–XI",
    "by": "ochaloup"
   },
   {
@@ -137,6 +137,13 @@
   {
    "scan": 12,
    "type": "O",
+   "year": 1774,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "O",
    "year": 1775,
    "months": "I–VII",
    "by": "ochaloup"
@@ -145,7 +152,14 @@
    "scan": 13,
    "type": "O",
    "year": 1775,
-   "months": "IX–XI",
+   "months": "VII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1775,
+   "months": "XI",
    "by": "ochaloup"
   },
   {
@@ -159,7 +173,7 @@
    "scan": 15,
    "type": "O",
    "year": 1776,
-   "months": "V–XI",
+   "months": "IV–XI",
    "by": "ochaloup"
   },
   {
@@ -178,6 +192,13 @@
   },
   {
    "scan": 18,
+   "type": "O",
+   "year": 1777,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
    "type": "O",
    "year": 1777,
    "months": "XI",
@@ -200,6 +221,13 @@
   {
    "scan": 22,
    "type": "O",
+   "year": 1778,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "O",
    "year": 1779,
    "months": "I",
    "by": "ochaloup"
@@ -215,7 +243,7 @@
    "scan": 24,
    "type": "O",
    "year": 1779,
-   "months": "VIII–IX",
+   "months": "VII–IX",
    "by": "ochaloup"
   },
   {
@@ -223,6 +251,13 @@
    "type": "O",
    "year": 1779,
    "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
    "by": "ochaloup"
   },
   {
@@ -243,14 +278,14 @@
    "scan": 28,
    "type": "O",
    "year": 1780,
-   "months": "X",
+   "months": "IX–X",
    "by": "ochaloup"
   },
   {
    "scan": 29,
    "type": "O",
    "year": 1780,
-   "months": "XI",
+   "months": "X–XI",
    "by": "ochaloup"
   },
   {
@@ -264,14 +299,14 @@
    "scan": 30,
    "type": "O",
    "year": 1781,
-   "months": "II–V",
+   "months": "I–V",
    "by": "ochaloup"
   },
   {
    "scan": 31,
    "type": "O",
    "year": 1781,
-   "months": "VI–X",
+   "months": "V–X",
    "by": "ochaloup"
   },
   {
@@ -292,7 +327,7 @@
    "scan": 34,
    "type": "O",
    "year": 1782,
-   "months": "VIII–X",
+   "months": "VI–X",
    "by": "ochaloup"
   },
   {
@@ -320,14 +355,14 @@
    "scan": 38,
    "type": "O",
    "year": 1783,
-   "months": "X",
+   "months": "IX–X",
    "by": "ochaloup"
   },
   {
    "scan": 39,
    "type": "O",
    "year": 1783,
-   "months": "XI",
+   "months": "X–XI",
    "by": "ochaloup"
   },
   {
@@ -339,13 +374,17 @@
   }
  ],
  "notes": [
-  "Měsíce podle hlaviček stran a nadpisů; rozsah je od prvního do posledního měsíce, který na snímku začíná.",
-  "Číslo snímku = (lichá strana + 7) / 2 od strany 5. Snímky 3–5: výkaz farnosti za rok 1771 a titulní list."
+  "Měsíce od prvního do posledního zápisu na snímku. Přečteny jsou všechny zápisy knihy.",
+  "Číslo snímku = (lichá strana + 7) / 2 od strany 5. Snímky 3–5: výkaz farnosti za rok 1771 a titulní list. Snímek 41: výkaz příjmů fary za rok 1773, snímek 42: potvrzení o počtu listů."
  ],
  "sources": [
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-24"
   }
  ]
 }

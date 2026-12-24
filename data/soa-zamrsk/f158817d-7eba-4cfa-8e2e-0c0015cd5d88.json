@@ -6,6 +6,54 @@
  "signature": "1492",
  "parish": "Pardubice",
  "district": "Pardubice",
+ "places": [
+  "Pardubice",
+  "Pardubičky",
+  "Nemošice",
+  "Drozdice",
+  "Černá za Bory",
+  "Rosice",
+  "Doubravice",
+  "Hrádek",
+  "Krchleby",
+  "Ohrazenice",
+  "Pohránov",
+  "Rybitví",
+  "Srnojedy",
+  "Svítkov",
+  "Trnová",
+  "Třebosice",
+  "Blato",
+  "Dřenice",
+  "Dubany",
+  "Popkovice",
+  "Staré Jesenčany",
+  "Starý Mateřov",
+  "Mnětice"
+ ],
+ "place_codes": {
+  "Pardubičky": 117820,
+  "Nemošice": 103241,
+  "Drozdice": 19976,
+  "Černá za Bory": 19968,
+  "Rosice": 141208,
+  "Doubravice": 147371,
+  "Hrádek": 47333,
+  "Ohrazenice": 109321,
+  "Pohránov": 153061,
+  "Rybitví": 143855,
+  "Srnojedy": 79090,
+  "Svítkov": 118036,
+  "Trnová": 117951,
+  "Třebosice": 155080,
+  "Blato": 94366,
+  "Dřenice": 32832,
+  "Dubany": 155063,
+  "Popkovice": 321311,
+  "Staré Jesenčany": 154415,
+  "Starý Mateřov": 155071,
+  "Mnětice": 19984
+ },
  "records": {
   "N": "1702–1736",
   "O": "1717–1736",
@@ -624,7 +672,7 @@
    "scan": 200,
    "type": "N",
    "year": 1719,
-   "months": "VIII–IX",
+   "months": "VIII–X",
    "by": "ochaloup"
   },
   {
@@ -649,6 +697,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-24"
   }
  ],
  "language": "čeština",

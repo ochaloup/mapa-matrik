@@ -679,6 +679,7 @@
    "scan": 313,
    "type": "N",
    "year": 1759,
+   "months": "X",
    "by": "ochaloup"
   },
   {
@@ -806,14 +807,66 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-24"
   }
  ],
  "district": "Pardubice",
+ "places": [
+  "Pardubice",
+  "Pardubičky",
+  "Nemošice",
+  "Drozdice",
+  "Černá za Bory",
+  "Rosice",
+  "Doubravice",
+  "Hrádek",
+  "Krchleby",
+  "Ohrazenice",
+  "Pohránov",
+  "Rybitví",
+  "Srnojedy",
+  "Svítkov",
+  "Trnová",
+  "Třebosice",
+  "Blato",
+  "Dřenice",
+  "Dubany",
+  "Popkovice",
+  "Staré Jesenčany",
+  "Starý Mateřov",
+  "Mnětice"
+ ],
+ "place_codes": {
+  "Pardubičky": 117820,
+  "Nemošice": 103241,
+  "Drozdice": 19976,
+  "Černá za Bory": 19968,
+  "Rosice": 141208,
+  "Doubravice": 147371,
+  "Hrádek": 47333,
+  "Ohrazenice": 109321,
+  "Pohránov": 153061,
+  "Rybitví": 143855,
+  "Srnojedy": 79090,
+  "Svítkov": 118036,
+  "Trnová": 117951,
+  "Třebosice": 155080,
+  "Blato": 94366,
+  "Dřenice": 32832,
+  "Dubany": 155063,
+  "Popkovice": 321311,
+  "Staré Jesenčany": 154415,
+  "Starý Mateřov": 155071,
+  "Mnětice": 19984
+ },
  "language": "čeština, latina",
  "order": "chronological",
  "scans": 470,
  "notes": [
-  "Zmapovány snímky 28–30, 60, 100, 109–110, 140, 180, 185, 187–190, 200, 228–304 a jednotlivé další do 434.",
+  "Zmapovány snímky 28–30, 60, 100, 109–110, 140, 180, 185, 187–190, 200, 228–304, 313, 316, 318, 320–323, 333, 340, 396, 398, 425 a 431–434.",
   "Snímky 251 a 252 zachycují tutéž dvojstranu s vloženým lístkem, stejně tak 431 a 432."
  ]
 }

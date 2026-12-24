@@ -22,13 +22,27 @@
   "Ejpovice",
   "Chrást",
   "Kyšice",
-  "Smědčice"
+  "Smědčice",
+  "Horomyslice",
+  "Nová Huť",
+  "Sedlecko",
+  "Dolany",
+  "Střapole",
+  "Bukovec"
  ],
  "place_codes": {
   "Dýšina": 34282,
   "Červený Hrádek": 21083,
   "Chrást": 53783,
-  "Kyšice": 78727
+  "Kyšice": 78727,
+  "Nová Huť": 34291,
+  "Sedlecko": 16349,
+  "Dolany": 28398,
+  "Střapole": 16365,
+  "Bukovec": 122700,
+  "Bušovice": 16331,
+  "Ejpovice": 34347,
+  "Smědčice": 16357
  },
  "points": [
   {
@@ -252,7 +266,7 @@
    "scan": 32,
    "type": "N",
    "year": 1759,
-   "months": "IV–VI",
+   "months": "V–VI",
    "by": "ochaloup"
   },
   {
@@ -526,7 +540,7 @@
    "scan": 66,
    "type": "N",
    "year": 1765,
-   "months": "IX–X",
+   "months": "IX–XI",
    "note": "konec pravé strany rozpitý",
    "by": "ochaloup"
   },
@@ -990,7 +1004,7 @@
    "scan": 136,
    "type": "N",
    "year": 1779,
-   "months": "V–X",
+   "months": "V–XI",
    "place": "Bušovice",
    "by": "ochaloup"
   },
@@ -1038,7 +1052,7 @@
    "scan": 139,
    "type": "N",
    "year": 1782,
-   "months": "II–XI",
+   "months": "II–XII",
    "place": "Bušovice",
    "note": "konec měsíců nejistý",
    "by": "ochaloup"
@@ -1168,7 +1182,7 @@
    "scan": 166,
    "type": "N",
    "year": 1779,
-   "months": "I–X",
+   "months": "I–XI",
    "place": "Červený Hrádek",
    "by": "ochaloup"
   },
@@ -1245,6 +1259,20 @@
    "place": "Smědčice",
    "note": "začátek oddílu Smědčice; vlevo Hrádek 1784",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1776,
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1777,
+   "months": "V–IX",
+   "by": "ochaloup"
   },
   {
    "scan": 170,
@@ -1780,7 +1808,7 @@
    "scan": 233,
    "type": "O",
    "year": 1779,
-   "months": "II–IV",
+   "months": "II–VI",
    "note": "část strany zakrývá vložený lístek",
    "by": "ochaloup"
   },
@@ -1788,7 +1816,7 @@
    "scan": 234,
    "type": "O",
    "year": 1779,
-   "months": "IV–VI",
+   "months": "II–VI",
    "by": "ochaloup"
   },
   {
@@ -2179,6 +2207,13 @@
   {
    "scan": 277,
    "type": "Z",
+   "year": 1763,
+   "months": "XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 277,
+   "type": "Z",
    "year": 1765,
    "months": "IX–XII",
    "by": "ochaloup"
@@ -2188,6 +2223,13 @@
    "type": "Z",
    "year": 1766,
    "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 277,
+   "type": "Z",
+   "year": 1767,
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -2586,7 +2628,7 @@
    "scan": 320,
    "type": "Z",
    "year": 1781,
-   "months": "III–VI",
+   "months": "III–V",
    "by": "ochaloup"
   },
   {
@@ -2615,7 +2657,29 @@
    "type": "N",
    "year": 1754,
    "year_to": 1757,
+   "months": "III",
    "note": "nemanželské děti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1755,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1756,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1757,
+   "months": "X",
    "by": "ochaloup"
   },
   {
@@ -2630,7 +2694,64 @@
    "type": "N",
    "year": 1757,
    "year_to": 1768,
+   "months": "XI",
    "note": "nemanželské děti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1758,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1759,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1760,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1763,
+   "months": "IV–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1765,
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1766,
+   "months": "VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1767,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1768,
+   "months": "VII",
    "by": "ochaloup"
   },
   {
@@ -2638,7 +2759,57 @@
    "type": "N",
    "year": 1768,
    "year_to": 1776,
+   "months": "X",
    "note": "nemanželské děti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1769,
+   "months": "III–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1770,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1771,
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1772,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1774,
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1775,
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1776,
+   "months": "III",
    "by": "ochaloup"
   },
   {
@@ -2646,7 +2817,43 @@
    "type": "N",
    "year": 1776,
    "year_to": 1780,
+   "months": "X",
    "note": "nemanželské děti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1777,
+   "months": "V–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1778,
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1779,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1780,
+   "months": "III–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1781,
+   "months": "I",
    "by": "ochaloup"
   },
   {
@@ -2659,10 +2866,46 @@
   },
   {
    "scan": 331,
+   "type": "N",
+   "year": 1755,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 331,
    "type": "Z",
    "year": 1755,
    "year_to": 1760,
+   "months": "V–XI",
    "note": "nemanželské děti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1756,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1757,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1758,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1760,
+   "months": "I",
    "by": "ochaloup"
   },
   {
@@ -2670,7 +2913,57 @@
    "type": "Z",
    "year": 1763,
    "year_to": 1779,
+   "months": "VI",
    "note": "nemanželské děti",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1764,
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1765,
+   "months": "IV–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1770,
+   "months": "X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1771,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1772,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1777,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1779,
+   "months": "VII",
    "by": "ochaloup"
   }
  ],
@@ -2685,11 +2978,11 @@
   },
   {
    "by": "ochaloup",
-   "date": "2026-12-23"
+   "date": "2026-12-21"
   },
   {
    "by": "ochaloup",
-   "date": "2026-12-21"
+   "date": "2026-12-24"
   }
  ],
  "sections": [
@@ -2758,6 +3051,7 @@
   "Mezi oddanými jsou vložené dispenze, na snímcích 188–190, 195–196, 199–200, 208–210, 213–215, 218–220 a 229–234.",
   "Mnoho stran má rozpitý inkoust nebo díry v papíru, měsíce na nich mohou být neúplné.",
   "Snímky 108–114, 116–119, 121–124, 126–129, 142–144, 146–149, 151–161 a 171–173 jsem neviděl.",
-  "Snímky 132 a 163 jsou prázdné listy s názvem následující vsi. Na snímcích 329–330 jsou jen nadpisy prázdných oddílů, na snímcích 334–335 zpráva o opravě knihy z roku 2000."
+  "Snímky 132 a 163 jsou prázdné listy s názvem následující vsi. Na snímcích 329–330 jsou jen nadpisy prázdných oddílů, na snímcích 334–335 zpráva o opravě knihy z roku 2000.",
+  "Snímky 232–234 ukazují tutéž dvojstranu oddaných, na snímcích 233 a 234 ji zčásti zakrývá vložené povolení k vojenské svatbě."
  ]
 }

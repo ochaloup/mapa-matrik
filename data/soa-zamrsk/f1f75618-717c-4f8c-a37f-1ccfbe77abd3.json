@@ -26,8 +26,11 @@
   "Betlém",
   "Světy",
   "Svatá Kateřina",
-  "Starý Kamenec",
-  "Jarošov"
+  "Kamenec u Poličky",
+  "Jarošov",
+  "Modřec",
+  "Sedliště",
+  "Široký Důl"
  ],
  "place_codes": {
   "Horní Předměstí": 125377,
@@ -40,7 +43,11 @@
   "Březiny": 14231,
   "Makov": 90000,
   "Jelínek": 320862,
-  "Jarošov": 57541
+  "Jarošov": 57541,
+  "Kamenec u Poličky": 62413,
+  "Modřec": 97900,
+  "Sedliště": 146943,
+  "Široký Důl": 162663
  },
  "records": {
   "O": "1712–1770"
@@ -172,7 +179,7 @@
    "scan": 33,
    "type": "O",
    "year": 1718,
-   "months": "VI–VIII",
+   "months": "VI–IX",
    "by": "ochaloup"
   },
   {
@@ -410,7 +417,7 @@
    "scan": 71,
    "type": "O",
    "year": 1728,
-   "months": "VIII–XI",
+   "months": "IX–XI",
    "by": "ochaloup"
   },
   {
@@ -816,7 +823,7 @@
    "scan": 120,
    "type": "O",
    "year": 1755,
-   "months": "VII–IX",
+   "months": "VII–XI",
    "by": "ochaloup"
   },
   {
@@ -915,14 +922,14 @@
    "scan": 151,
    "type": "O",
    "year": 1763,
-   "months": "VI–VII",
+   "months": "V–VII",
    "by": "ochaloup"
   },
   {
    "scan": 152,
    "type": "O",
    "year": 1763,
-   "months": "VIII–IX",
+   "months": "VII–IX",
    "by": "ochaloup"
   },
   {
@@ -1007,7 +1014,7 @@
    "scan": 163,
    "type": "O",
    "year": 1764,
-   "months": "II–III",
+   "months": "II–VI",
    "by": "ochaloup"
   },
   {
@@ -1112,7 +1119,7 @@
    "scan": 178,
    "type": "O",
    "year": 1765,
-   "months": "VII",
+   "months": "VII–VIII",
    "by": "ochaloup"
   },
   {
@@ -1553,7 +1560,7 @@
    "scan": 239,
    "type": "O",
    "year": 1768,
-   "months": "XI",
+   "months": "VI–XI",
    "note": "Na konci roku dodatečně zapsaná svatba z června.",
    "by": "ochaloup"
   },
@@ -1778,7 +1785,7 @@
    "scan": 270,
    "type": "O",
    "year": 1770,
-   "months": "XI",
+   "months": "X–XI",
    "by": "ochaloup"
   },
   {
@@ -1805,6 +1812,13 @@
   {
    "scan": 274,
    "type": "O",
+   "year": 1766,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 274,
+   "type": "O",
    "year": 1770,
    "months": "XI",
    "by": "ochaloup"
@@ -1815,12 +1829,17 @@
   "Obec je u každého zápisu na okraji, do roku 1762 tamtéž i den svatby. Od roku 1763 (snímek 150) je nové stránkování a měsíc je v záhlaví strany; záhlaví někdy patří až k dalšímu zápisu.",
   "Zápisy pod sebou nejdou vždy přesně podle data, hlavně v letech 1758 a 1759.",
   "Snímky 68 a 69 jsou vložené lístky s poznámkami. Snímek 274 je konec knihy s dodatečným zápisem svatby z ledna 1766 a potvrzením počtu stran z roku 1792.",
+  "Na snímku 239 stojí mezi listopadovými zápisy roku 1768 jeden z června, na snímku 206 jeden dubnový před březnovými.",
   "Měsíce jsou od prvního do posledního na snímku."
  ],
  "sources": [
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-24"
   }
  ]
 }

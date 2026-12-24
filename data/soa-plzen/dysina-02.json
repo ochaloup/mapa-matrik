@@ -14,13 +14,27 @@
   "Ejpovice",
   "Chrást",
   "Kyšice",
-  "Smědčice"
+  "Smědčice",
+  "Horomyslice",
+  "Nová Huť",
+  "Sedlecko",
+  "Dolany",
+  "Střapole",
+  "Habrová"
  ],
  "place_codes": {
   "Dýšina": 34282,
   "Červený Hrádek": 21083,
   "Chrást": 53783,
-  "Kyšice": 78727
+  "Kyšice": 78727,
+  "Nová Huť": 34291,
+  "Sedlecko": 16349,
+  "Dolany": 28398,
+  "Střapole": 16365,
+  "Habrová": 406511,
+  "Bušovice": 16331,
+  "Ejpovice": 34347,
+  "Smědčice": 16357
  },
  "records": {
   "N": "1725–1753",
@@ -1013,6 +1027,13 @@
   {
    "scan": 125,
    "type": "N",
+   "year": 1743,
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 125,
+   "type": "N",
    "year": 1744,
    "months": "XI–XII",
    "by": "ochaloup"
@@ -1497,7 +1518,7 @@
    "scan": 189,
    "type": "N",
    "year": 1751,
-   "months": "X–XI",
+   "months": "X–XII",
    "by": "ochaloup"
   },
   {
@@ -2624,7 +2645,7 @@
    "scan": 310,
    "type": "Z",
    "year": 1742,
-   "months": "V–XI",
+   "months": "VI–XI",
    "by": "ochaloup"
   },
   {
@@ -2639,6 +2660,13 @@
    "type": "Z",
    "year": 1743,
    "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1742,
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -2932,7 +2960,7 @@
    "scan": 345,
    "type": "Z",
    "year": 1752,
-   "months": "IV–VII",
+   "months": "III–VII",
    "by": "ochaloup"
   },
   {
@@ -3306,18 +3334,30 @@
    "months": "II–VI",
    "note": "nemanželské děti",
    "by": "ochaloup"
+  },
+  {
+   "scan": 358,
+   "type": "Z",
+   "year": 1752,
+   "months": "V",
+   "by": "ochaloup"
   }
  ],
  "notes": [
   "Nemanželské děti mají na konci knihy dva vlastní oddíly: zemřelí na snímcích 349–350 a křty na snímcích 351–358.",
   "Na snímku 358 je mezi nemanželskými křty i jedno úmrtí z května 1752.",
   "Na snímku 359 je potvrzení počtu stran s pečetí, zápisy tam nejsou.",
-  "Na snímku 3 je hřbet a na snímku 4 předsádka se štítkem knihy."
+  "Na snímku 3 je hřbet a na snímku 4 předsádka se štítkem knihy.",
+  "Mezi křty z prosince 1744 a ledna 1745 je na snímku 125 dodatečně zapsaný křest z června 1743."
  ],
  "sources": [
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-24"
   }
  ]
 }

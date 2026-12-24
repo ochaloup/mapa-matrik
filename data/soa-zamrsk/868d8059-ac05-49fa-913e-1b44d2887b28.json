@@ -31,7 +31,8 @@
   "Dubany",
   "Popkovice",
   "Staré Jesenčany",
-  "Starý Mateřov"
+  "Starý Mateřov",
+  "Mnětice"
  ],
  "place_codes": {
   "Bílé Předměstí": 490334,
@@ -54,7 +55,8 @@
   "Dubany": 155063,
   "Popkovice": 321311,
   "Staré Jesenčany": 154415,
-  "Starý Mateřov": 155071
+  "Starý Mateřov": 155071,
+  "Mnětice": 19984
  },
  "records": {
   "N": "1766–1778"
@@ -900,6 +902,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-24"
   }
  ]
 }

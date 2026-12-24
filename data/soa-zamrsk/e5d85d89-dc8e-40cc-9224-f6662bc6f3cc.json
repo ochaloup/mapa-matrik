@@ -814,6 +814,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 134,
+   "type": "N",
+   "year": 1685,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
    "scan": 135,
    "type": "N",
    "year": 1684,
@@ -1060,16 +1067,16 @@
   },
   {
    "scan": 292,
-   "type": "N",
-   "year": 1701,
-   "months": "I–II",
+   "type": "Z",
+   "year": 1678,
+   "months": "VI–X",
    "by": "ochaloup"
   },
   {
    "scan": 292,
-   "type": "Z",
-   "year": 1678,
-   "months": "VI–X",
+   "type": "N",
+   "year": 1701,
+   "months": "I–II",
    "by": "ochaloup"
   },
   {
@@ -1751,12 +1758,17 @@
   "Zmapovány snímky 4–25, 60, 68–165, 290, 292–362, 365, 380, 390 a 396. Ostatní zatím bez bodů.",
   "Snímky 113 a 114, 134 a 135, 323 a 324 ukazují vždy tutéž dvojstranu, jednou s vloženým lístkem.",
   "Na snímku 23 jsou svatby roku 1686 na přeskáčku, mezi nimi i jedna dubnová.",
-  "Měsíce jsou od prvního do posledního na snímku."
+  "Měsíce jsou od prvního do posledního na snímku.",
+  "Na snímcích 19 a 84 je mezi svatbami po jednom škrtnutém křtu."
  ],
  "sources": [
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-24"
   }
  ]
 }

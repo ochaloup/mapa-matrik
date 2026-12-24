@@ -6,6 +6,52 @@
  "signature": "1516",
  "parish": "Pardubice",
  "district": "Pardubice",
+ "places": [
+  "Pardubice",
+  "Pardubičky",
+  "Nemošice",
+  "Drozdice",
+  "Černá za Bory",
+  "Rosice",
+  "Doubravice",
+  "Hrádek",
+  "Krchleby",
+  "Ohrazenice",
+  "Pohránov",
+  "Rybitví",
+  "Srnojedy",
+  "Svítkov",
+  "Trnová",
+  "Třebosice",
+  "Blato",
+  "Dřenice",
+  "Dubany",
+  "Popkovice",
+  "Staré Jesenčany",
+  "Starý Mateřov"
+ ],
+ "place_codes": {
+  "Pardubičky": 117820,
+  "Nemošice": 103241,
+  "Drozdice": 19976,
+  "Černá za Bory": 19968,
+  "Rosice": 141208,
+  "Doubravice": 147371,
+  "Hrádek": 47333,
+  "Ohrazenice": 109321,
+  "Pohránov": 153061,
+  "Rybitví": 143855,
+  "Srnojedy": 79090,
+  "Svítkov": 118036,
+  "Trnová": 117951,
+  "Třebosice": 155080,
+  "Blato": 94366,
+  "Dřenice": 32832,
+  "Dubany": 155063,
+  "Popkovice": 321311,
+  "Staré Jesenčany": 154415,
+  "Starý Mateřov": 155071
+ },
  "records": {
   "O": "1702–1736",
   "Z": "1702–1736"
@@ -239,7 +285,7 @@
    "scan": 28,
    "type": "O",
    "year": 1709,
-   "months": "X–XI",
+   "months": "VII–XI",
    "note": "první dva zápisy jsou před říjnem, měsíc u nich není",
    "by": "ochaloup"
   },
@@ -433,6 +479,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 150,
+   "type": "Z",
+   "year": 1711,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
    "scan": 207,
    "type": "Z",
    "year": 1723,
@@ -460,6 +513,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-24"
   }
  ],
  "language": "čeština",

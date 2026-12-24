@@ -31,7 +31,10 @@
   "Dubany",
   "Popkovice",
   "Staré Jesenčany",
-  "Starý Mateřov"
+  "Starý Mateřov",
+  "Mnětice",
+  "Dražkov",
+  "Úhřetická Lhota"
  ],
  "place_codes": {
   "Bílé Předměstí": 490334,
@@ -54,7 +57,11 @@
   "Dubany": 155063,
   "Popkovice": 321311,
   "Staré Jesenčany": 154415,
-  "Starý Mateřov": 155071
+  "Starý Mateřov": 155071,
+  "Dřenice": 32832,
+  "Mnětice": 19984,
+  "Dražkov": 32247,
+  "Úhřetická Lhota": 173304
  },
  "records": {
   "Z": "1760–1778"
@@ -71,7 +78,42 @@
    "by": "ochaloup"
   },
   {
+   "scan": 5,
+   "type": "Z",
+   "year": 1760,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1760,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1760,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
    "scan": 8,
+   "type": "Z",
+   "year": 1760,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1760,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
    "type": "Z",
    "year": 1760,
    "months": "II",
@@ -81,11 +123,39 @@
    "scan": 11,
    "type": "Z",
    "year": 1760,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1760,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1760,
    "months": "III",
    "by": "ochaloup"
   },
   {
    "scan": 14,
+   "type": "Z",
+   "year": 1760,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1760,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
    "type": "Z",
    "year": 1760,
    "months": "IV",
@@ -95,6 +165,13 @@
    "scan": 17,
    "type": "Z",
    "year": 1760,
+   "months": "IV–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1760,
    "months": "V",
    "by": "ochaloup"
   },
@@ -102,21 +179,21 @@
    "scan": 19,
    "type": "Z",
    "year": 1760,
-   "months": "VI–VII",
+   "months": "V–VII",
    "by": "ochaloup"
   },
   {
    "scan": 20,
    "type": "Z",
    "year": 1760,
-   "months": "VIII",
+   "months": "VII–VIII",
    "by": "ochaloup"
   },
   {
    "scan": 21,
    "type": "Z",
    "year": 1760,
-   "months": "IX",
+   "months": "VIII–IX",
    "by": "ochaloup"
   },
   {
@@ -200,7 +277,7 @@
    "scan": 32,
    "type": "Z",
    "year": 1761,
-   "months": "IV",
+   "months": "IV–V",
    "by": "ochaloup"
   },
   {
@@ -1811,6 +1888,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-24"
   }
  ]
 }

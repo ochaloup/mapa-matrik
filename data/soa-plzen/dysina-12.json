@@ -204,7 +204,7 @@
    "scan": 23,
    "type": "Z",
    "year": 1791,
-   "months": "IV–X",
+   "months": "IV–XI",
    "place": "Dýšina",
    "by": "ochaloup"
   },
@@ -916,7 +916,7 @@
    "scan": 64,
    "type": "Z",
    "year": 1802,
-   "months": "II–XII",
+   "months": "I–XII",
    "place": "Bušovice",
    "by": "ochaloup"
   },
@@ -964,7 +964,7 @@
    "scan": 66,
    "type": "Z",
    "year": 1806,
-   "months": "I–IV",
+   "months": "II–IV",
    "place": "Bušovice",
    "by": "ochaloup"
   },
@@ -1364,7 +1364,7 @@
    "scan": 91,
    "type": "Z",
    "year": 1794,
-   "months": "VIII–X",
+   "months": "VIII–XII",
    "place": "Chrást",
    "note": "poslední zápis roku může být i prosinec",
    "by": "ochaloup"
@@ -1734,6 +1734,7 @@
    "type": "Z",
    "year": 1818,
    "place": "Chrást",
+   "months": "VI",
    "by": "ochaloup"
   },
   {
@@ -1764,7 +1765,7 @@
    "scan": 117,
    "type": "Z",
    "year": 1819,
-   "months": "IV–XII",
+   "months": "II–XII",
    "place": "Chrást",
    "by": "ochaloup"
   },
@@ -2043,13 +2044,6 @@
   {
    "scan": 173,
    "type": "Z",
-   "year": 1795,
-   "months": "I",
-   "by": "pe-pan"
-  },
-  {
-   "scan": 173,
-   "type": "Z",
    "year": 1791,
    "months": "IX–XII",
    "place": "Červený Hrádek",
@@ -2082,8 +2076,15 @@
   {
    "scan": 173,
    "type": "Z",
+   "year": 1795,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
    "year": 1796,
-   "months": "V",
+   "months": "III",
    "place": "Červený Hrádek",
    "by": "ochaloup"
   },
@@ -2586,7 +2587,7 @@
    "scan": 197,
    "type": "Z",
    "year": 1794,
-   "months": "I–XI",
+   "months": "I–XII",
    "place": "Kyšice",
    "by": "ochaloup"
   },
@@ -2658,7 +2659,7 @@
    "scan": 200,
    "type": "Z",
    "year": 1801,
-   "months": "I–X",
+   "months": "I–V",
    "place": "Kyšice",
    "by": "ochaloup"
   },
@@ -2706,7 +2707,7 @@
    "scan": 203,
    "type": "Z",
    "year": 1806,
-   "months": "IV–VII",
+   "months": "III–VII",
    "place": "Kyšice",
    "by": "ochaloup"
   },
@@ -3038,11 +3039,11 @@
   },
   {
    "by": "ochaloup",
-   "date": "2026-12-23"
+   "date": "2026-12-21"
   },
   {
    "by": "ochaloup",
-   "date": "2026-12-21"
+   "date": "2026-12-25"
   }
  ],
  "district": "Plzeň-město",
@@ -3133,7 +3134,11 @@
   "Chrást",
   "Ejpovice",
   "Červený Hrádek",
-  "Kyšice"
+  "Kyšice",
+  "Nová Huť",
+  "Smědčice",
+  "Sedlecko",
+  "Horomyslice"
  ],
  "scans": 224,
  "notes": [
@@ -3141,6 +3146,12 @@
   "Na snímku 127 je vlevo pokračování Bušovic a vpravo pokračování Dýšiny, tištěná hlavička Chrást tam neplatí.",
   "Datum je psané latinsky, jména a poznámky česky, v letech 1784–1794 i německy a latinsky.",
   "Snímky 191 a 194 jsou prázdné formuláře. Snímky 129–167 jsem nečetl, podle číslování stran na nich je i začátek oddílu Ejpovice.",
-  "Na snímku 4 je předsádka se štítkem knihy."
- ]
+  "Na snímku 4 je předsádka se štítkem knihy.",
+  "V oddílu Chrást chybí strany 73–74 (září až prosinec 1823), ze snímku 123 se přechází rovnou na leden 1824."
+ ],
+ "place_codes": {
+  "Nová Huť": 34291,
+  "Smědčice": 16357,
+  "Sedlecko": 16349
+ }
 }

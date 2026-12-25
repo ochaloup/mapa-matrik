@@ -26,8 +26,14 @@
   "Betlém",
   "Světy",
   "Svatá Kateřina",
-  "Starý Kamenec",
-  "Jarošov"
+  "Kamenec u Poličky",
+  "Jarošov",
+  "Pomezí",
+  "Korouhev",
+  "Modřec",
+  "Široký Důl",
+  "Mrhov",
+  "Blatiny"
  ],
  "place_codes": {
   "Horní Předměstí": 125377,
@@ -40,7 +46,14 @@
   "Březiny": 14231,
   "Makov": 90000,
   "Jelínek": 320862,
-  "Jarošov": 57541
+  "Jarošov": 57541,
+  "Kamenec u Poličky": 62413,
+  "Pomezí": 125555,
+  "Korouhev": 69558,
+  "Modřec": 97900,
+  "Široký Důl": 162663,
+  "Mrhov": 412970,
+  "Blatiny": 151424
  },
  "records": {
   "N": "1642–1764"
@@ -218,6 +231,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 72,
+   "type": "N",
+   "year": 1675,
+   "months": "IV–X",
+   "by": "ochaloup"
+  },
+  {
    "scan": 78,
    "type": "N",
    "year": 1678,
@@ -248,14 +268,14 @@
   {
    "scan": 115,
    "type": "N",
-   "year": 1689,
+   "year": 1688,
    "months": "XI–XII",
    "by": "ochaloup"
   },
   {
    "scan": 115,
    "type": "N",
-   "year": 1690,
+   "year": 1689,
    "months": "I–II",
    "by": "ochaloup"
   },
@@ -683,7 +703,7 @@
    "scan": 246,
    "type": "N",
    "year": 1716,
-   "months": "VIII–IX",
+   "months": "IX–X",
    "by": "ochaloup"
   },
   {
@@ -1180,7 +1200,7 @@
    "scan": 374,
    "type": "N",
    "year": 1739,
-   "months": "III–V",
+   "months": "II–V",
    "by": "ochaloup"
   },
   {
@@ -1208,7 +1228,7 @@
    "scan": 377,
    "type": "N",
    "year": 1740,
-   "months": "I",
+   "months": "I–II",
    "by": "ochaloup"
   },
   {
@@ -1495,7 +1515,7 @@
    "scan": 456,
    "type": "N",
    "year": 1756,
-   "months": "IV–VI",
+   "months": "III–VI",
    "by": "ochaloup"
   },
   {
@@ -1591,16 +1611,21 @@
   }
  ],
  "notes": [
-  "Zmapováno 183 snímků mezi 8 a 536, souvisle 134–155 a 352–382 (s malými mezerami). Ostatní snímky zatím bez bodů.",
+  "Zmapováno 184 snímků mezi 8 a 536, souvisle 134–155 a 352–382 (s malými mezerami). Ostatní snímky zatím bez bodů.",
   "Obec a den křtu jsou u každého zápisu na okraji, měsíc je nadepsaný nad zápisy.",
   "Snímky 60 a 64: rok 1669 a 1671 je odvozen z pořadí stran, v záhlaví není.",
   "Od roku 1763 (snímek 520) začíná nové stránkování.",
+  "Na snímku 382 je mezi únorovými zápisy roku 1741 dodatečně zapsaný křest z listopadu 1739, na snímku 374 jsou mezi březnovými dva zápisy z února.",
   "Měsíce jsou od prvního do posledního na snímku."
  ],
  "sources": [
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-25"
   }
  ]
 }

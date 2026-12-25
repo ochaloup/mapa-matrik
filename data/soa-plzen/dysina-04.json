@@ -442,7 +442,7 @@
    "scan": 153,
    "type": "N",
    "year": 1786,
-   "months": "I–VII",
+   "months": "I–VI",
    "place": "Červený Hrádek",
    "by": "ochaloup"
   },
@@ -490,7 +490,7 @@
    "scan": 156,
    "type": "N",
    "year": 1789,
-   "months": "I–XII",
+   "months": "I–XI",
    "place": "Červený Hrádek",
    "by": "ochaloup"
   },
@@ -578,7 +578,15 @@
    "scan": 161,
    "type": "N",
    "year": 1796,
-   "months": "II–XII",
+   "months": "II–XI",
+   "place": "Červený Hrádek",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1797,
+   "months": "I",
    "place": "Červený Hrádek",
    "by": "ochaloup"
   },
@@ -633,13 +641,6 @@
   {
    "scan": 165,
    "type": "N",
-   "year": 1802,
-   "months": "II",
-   "by": "pe-pan"
-  },
-  {
-   "scan": 165,
-   "type": "N",
    "year": 1800,
    "months": "VIII–XII",
    "place": "Červený Hrádek",
@@ -652,6 +653,13 @@
    "months": "II–XI",
    "place": "Červený Hrádek",
    "by": "ochaloup"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1802,
+   "months": "II",
+   "by": "pe-pan"
   },
   {
    "scan": 166,
@@ -757,11 +765,11 @@
   },
   {
    "by": "ochaloup",
-   "date": "2026-12-23"
+   "date": "2026-12-21"
   },
   {
    "by": "ochaloup",
-   "date": "2026-12-21"
+   "date": "2026-12-25"
   }
  ],
  "notes": [
@@ -826,7 +834,15 @@
   "Bušovice",
   "Chrást",
   "Ejpovice",
-  "Červený Hrádek"
+  "Červený Hrádek",
+  "Smědčice",
+  "Sedlecko",
+  "Kyšice"
  ],
- "scans": 222
+ "scans": 222,
+ "place_codes": {
+  "Smědčice": 16357,
+  "Sedlecko": 16349,
+  "Kyšice": 78727
+ }
 }

@@ -7,7 +7,7 @@
  "signature": "Vejprnice 03, Matrika narozených",
  "parish": "Vejprnice",
  "records": {
-  "N": "1698–1731"
+  "N": "1698–1733"
  },
  "points": [
   {
@@ -356,7 +356,7 @@
    "scan": 44,
    "type": "N",
    "year": 1709,
-   "months": "IX–XII",
+   "months": "X–XII",
    "by": "ochaloup"
   },
   {
@@ -622,7 +622,7 @@
    "scan": 76,
    "type": "N",
    "year": 1718,
-   "months": "V–VIII",
+   "months": "VI–VIII",
    "by": "ochaloup"
   },
   {
@@ -783,7 +783,7 @@
    "scan": 96,
    "type": "N",
    "year": 1723,
-   "months": "XI–XII",
+   "months": "XI",
    "by": "ochaloup"
   },
   {
@@ -846,7 +846,7 @@
    "scan": 104,
    "type": "N",
    "year": 1725,
-   "months": "IV–VIII",
+   "months": "IV–VII",
    "by": "ochaloup"
   },
   {
@@ -1156,10 +1156,14 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-25"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
+  "Roky v records podle popisu knihy na portálu (13. 7. 1698 – 18. 4. 1733). Body od sn. 146 a oddíl nemanželských dětí 1710–1734 zatím chybí.",
   "Rok je v hlavičce stránky. Obec, jméno dítěte a do roku 1724 většinou i den jsou v levém sloupci."
  ],
  "district": "Plzeň-sever",

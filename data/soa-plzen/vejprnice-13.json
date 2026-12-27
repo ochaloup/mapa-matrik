@@ -24,7 +24,7 @@
   "Vochov": 184420
  },
  "records": {
-  "Z": "1735–1779"
+  "Z": "1734–1779"
  },
  "scans": 171,
  "language": "latina",
@@ -33,15 +33,27 @@
   {
    "scans": "3–163",
    "type": "Z",
-   "years": "1735–1779"
+   "years": "1734–1779"
   },
   {
    "scans": "164–168",
    "type": "Z",
    "years": "1741–1772"
+  },
+  {
+   "scans": "169",
+   "type": "Z",
+   "years": "1749–1751"
   }
  ],
  "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1734,
+   "months": "XII",
+   "by": "ochaloup"
+  },
   {
    "scan": 3,
    "type": "Z",
@@ -432,6 +444,76 @@
    "type": "Z",
    "year": 1747,
    "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1747,
+   "months": "IV–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1747,
+   "months": "VII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1748,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1748,
+   "months": "VI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1748,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1749,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1749,
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1749,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1750,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1750,
+   "months": "VI–XI",
    "by": "ochaloup"
   },
   {
@@ -1411,7 +1493,7 @@
    "scan": 165,
    "type": "Z",
    "year": 1756,
-   "months": "III–VII",
+   "months": "III–VI",
    "by": "ochaloup"
   },
   {
@@ -1523,19 +1605,34 @@
    "scan": 168,
    "type": "Z",
    "year": 1771,
-   "months": "X",
+   "months": "X–XI",
    "by": "ochaloup"
   },
   {
    "scan": 168,
    "type": "Z",
    "year": 1772,
-   "months": "I–IV",
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1749,
+   "months": "VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1751,
+   "months": "II",
    "by": "ochaloup"
   }
  ],
  "notes": [
   "Na snímcích 164–168 je zvláštní oddíl nemanželských dětí z let 1741–1772.",
+  "Na snímku 169 je oddíl zemřelých nalezenců (1749 a 1751).",
   "Od července 1741 do jara 1760 jsou zápisy česky, jinak latinsky.",
   "Do konce roku 1770 je obec v levém sloupci. Od roku 1771 jsou zápisy v tabulce s číslem domu.",
   "Na snímku 170 je konec knihy s pečetí, zápisy tam nejsou."
@@ -1544,6 +1641,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-27"
   }
  ]
 }

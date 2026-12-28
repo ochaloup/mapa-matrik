@@ -1070,6 +1070,363 @@
    "by": "ochaloup"
   },
   {
+   "scan": 75,
+   "type": "Z",
+   "year": 1754,
+   "months": "VII–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1754,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1755,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1755,
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1755,
+   "months": "VII–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1755,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1756,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1756,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1756,
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1756,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1756,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1757,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1757,
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1757,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1757,
+   "months": "VI–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1757,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1757,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1757,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1758,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1758,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1758,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1758,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1758,
+   "months": "VI–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1758,
+   "months": "X–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1758,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1759,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1759,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1759,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1759,
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1759,
+   "months": "VI–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1759,
+   "months": "IX–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1759,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1760,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1760,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1760,
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1760,
+   "months": "IX–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1760,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1761,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1761,
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1761,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1761,
+   "months": "XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1762,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1762,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1762,
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1762,
+   "months": "VIII–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1763,
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1763,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1763,
+   "months": "III–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1763,
+   "months": "VIII–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1763,
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1764,
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
    "scan": 116,
    "type": "Z",
    "year": 1764,
@@ -1622,7 +1979,7 @@
    "scan": 164,
    "type": "N",
    "year": 1764,
-   "months": "X–XII",
+   "months": "XI–XII",
    "by": "ochaloup"
   },
   {
@@ -1734,7 +2091,7 @@
    "scan": 170,
    "type": "N",
    "year": 1764,
-   "months": "X–XI",
+   "months": "XI",
    "by": "ochaloup"
   }
  ],
@@ -1754,6 +2111,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-28"
   }
  ],
  "district": "Rokycany",
@@ -1806,7 +2167,6 @@
  "notes": [
   "Křty jsou ve dvou částech: do července 1760 před zemřelými, od 22. července 1760 za nimi.",
   "Na snímcích 167–170 je zvláštní oddíl křtů a pohřbů nemanželských dětí od října 1759, v hlavní řadě tyto děti nejsou.",
-  "Do listopadu 1759 jsou zápisy česky, potom latinsky. Rok je v hlavičce strany, ves a den na okraji.",
-  "Zemřelé na snímcích 75–115 jsem nečetl."
+  "Do listopadu 1759 jsou zápisy česky, potom latinsky. Rok je v hlavičce strany, ves a den na okraji."
  ]
 }

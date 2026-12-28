@@ -189,6 +189,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 13,
+   "type": "O",
+   "year": 1744,
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
    "scan": 14,
    "type": "O",
    "year": 1744,
@@ -392,6 +399,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 34,
+   "type": "O",
+   "year": 1752,
+   "months": "IX–X",
+   "by": "ochaloup"
+  },
+  {
    "scan": 35,
    "type": "O",
    "year": 1752,
@@ -404,6 +418,13 @@
    "year": 1752,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1752,
+   "months": "XI",
+   "by": "ochaloup"
   },
   {
    "scan": 37,
@@ -1043,6 +1064,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 108,
+   "type": "O",
+   "year": 1778,
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
    "scan": 109,
    "type": "O",
    "year": 1778,
@@ -1055,6 +1083,13 @@
    "year": 1779,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1779,
+   "months": "I–V",
+   "by": "ochaloup"
   },
   {
    "scan": 110,
@@ -1455,6 +1490,10 @@
   {
    "by": "proseo",
    "date": "2026-12-26"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-28"
   }
  ],
  "district": "Rokycany",

@@ -11,6 +11,90 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "Z",
+   "year": 1851,
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1851,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1851,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1851,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1851,
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1851,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1851,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1851,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1851,
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1851,
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1851,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1851,
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
    "scan": 15,
    "type": "Z",
    "year": 1851,
@@ -21,7 +105,7 @@
    "scan": 16,
    "type": "Z",
    "year": 1851,
-   "months": "V",
+   "months": "V–VI",
    "by": "ochaloup"
   },
   {
@@ -164,6 +248,21 @@
    "months": "XII",
    "note": "dole dodatky z února 1853 a září 1856",
    "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1853,
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1856,
+   "months": "IX",
+   "by": "ochaloup",
+   "note": "jediný, dodatečně zapsaný zápis"
   },
   {
    "scan": 37,
@@ -2927,8 +3026,15 @@
    "scan": 424,
    "type": "Z",
    "year": 1873,
-   "months": "XII",
+   "months": "XI–XII",
    "note": "dole dodatek z listopadu",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 425,
+   "type": "Z",
+   "year": 1873,
+   "months": "XI",
    "by": "ochaloup"
   },
   {
@@ -3635,7 +3741,7 @@
    "scan": 522,
    "type": "Z",
    "year": 1880,
-   "months": "VII–VIII",
+   "months": "VII–IX",
    "by": "ochaloup"
   },
   {
@@ -4114,12 +4220,15 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-30"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší.",
-  "Všechny vsi farnosti dohromady, ves a číslo domu jsou na pravé straně. Měsíce jsou podle data úmrtí.",
-  "Snímky 1–14 neprohlédnuty, na snímku 15 začíná duben 1851.",
+  "Všechny vsi farnosti dohromady, ves a číslo domu jsou na pravé straně. Měsíce jsou podle data úmrtí (chybí-li, podle pohřbu).",
+  "Mezi snímky 586 a 587 chybí list: na snímku 586 nepatří levá a pravá strana k sobě.",
   "Na snímku 587 je úřední ověření počtu stran, snímek 588 je zadní deska."
  ],
  "district": "Rokycany",
@@ -4133,7 +4242,8 @@
   "Pavlovsko",
   "Příkosice",
   "Veselá",
-  "Myť"
+  "Myť",
+  "Kamínky"
  ],
  "scans": 588
 }

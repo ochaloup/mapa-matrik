@@ -525,7 +525,7 @@
    "scan": 88,
    "type": "Z",
    "year": 1829,
-   "months": "V–IX",
+   "months": "III–IX",
    "place": "Kocanda",
    "by": "ochaloup"
   },
@@ -843,6 +843,15 @@
    "by": "ochaloup"
   },
   {
+   "scan": 197,
+   "type": "Z",
+   "year": 1852,
+   "months": "III–VI",
+   "place": "Borek",
+   "note": "dva zápisy z Borku na stranách Rakové, jeden škrtnutý a přepsaný na sn. 198",
+   "by": "ochaloup"
+  },
+  {
    "scan": 198,
    "type": "Z",
    "year": 1852,
@@ -1076,6 +1085,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2026-12-30"
   }
  ],
  "notes": [

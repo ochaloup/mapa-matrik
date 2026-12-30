@@ -425,6 +425,7 @@
    "scan": 38,
    "type": "O",
    "year": 1725,
+   "months": "I–VII",
    "by": "ochaloup"
   },
   {
@@ -438,6 +439,7 @@
    "scan": 40,
    "type": "O",
    "year": 1726,
+   "months": "III–X",
    "by": "ochaloup"
   },
   {
@@ -451,7 +453,7 @@
    "scan": 42,
    "type": "O",
    "year": 1726,
-   "months": "XI",
+   "months": "VII–XI",
    "by": "ochaloup"
   },
   {
@@ -486,6 +488,7 @@
    "scan": 45,
    "type": "O",
    "year": 1728,
+   "months": "V–VII",
    "by": "ochaloup"
   },
   {
@@ -654,8 +657,8 @@
    "type": "Z",
    "year": 1698,
    "note": "vpravo, začátek oddílu",
-   "by": "ochaloup",
-   "months": "VII–XII"
+   "months": "VII–XII",
+   "by": "ochaloup"
   },
   {
    "scan": 64,
@@ -766,8 +769,8 @@
    "scan": 72,
    "type": "Z",
    "year": 1706,
-   "by": "ochaloup",
-   "months": "III–XII"
+   "months": "III–XII",
+   "by": "ochaloup"
   },
   {
    "scan": 72,
@@ -1436,8 +1439,7 @@
   }
  ],
  "notes": [
-  "Zemřelí: měsíce do roku 1728 jsou většinou podle data pohřbu.",
-  "Zápisy na snímcích 35–47 (svatby 1723–1729) zatím přečtené nejsou, jen body."
+  "Zemřelí: měsíce do roku 1728 jsou většinou podle data pohřbu."
  ],
  "sources": [
   {

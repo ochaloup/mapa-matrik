@@ -145,6 +145,13 @@
    "scan": 16,
    "type": "N",
    "year": 1718,
+   "months": "X–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1718,
    "months": "XI",
    "by": "pe-pan"
   },
@@ -760,7 +767,7 @@
    "scan": 90,
    "type": "N",
    "year": 1725,
-   "months": "VII",
+   "months": "VI–VII",
    "by": "ochaloup"
   },
   {

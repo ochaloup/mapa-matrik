@@ -66,7 +66,7 @@
    "scan": 8,
    "type": "iZ",
    "year": 1922,
-   "year_to": 1930,
+   "year_to": 1931,
    "letters": "B",
    "note": "vlevo",
    "by": "ochaloup"
@@ -131,7 +131,7 @@
    "scan": 16,
    "type": "iZ",
    "year": 1802,
-   "year_to": 1812,
+   "year_to": 1813,
    "letters": "B",
    "by": "ochaloup"
   },
@@ -179,7 +179,7 @@
    "scan": 22,
    "type": "iZ",
    "year": 1858,
-   "year_to": 1864,
+   "year_to": 1865,
    "letters": "B",
    "by": "ochaloup"
   },
@@ -187,7 +187,7 @@
    "scan": 23,
    "type": "iZ",
    "year": 1865,
-   "year_to": 1869,
+   "year_to": 1870,
    "letters": "B",
    "by": "ochaloup"
   },
@@ -203,7 +203,7 @@
    "scan": 25,
    "type": "iZ",
    "year": 1878,
-   "year_to": 1886,
+   "year_to": 1887,
    "letters": "B",
    "by": "ochaloup"
   },
@@ -211,7 +211,7 @@
    "scan": 26,
    "type": "iZ",
    "year": 1887,
-   "year_to": 1894,
+   "year_to": 1895,
    "letters": "B",
    "by": "ochaloup"
   },
@@ -363,8 +363,16 @@
   {
    "scan": 85,
    "type": "iZ",
-   "year": 1716,
+   "year": 1715,
    "year_to": 1729,
+   "letters": "H",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "iZ",
+   "year": 1729,
+   "year_to": 1742,
    "letters": "H",
    "by": "ochaloup"
   },
@@ -388,7 +396,7 @@
    "scan": 89,
    "type": "iZ",
    "year": 1765,
-   "year_to": 1773,
+   "year_to": 1774,
    "letters": "H",
    "by": "ochaloup"
   },
@@ -412,7 +420,7 @@
    "scan": 92,
    "type": "iZ",
    "year": 1801,
-   "year_to": 1810,
+   "year_to": 1811,
    "letters": "H",
    "by": "ochaloup"
   },
@@ -428,7 +436,7 @@
    "scan": 94,
    "type": "iZ",
    "year": 1817,
-   "year_to": 1829,
+   "year_to": 1828,
    "letters": "H",
    "by": "ochaloup"
   },
@@ -633,7 +641,7 @@
    "scan": 121,
    "type": "iZ",
    "year": 1806,
-   "year_to": 1812,
+   "year_to": 1813,
    "letters": "K",
    "by": "ochaloup"
   },
@@ -689,7 +697,7 @@
    "scan": 128,
    "type": "iZ",
    "year": 1843,
-   "year_to": 1846,
+   "year_to": 1847,
    "letters": "K",
    "by": "ochaloup"
   },
@@ -770,7 +778,7 @@
    "scan": 137,
    "type": "iZ",
    "year": 1877,
-   "year_to": 1879,
+   "year_to": 1880,
    "letters": "K",
    "note": "vlevo, K pokračuje na snímku 166 vpravo",
    "by": "ochaloup"
@@ -805,7 +813,7 @@
    "scan": 156,
    "type": "iZ",
    "year": 1891,
-   "year_to": 1908,
+   "year_to": 1909,
    "letters": "M",
    "by": "ochaloup"
   },
@@ -813,7 +821,7 @@
    "scan": 157,
    "type": "iZ",
    "year": 1708,
-   "year_to": 1739,
+   "year_to": 1742,
    "letters": "N",
    "note": "vpravo",
    "by": "ochaloup"
@@ -831,7 +839,7 @@
    "scan": 158,
    "type": "iZ",
    "year": 1742,
-   "year_to": 1773,
+   "year_to": 1775,
    "letters": "N",
    "by": "ochaloup"
   },
@@ -847,7 +855,7 @@
    "scan": 159,
    "type": "iZ",
    "year": 1775,
-   "year_to": 1808,
+   "year_to": 1809,
    "letters": "N",
    "by": "ochaloup"
   },
@@ -1004,7 +1012,7 @@
    "scan": 183,
    "type": "iZ",
    "year": 1820,
-   "year_to": 1830,
+   "year_to": 1831,
    "letters": "P",
    "by": "ochaloup"
   },
@@ -1012,7 +1020,7 @@
    "scan": 184,
    "type": "iZ",
    "year": 1831,
-   "year_to": 1839,
+   "year_to": 1840,
    "letters": "P",
    "by": "ochaloup"
   },
@@ -1066,6 +1074,22 @@
    "year_to": 1928,
    "letters": "R",
    "note": "vlevo",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 202,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1904,
+   "letters": "P",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 203,
+   "type": "iZ",
+   "year": 1904,
+   "year_to": 1913,
+   "letters": "P",
    "by": "ochaloup"
   },
   {
@@ -1138,7 +1162,7 @@
    "scan": 211,
    "type": "iZ",
    "year": 1752,
-   "year_to": 1756,
+   "year_to": 1757,
    "letters": "S",
    "by": "ochaloup"
   },
@@ -1170,7 +1194,7 @@
    "scan": 215,
    "type": "iZ",
    "year": 1771,
-   "year_to": 1775,
+   "year_to": 1776,
    "letters": "S",
    "by": "ochaloup"
   },
@@ -1341,7 +1365,7 @@
   "Rejstřík zemřelých celé farnosti: matrika, list, jméno, místo, den a rok. Pod písmenem jdou zápisy podle času, ne podle abecedy.",
   "Číslo levé strany = 2 × (snímek − 3), například snímek 97 = strany 188–189.",
   "Když písmenu došlo místo, pokračuje jinde v knize. Písař to dole označil „pag.“ a číslem strany.",
-  "Na mapě jsou jen snímky, které jsem viděl. Mezi nimi chybí hlavně 29–69, 146–154, 196–203 a 222–296."
+  "Na mapě jsou jen snímky, které jsem viděl. Mezi nimi chybí hlavně 29–69, 146–154, 196–201 a 222–296."
  ],
  "sources": [
   {

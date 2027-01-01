@@ -543,6 +543,13 @@
    "year": 1784,
    "months": "II–IV",
    "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1784,
+   "months": "IV",
+   "by": "ochaloup"
   }
  ],
  "notes": [
@@ -555,6 +562,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2027-01-01"
   }
  ]
 }

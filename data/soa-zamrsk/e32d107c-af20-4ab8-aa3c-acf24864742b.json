@@ -56,6 +56,15 @@
    "type": "Z",
    "year": 1851,
    "place": "Veselí",
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1851,
+   "place": "Veselí",
+   "months": "VI–X",
    "by": "ochaloup"
   },
   {
@@ -63,6 +72,7 @@
    "type": "Z",
    "year": 1852,
    "place": "Veselí",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -70,6 +80,15 @@
    "type": "Z",
    "year": 1853,
    "place": "Veselí",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1853,
+   "place": "Veselí",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -77,6 +96,15 @@
    "type": "Z",
    "year": 1854,
    "place": "Veselí",
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1854,
+   "place": "Veselí",
+   "months": "VI–X",
    "by": "ochaloup"
   },
   {
@@ -84,6 +112,7 @@
    "type": "Z",
    "year": 1855,
    "place": "Veselí",
+   "months": "I–X",
    "by": "ochaloup"
   },
   {
@@ -91,6 +120,7 @@
    "type": "Z",
    "year": 1856,
    "place": "Veselí",
+   "months": "III–XI",
    "by": "ochaloup"
   },
   {
@@ -98,6 +128,7 @@
    "type": "Z",
    "year": 1857,
    "place": "Veselí",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -105,6 +136,15 @@
    "type": "Z",
    "year": 1858,
    "place": "Veselí",
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1858,
+   "place": "Veselí",
+   "months": "V–XII",
    "by": "ochaloup"
   },
   {
@@ -112,6 +152,7 @@
    "type": "Z",
    "year": 1859,
    "place": "Veselí",
+   "months": "II–XI",
    "by": "ochaloup"
   },
   {
@@ -119,6 +160,7 @@
    "type": "Z",
    "year": 1860,
    "place": "Veselí",
+   "months": "I",
    "by": "ochaloup"
   },
   {
@@ -127,6 +169,7 @@
    "year": 1860,
    "place": "Veselí",
    "note": "pokračování",
+   "months": "II–XII",
    "by": "ochaloup"
   },
   {
@@ -134,6 +177,7 @@
    "type": "Z",
    "year": 1861,
    "place": "Veselí",
+   "months": "II–VII",
    "by": "ochaloup"
   },
   {
@@ -141,6 +185,15 @@
    "type": "Z",
    "year": 1862,
    "place": "Veselí",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1862,
+   "place": "Veselí",
+   "months": "II–XI",
    "by": "ochaloup"
   },
   {
@@ -148,6 +201,15 @@
    "type": "Z",
    "year": 1863,
    "place": "Veselí",
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1863,
+   "place": "Veselí",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -155,6 +217,7 @@
    "type": "Z",
    "year": 1864,
    "place": "Veselí",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -162,6 +225,15 @@
    "type": "Z",
    "year": 1865,
    "place": "Veselí",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1865,
+   "place": "Veselí",
+   "months": "III–IX",
    "by": "ochaloup"
   },
   {
@@ -169,6 +241,15 @@
    "type": "Z",
    "year": 1866,
    "place": "Veselí",
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1866,
+   "place": "Veselí",
+   "months": "IX–XII",
    "by": "ochaloup"
   },
   {
@@ -176,6 +257,15 @@
    "type": "Z",
    "year": 1867,
    "place": "Veselí",
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1867,
+   "place": "Veselí",
+   "months": "VII–XI",
    "by": "ochaloup"
   },
   {
@@ -183,6 +273,7 @@
    "type": "Z",
    "year": 1868,
    "place": "Veselí",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -190,6 +281,15 @@
    "type": "Z",
    "year": 1869,
    "place": "Veselí",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1869,
+   "place": "Veselí",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -197,6 +297,15 @@
    "type": "Z",
    "year": 1870,
    "place": "Veselí",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1870,
+   "place": "Veselí",
+   "months": "IV–VII",
    "by": "ochaloup"
   },
   {
@@ -204,6 +313,7 @@
    "type": "Z",
    "year": 1871,
    "place": "Veselí",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -211,6 +321,15 @@
    "type": "Z",
    "year": 1872,
    "place": "Veselí",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1872,
+   "place": "Veselí",
+   "months": "II–XII",
    "by": "ochaloup"
   },
   {
@@ -218,6 +337,7 @@
    "type": "Z",
    "year": 1873,
    "place": "Veselí",
+   "months": "III–VII",
    "by": "ochaloup"
   },
   {
@@ -225,6 +345,7 @@
    "type": "Z",
    "year": 1874,
    "place": "Veselí",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -232,6 +353,15 @@
    "type": "Z",
    "year": 1875,
    "place": "Veselí",
+   "months": "III–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1875,
+   "place": "Veselí",
+   "months": "XI",
    "by": "ochaloup"
   },
   {
@@ -239,6 +369,7 @@
    "type": "Z",
    "year": 1876,
    "place": "Veselí",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -246,6 +377,15 @@
    "type": "Z",
    "year": 1877,
    "place": "Veselí",
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1877,
+   "place": "Veselí",
+   "months": "II–IX",
    "by": "ochaloup"
   },
   {
@@ -253,6 +393,15 @@
    "type": "Z",
    "year": 1878,
    "place": "Veselí",
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1878,
+   "place": "Veselí",
+   "months": "X–XII",
    "by": "ochaloup"
   },
   {
@@ -260,6 +409,15 @@
    "type": "Z",
    "year": 1879,
    "place": "Veselí",
+   "months": "III–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1879,
+   "place": "Veselí",
+   "months": "XI–XII",
    "by": "ochaloup"
   },
   {
@@ -267,6 +425,15 @@
    "type": "Z",
    "year": 1880,
    "place": "Veselí",
+   "months": "II–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1880,
+   "place": "Veselí",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -274,6 +441,7 @@
    "type": "Z",
    "year": 1881,
    "place": "Veselí",
+   "months": "II–XII",
    "by": "ochaloup"
   },
   {
@@ -281,6 +449,15 @@
    "type": "Z",
    "year": 1882,
    "place": "Veselí",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1882,
+   "place": "Veselí",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -288,6 +465,15 @@
    "type": "Z",
    "year": 1883,
    "place": "Veselí",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1883,
+   "place": "Veselí",
+   "months": "IV–XI",
    "by": "ochaloup"
   },
   {
@@ -295,6 +481,15 @@
    "type": "Z",
    "year": 1884,
    "place": "Veselí",
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1884,
+   "place": "Veselí",
+   "months": "X–XII",
    "by": "ochaloup"
   },
   {
@@ -302,6 +497,7 @@
    "type": "Z",
    "year": 1885,
    "place": "Veselí",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -309,6 +505,23 @@
    "type": "Z",
    "year": 1886,
    "place": "Veselí",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1886,
+   "place": "Veselí",
+   "months": "II–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1886,
+   "place": "Veselí",
+   "months": "XI",
    "by": "ochaloup"
   },
   {
@@ -316,6 +529,7 @@
    "type": "Z",
    "year": 1887,
    "place": "Veselí",
+   "months": "II–X",
    "by": "ochaloup"
   },
   {
@@ -323,6 +537,15 @@
    "type": "Z",
    "year": 1888,
    "place": "Veselí",
+   "months": "III–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1888,
+   "place": "Veselí",
+   "months": "VIII–X",
    "by": "ochaloup"
   },
   {
@@ -330,6 +553,7 @@
    "type": "Z",
    "year": 1889,
    "place": "Veselí",
+   "months": "II–XII",
    "by": "ochaloup"
   },
   {
@@ -337,6 +561,15 @@
    "type": "Z",
    "year": 1890,
    "place": "Veselí",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1890,
+   "place": "Veselí",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -344,6 +577,15 @@
    "type": "Z",
    "year": 1891,
    "place": "Veselí",
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1891,
+   "place": "Veselí",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -351,6 +593,15 @@
    "type": "Z",
    "year": 1892,
    "place": "Veselí",
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1892,
+   "place": "Veselí",
+   "months": "VII–XII",
    "by": "ochaloup"
   },
   {
@@ -358,6 +609,7 @@
    "type": "Z",
    "year": 1893,
    "place": "Veselí",
+   "months": "III–X",
    "by": "ochaloup"
   },
   {
@@ -365,6 +617,15 @@
    "type": "Z",
    "year": 1894,
    "place": "Veselí",
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1894,
+   "place": "Veselí",
+   "months": "IX–XI",
    "by": "ochaloup"
   },
   {
@@ -372,6 +633,7 @@
    "type": "Z",
    "year": 1895,
    "place": "Veselí",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -379,6 +641,15 @@
    "type": "Z",
    "year": 1896,
    "place": "Veselí",
+   "months": "IV–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1896,
+   "place": "Veselí",
+   "months": "IX–XI",
    "by": "ochaloup"
   },
   {
@@ -386,6 +657,15 @@
    "type": "Z",
    "year": 1897,
    "place": "Veselí",
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1897,
+   "place": "Veselí",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -393,6 +673,7 @@
    "type": "Z",
    "year": 1898,
    "place": "Veselí",
+   "months": "III–XI",
    "by": "ochaloup"
   },
   {
@@ -400,6 +681,7 @@
    "type": "Z",
    "year": 1899,
    "place": "Veselí",
+   "months": "I–VI",
    "by": "ochaloup"
   },
   {
@@ -407,6 +689,7 @@
    "type": "Z",
    "year": 1900,
    "place": "Veselí",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -414,6 +697,15 @@
    "type": "Z",
    "year": 1851,
    "place": "Chrtníky",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1851,
+   "place": "Chrtníky",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -421,6 +713,15 @@
    "type": "Z",
    "year": 1852,
    "place": "Chrtníky",
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1852,
+   "place": "Chrtníky",
+   "months": "VI–X",
    "by": "ochaloup"
   },
   {
@@ -428,6 +729,7 @@
    "type": "Z",
    "year": 1853,
    "place": "Chrtníky",
+   "months": "II–XI",
    "by": "ochaloup"
   },
   {
@@ -435,6 +737,15 @@
    "type": "Z",
    "year": 1854,
    "place": "Chrtníky",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1854,
+   "place": "Chrtníky",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -442,6 +753,15 @@
    "type": "Z",
    "year": 1855,
    "place": "Chrtníky",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1855,
+   "place": "Chrtníky",
+   "months": "IV–XI",
    "by": "ochaloup"
   },
   {
@@ -449,6 +769,15 @@
    "type": "Z",
    "year": 1856,
    "place": "Chrtníky",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1856,
+   "place": "Chrtníky",
+   "months": "V–XII",
    "by": "ochaloup"
   },
   {
@@ -456,6 +785,7 @@
    "type": "Z",
    "year": 1857,
    "place": "Chrtníky",
+   "months": "VI–XII",
    "by": "ochaloup"
   },
   {
@@ -463,6 +793,15 @@
    "type": "Z",
    "year": 1858,
    "place": "Chrtníky",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1858,
+   "place": "Chrtníky",
+   "months": "III–XI",
    "by": "ochaloup"
   },
   {
@@ -470,6 +809,7 @@
    "type": "Z",
    "year": 1859,
    "place": "Chrtníky",
+   "months": "I–V",
    "by": "ochaloup"
   },
   {
@@ -477,6 +817,15 @@
    "type": "Z",
    "year": 1860,
    "place": "Chrtníky",
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1860,
+   "place": "Chrtníky",
+   "months": "IV–VIII",
    "by": "ochaloup"
   },
   {
@@ -484,6 +833,15 @@
    "type": "Z",
    "year": 1861,
    "place": "Chrtníky",
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1861,
+   "place": "Chrtníky",
+   "months": "XI",
    "by": "ochaloup"
   },
   {
@@ -491,6 +849,7 @@
    "type": "Z",
    "year": 1862,
    "place": "Chrtníky",
+   "months": "III–X",
    "by": "ochaloup"
   },
   {
@@ -498,6 +857,7 @@
    "type": "Z",
    "year": 1863,
    "place": "Chrtníky",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -505,6 +865,15 @@
    "type": "Z",
    "year": 1864,
    "place": "Chrtníky",
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1864,
+   "place": "Chrtníky",
+   "months": "IV–VIII",
    "by": "ochaloup"
   },
   {
@@ -512,6 +881,7 @@
    "type": "Z",
    "year": 1865,
    "place": "Chrtníky",
+   "months": "V–XII",
    "by": "ochaloup"
   },
   {
@@ -519,6 +889,15 @@
    "type": "Z",
    "year": 1866,
    "place": "Chrtníky",
+   "months": "II–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1866,
+   "place": "Chrtníky",
+   "months": "IX–XI",
    "by": "ochaloup"
   },
   {
@@ -526,6 +905,7 @@
    "type": "Z",
    "year": 1867,
    "place": "Chrtníky",
+   "months": "I–X",
    "by": "ochaloup"
   },
   {
@@ -533,6 +913,15 @@
    "type": "Z",
    "year": 1868,
    "place": "Chrtníky",
+   "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1868,
+   "place": "Chrtníky",
+   "months": "V–XII",
    "by": "ochaloup"
   },
   {
@@ -540,6 +929,7 @@
    "type": "Z",
    "year": 1869,
    "place": "Chrtníky",
+   "months": "II–X",
    "by": "ochaloup"
   },
   {
@@ -547,6 +937,15 @@
    "type": "Z",
    "year": 1870,
    "place": "Chrtníky",
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1870,
+   "place": "Chrtníky",
+   "months": "IV–V",
    "by": "ochaloup"
   },
   {
@@ -554,6 +953,7 @@
    "type": "Z",
    "year": 1871,
    "place": "Chrtníky",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -561,6 +961,7 @@
    "type": "Z",
    "year": 1872,
    "place": "Chrtníky",
+   "months": "II–IX",
    "by": "ochaloup"
   },
   {
@@ -568,6 +969,15 @@
    "type": "Z",
    "year": 1873,
    "place": "Chrtníky",
+   "months": "II–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1873,
+   "place": "Chrtníky",
+   "months": "III–XI",
    "by": "ochaloup"
   },
   {
@@ -575,6 +985,7 @@
    "type": "Z",
    "year": 1874,
    "place": "Chrtníky",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -582,6 +993,15 @@
    "type": "Z",
    "year": 1875,
    "place": "Chrtníky",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1875,
+   "place": "Chrtníky",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -589,6 +1009,7 @@
    "type": "Z",
    "year": 1876,
    "place": "Chrtníky",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -596,6 +1017,15 @@
    "type": "Z",
    "year": 1877,
    "place": "Chrtníky",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1877,
+   "place": "Chrtníky",
+   "months": "II–XI",
    "by": "ochaloup"
   },
   {
@@ -603,6 +1033,15 @@
    "type": "Z",
    "year": 1878,
    "place": "Chrtníky",
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1878,
+   "place": "Chrtníky",
+   "months": "VI–XII",
    "by": "ochaloup"
   },
   {
@@ -610,6 +1049,7 @@
    "type": "Z",
    "year": 1879,
    "place": "Chrtníky",
+   "months": "III–XII",
    "by": "ochaloup"
   },
   {
@@ -617,6 +1057,15 @@
    "type": "Z",
    "year": 1880,
    "place": "Chrtníky",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1880,
+   "place": "Chrtníky",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -624,6 +1073,7 @@
    "type": "Z",
    "year": 1881,
    "place": "Chrtníky",
+   "months": "I",
    "by": "ochaloup"
   },
   {
@@ -631,6 +1081,15 @@
    "type": "Z",
    "year": 1882,
    "place": "Chrtníky",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1882,
+   "place": "Chrtníky",
+   "months": "V–XI",
    "by": "ochaloup"
   },
   {
@@ -638,6 +1097,7 @@
    "type": "Z",
    "year": 1883,
    "place": "Chrtníky",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -645,6 +1105,7 @@
    "type": "Z",
    "year": 1884,
    "place": "Chrtníky",
+   "months": "IV–X",
    "by": "ochaloup"
   },
   {
@@ -652,6 +1113,15 @@
    "type": "Z",
    "year": 1885,
    "place": "Chrtníky",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1885,
+   "place": "Chrtníky",
+   "months": "IV–IX",
    "by": "ochaloup"
   },
   {
@@ -659,6 +1129,7 @@
    "type": "Z",
    "year": 1886,
    "place": "Chrtníky",
+   "months": "II–XI",
    "by": "ochaloup"
   },
   {
@@ -666,6 +1137,7 @@
    "type": "Z",
    "year": 1887,
    "place": "Chrtníky",
+   "months": "III–XII",
    "by": "ochaloup"
   },
   {
@@ -673,6 +1145,7 @@
    "type": "Z",
    "year": 1888,
    "place": "Chrtníky",
+   "months": "II–XII",
    "by": "ochaloup"
   },
   {
@@ -680,6 +1153,15 @@
    "type": "Z",
    "year": 1889,
    "place": "Chrtníky",
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1889,
+   "place": "Chrtníky",
+   "months": "VI",
    "by": "ochaloup"
   },
   {
@@ -687,6 +1169,7 @@
    "type": "Z",
    "year": 1890,
    "place": "Chrtníky",
+   "months": "IV–VI",
    "by": "ochaloup"
   },
   {
@@ -694,6 +1177,15 @@
    "type": "Z",
    "year": 1891,
    "place": "Chrtníky",
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1891,
+   "place": "Chrtníky",
+   "months": "V–XI",
    "by": "ochaloup"
   },
   {
@@ -701,6 +1193,7 @@
    "type": "Z",
    "year": 1892,
    "place": "Chrtníky",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -708,6 +1201,15 @@
    "type": "Z",
    "year": 1893,
    "place": "Chrtníky",
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1893,
+   "place": "Chrtníky",
+   "months": "X–XII",
    "by": "ochaloup"
   },
   {
@@ -715,6 +1217,7 @@
    "type": "Z",
    "year": 1894,
    "place": "Chrtníky",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -722,6 +1225,7 @@
    "type": "Z",
    "year": 1895,
    "place": "Chrtníky",
+   "months": "VII–XII",
    "by": "ochaloup"
   },
   {
@@ -729,6 +1233,7 @@
    "type": "Z",
    "year": 1896,
    "place": "Chrtníky",
+   "months": "I–II",
    "by": "ochaloup"
   },
   {
@@ -736,6 +1241,7 @@
    "type": "Z",
    "year": 1897,
    "place": "Chrtníky",
+   "months": "II–X",
    "by": "ochaloup"
   },
   {
@@ -743,6 +1249,39 @@
    "type": "Z",
    "year": 1898,
    "place": "Chrtníky",
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1898,
+   "place": "Chrtníky",
+   "months": "V–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1899,
+   "place": "Chrtníky",
+   "months": "IV–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1900,
+   "place": "Chrtníky",
+   "months": "II–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1894,
+   "place": "Jedousov",
+   "months": "X–XII",
    "by": "ochaloup"
   },
   {
@@ -750,6 +1289,7 @@
    "type": "Z",
    "year": 1895,
    "place": "Jedousov",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -757,6 +1297,7 @@
    "type": "Z",
    "year": 1896,
    "place": "Jedousov",
+   "months": "I–II",
    "by": "ochaloup"
   },
   {
@@ -764,6 +1305,7 @@
    "type": "Z",
    "year": 1897,
    "place": "Jedousov",
+   "months": "II–XII",
    "by": "ochaloup"
   },
   {
@@ -771,6 +1313,15 @@
    "type": "Z",
    "year": 1898,
    "place": "Jedousov",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1898,
+   "place": "Jedousov",
+   "months": "I–VII",
    "by": "ochaloup"
   },
   {
@@ -778,6 +1329,7 @@
    "type": "Z",
    "year": 1899,
    "place": "Jedousov",
+   "months": "VIII–XI",
    "by": "ochaloup"
   },
   {
@@ -785,6 +1337,7 @@
    "type": "Z",
    "year": 1900,
    "place": "Jedousov",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -792,6 +1345,7 @@
    "type": "Z",
    "year": 1851,
    "place": "Jedousov",
+   "months": "II–XII",
    "by": "ochaloup"
   },
   {
@@ -799,6 +1353,7 @@
    "type": "Z",
    "year": 1852,
    "place": "Jedousov",
+   "months": "I–X",
    "by": "ochaloup"
   },
   {
@@ -806,6 +1361,15 @@
    "type": "Z",
    "year": 1853,
    "place": "Jedousov",
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1853,
+   "place": "Jedousov",
+   "months": "X–XII",
    "by": "ochaloup"
   },
   {
@@ -813,6 +1377,7 @@
    "type": "Z",
    "year": 1854,
    "place": "Jedousov",
+   "months": "II–XI",
    "by": "ochaloup"
   },
   {
@@ -820,6 +1385,7 @@
    "type": "Z",
    "year": 1855,
    "place": "Jedousov",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -827,6 +1393,7 @@
    "type": "Z",
    "year": 1856,
    "place": "Jedousov",
+   "months": "III–XI",
    "by": "ochaloup"
   },
   {
@@ -834,6 +1401,15 @@
    "type": "Z",
    "year": 1857,
    "place": "Jedousov",
+   "months": "IV–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1857,
+   "place": "Jedousov",
+   "months": "IX–XII",
    "by": "ochaloup"
   },
   {
@@ -841,6 +1417,15 @@
    "type": "Z",
    "year": 1858,
    "place": "Jedousov",
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1858,
+   "place": "Jedousov",
+   "months": "VI–VIII",
    "by": "ochaloup"
   },
   {
@@ -848,6 +1433,7 @@
    "type": "Z",
    "year": 1859,
    "place": "Jedousov",
+   "months": "III–X",
    "by": "ochaloup"
   },
   {
@@ -855,6 +1441,15 @@
    "type": "Z",
    "year": 1860,
    "place": "Jedousov",
+   "months": "II–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1860,
+   "place": "Jedousov",
+   "months": "XI–XII",
    "by": "ochaloup"
   },
   {
@@ -862,6 +1457,7 @@
    "type": "Z",
    "year": 1861,
    "place": "Jedousov",
+   "months": "II–X",
    "by": "ochaloup"
   },
   {
@@ -869,6 +1465,15 @@
    "type": "Z",
    "year": 1862,
    "place": "Jedousov",
+   "months": "V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1862,
+   "place": "Jedousov",
+   "months": "XI–XII",
    "by": "ochaloup"
   },
   {
@@ -876,6 +1481,7 @@
    "type": "Z",
    "year": 1863,
    "place": "Jedousov",
+   "months": "I–IX",
    "by": "ochaloup"
   },
   {
@@ -883,6 +1489,15 @@
    "type": "Z",
    "year": 1864,
    "place": "Jedousov",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1864,
+   "place": "Jedousov",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -890,6 +1505,15 @@
    "type": "Z",
    "year": 1865,
    "place": "Jedousov",
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1865,
+   "place": "Jedousov",
+   "months": "IV–X",
    "by": "ochaloup"
   },
   {
@@ -897,6 +1521,7 @@
    "type": "Z",
    "year": 1866,
    "place": "Jedousov",
+   "months": "I–X",
    "by": "ochaloup"
   },
   {
@@ -904,6 +1529,15 @@
    "type": "Z",
    "year": 1867,
    "place": "Jedousov",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1867,
+   "place": "Jedousov",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -911,6 +1545,15 @@
    "type": "Z",
    "year": 1868,
    "place": "Jedousov",
+   "months": "III–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1868,
+   "place": "Jedousov",
+   "months": "IX–XII",
    "by": "ochaloup"
   },
   {
@@ -918,6 +1561,15 @@
    "type": "Z",
    "year": 1869,
    "place": "Jedousov",
+   "months": "II–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1869,
+   "place": "Jedousov",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -925,6 +1577,7 @@
    "type": "Z",
    "year": 1870,
    "place": "Jedousov",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -932,6 +1585,7 @@
    "type": "Z",
    "year": 1871,
    "place": "Jedousov",
+   "months": "I–VIII",
    "by": "ochaloup"
   },
   {
@@ -939,6 +1593,15 @@
    "type": "Z",
    "year": 1872,
    "place": "Jedousov",
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1872,
+   "place": "Jedousov",
+   "months": "XI–XII",
    "by": "ochaloup"
   },
   {
@@ -946,6 +1609,7 @@
    "type": "Z",
    "year": 1873,
    "place": "Jedousov",
+   "months": "II–VIII",
    "by": "ochaloup"
   },
   {
@@ -953,6 +1617,15 @@
    "type": "Z",
    "year": 1874,
    "place": "Jedousov",
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1874,
+   "place": "Jedousov",
+   "months": "VII–IX",
    "by": "ochaloup"
   },
   {
@@ -960,6 +1633,7 @@
    "type": "Z",
    "year": 1875,
    "place": "Jedousov",
+   "months": "VIII–IX",
    "by": "ochaloup"
   },
   {
@@ -967,6 +1641,15 @@
    "type": "Z",
    "year": 1876,
    "place": "Jedousov",
+   "months": "V–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1876,
+   "place": "Jedousov",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -974,6 +1657,7 @@
    "type": "Z",
    "year": 1877,
    "place": "Jedousov",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -981,6 +1665,7 @@
    "type": "Z",
    "year": 1878,
    "place": "Jedousov",
+   "months": "II–III",
    "by": "ochaloup"
   },
   {
@@ -988,6 +1673,7 @@
    "type": "Z",
    "year": 1879,
    "place": "Jedousov",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -995,6 +1681,15 @@
    "type": "Z",
    "year": 1880,
    "place": "Jedousov",
+   "months": "VI–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1880,
+   "place": "Jedousov",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -1002,6 +1697,7 @@
    "type": "Z",
    "year": 1881,
    "place": "Jedousov",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -1009,6 +1705,15 @@
    "type": "Z",
    "year": 1882,
    "place": "Jedousov",
+   "months": "IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1882,
+   "place": "Jedousov",
+   "months": "VI–XII",
    "by": "ochaloup"
   },
   {
@@ -1016,6 +1721,7 @@
    "type": "Z",
    "year": 1883,
    "place": "Jedousov",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -1023,6 +1729,15 @@
    "type": "Z",
    "year": 1884,
    "place": "Jedousov",
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1884,
+   "place": "Jedousov",
+   "months": "XI",
    "by": "ochaloup"
   },
   {
@@ -1030,6 +1745,7 @@
    "type": "Z",
    "year": 1885,
    "place": "Jedousov",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -1037,6 +1753,15 @@
    "type": "Z",
    "year": 1886,
    "place": "Jedousov",
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1886,
+   "place": "Jedousov",
+   "months": "IV–XI",
    "by": "ochaloup"
   },
   {
@@ -1044,6 +1769,7 @@
    "type": "Z",
    "year": 1887,
    "place": "Jedousov",
+   "months": "I–IX",
    "by": "ochaloup"
   },
   {
@@ -1051,6 +1777,15 @@
    "type": "Z",
    "year": 1888,
    "place": "Jedousov",
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1888,
+   "place": "Jedousov",
+   "months": "VIII–XII",
    "by": "ochaloup"
   },
   {
@@ -1058,6 +1793,15 @@
    "type": "Z",
    "year": 1889,
    "place": "Jedousov",
+   "months": "V–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1889,
+   "place": "Jedousov",
+   "months": "IX–XII",
    "by": "ochaloup"
   },
   {
@@ -1065,6 +1809,15 @@
    "type": "Z",
    "year": 1890,
    "place": "Jedousov",
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1890,
+   "place": "Jedousov",
+   "months": "VII–XII",
    "by": "ochaloup"
   },
   {
@@ -1072,6 +1825,15 @@
    "type": "Z",
    "year": 1891,
    "place": "Jedousov",
+   "months": "I–X",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1891,
+   "place": "Jedousov",
+   "months": "X–XI",
    "by": "ochaloup"
   },
   {
@@ -1079,6 +1841,7 @@
    "type": "Z",
    "year": 1892,
    "place": "Jedousov",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -1086,6 +1849,15 @@
    "type": "Z",
    "year": 1893,
    "place": "Jedousov",
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1893,
+   "place": "Jedousov",
+   "months": "IX–XI",
    "by": "ochaloup"
   },
   {
@@ -1093,18 +1865,22 @@
    "type": "Z",
    "year": 1894,
    "place": "Jedousov",
+   "months": "II–VII",
    "by": "ochaloup"
   }
  ],
  "notes": [
-  "Kniha je dělená po obcích. Bod je na snímku, kde v dané obci začíná nový rok.",
-  "Jedousov je ve dvou částech: snímky 68–94 (1851–7/1894), pokračování od října 1894 na snímcích 65–67 (strana 134).",
-  "Snímek 64 (Chrtníky od roku 1898) tu není zmapovaný."
+  "Kniha je dělená po obcích. Měsíce jsou ze všech přečtených zápisů snímku, podle data úmrtí.",
+  "Jedousov je ve dvou částech: snímky 68–94 (1851–7/1894), pokračování od října 1894 na snímcích 65–67 (strana 134)."
  ],
  "sources": [
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2027-01-01"
   }
  ]
 }

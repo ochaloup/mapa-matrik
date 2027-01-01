@@ -507,7 +507,7 @@
    "scan": 41,
    "type": "Z",
    "year": 1800,
-   "months": "IV",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -529,6 +529,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2027-01-01"
   }
  ]
 }

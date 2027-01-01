@@ -55,6 +55,15 @@
    "type": "Z",
    "year": 1851,
    "place": "Svinčany",
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1851,
+   "place": "Svinčany",
+   "months": "VI–XII",
    "by": "ochaloup"
   },
   {
@@ -62,6 +71,15 @@
    "type": "Z",
    "year": 1852,
    "place": "Svinčany",
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1852,
+   "place": "Svinčany",
+   "months": "VI–XII",
    "by": "ochaloup"
   },
   {
@@ -69,6 +87,7 @@
    "type": "Z",
    "year": 1853,
    "place": "Svinčany",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -76,6 +95,15 @@
    "type": "Z",
    "year": 1854,
    "place": "Svinčany",
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1854,
+   "place": "Svinčany",
+   "months": "IX–XI",
    "by": "ochaloup"
   },
   {
@@ -83,6 +111,15 @@
    "type": "Z",
    "year": 1855,
    "place": "Svinčany",
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1855,
+   "place": "Svinčany",
+   "months": "VII–IX",
    "by": "ochaloup"
   },
   {
@@ -90,6 +127,23 @@
    "type": "Z",
    "year": 1856,
    "place": "Svinčany",
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1856,
+   "place": "Svinčany",
+   "months": "V–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1856,
+   "place": "Svinčany",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -97,6 +151,7 @@
    "type": "Z",
    "year": 1857,
    "place": "Svinčany",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -104,6 +159,15 @@
    "type": "Z",
    "year": 1858,
    "place": "Svinčany",
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1858,
+   "place": "Svinčany",
+   "months": "X–XII",
    "by": "ochaloup"
   },
   {
@@ -111,6 +175,15 @@
    "type": "Z",
    "year": 1859,
    "place": "Svinčany",
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1859,
+   "place": "Svinčany",
+   "months": "IX–XII",
    "by": "ochaloup"
   },
   {
@@ -118,6 +191,7 @@
    "type": "Z",
    "year": 1860,
    "place": "Svinčany",
+   "months": "III–XII",
    "by": "ochaloup"
   },
   {
@@ -125,6 +199,23 @@
    "type": "Z",
    "year": 1861,
    "place": "Svinčany",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1861,
+   "place": "Svinčany",
+   "months": "III–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1861,
+   "place": "Svinčany",
+   "months": "IX–XII",
    "by": "ochaloup"
   },
   {
@@ -132,6 +223,15 @@
    "type": "Z",
    "year": 1862,
    "place": "Svinčany",
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1862,
+   "place": "Svinčany",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -139,6 +239,7 @@
    "type": "Z",
    "year": 1863,
    "place": "Svinčany",
+   "months": "III–XII",
    "by": "ochaloup"
   },
   {
@@ -146,6 +247,23 @@
    "type": "Z",
    "year": 1864,
    "place": "Svinčany",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1864,
+   "place": "Svinčany",
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1864,
+   "place": "Svinčany",
+   "months": "VIII–XII",
    "by": "ochaloup"
   },
   {
@@ -153,6 +271,7 @@
    "type": "Z",
    "year": 1865,
    "place": "Svinčany",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -160,6 +279,7 @@
    "type": "Z",
    "year": 1866,
    "place": "Svinčany",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -167,6 +287,15 @@
    "type": "Z",
    "year": 1867,
    "place": "Svinčany",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1867,
+   "place": "Svinčany",
+   "months": "IV–X",
    "by": "ochaloup"
   },
   {
@@ -174,6 +303,15 @@
    "type": "Z",
    "year": 1868,
    "place": "Svinčany",
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1868,
+   "place": "Svinčany",
+   "months": "VI–XII",
    "by": "ochaloup"
   },
   {
@@ -181,6 +319,15 @@
    "type": "Z",
    "year": 1869,
    "place": "Svinčany",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1869,
+   "place": "Svinčany",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -188,6 +335,15 @@
    "type": "Z",
    "year": 1870,
    "place": "Svinčany",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1870,
+   "place": "Svinčany",
+   "months": "III–IX",
    "by": "ochaloup"
   },
   {
@@ -195,6 +351,7 @@
    "type": "Z",
    "year": 1871,
    "place": "Svinčany",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -202,6 +359,15 @@
    "type": "Z",
    "year": 1872,
    "place": "Svinčany",
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1872,
+   "place": "Svinčany",
+   "months": "X–XII",
    "by": "ochaloup"
   },
   {
@@ -209,6 +375,15 @@
    "type": "Z",
    "year": 1873,
    "place": "Svinčany",
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1873,
+   "place": "Svinčany",
+   "months": "V–XI",
    "by": "ochaloup"
   },
   {
@@ -216,6 +391,15 @@
    "type": "Z",
    "year": 1874,
    "place": "Svinčany",
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1874,
+   "place": "Svinčany",
+   "months": "VII–XII",
    "by": "ochaloup"
   },
   {
@@ -223,6 +407,15 @@
    "type": "Z",
    "year": 1875,
    "place": "Svinčany",
+   "months": "I–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1875,
+   "place": "Svinčany",
+   "months": "VIII–X",
    "by": "ochaloup"
   },
   {
@@ -230,6 +423,15 @@
    "type": "Z",
    "year": 1876,
    "place": "Svinčany",
+   "months": "II–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1876,
+   "place": "Svinčany",
+   "months": "IX–X",
    "by": "ochaloup"
   },
   {
@@ -237,6 +439,15 @@
    "type": "Z",
    "year": 1877,
    "place": "Svinčany",
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1877,
+   "place": "Svinčany",
+   "months": "VII–XII",
    "by": "ochaloup"
   },
   {
@@ -244,6 +455,23 @@
    "type": "Z",
    "year": 1878,
    "place": "Svinčany",
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1878,
+   "place": "Svinčany",
+   "months": "III–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1878,
+   "place": "Svinčany",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -251,6 +479,15 @@
    "type": "Z",
    "year": 1879,
    "place": "Svinčany",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1879,
+   "place": "Svinčany",
+   "months": "III–XII",
    "by": "ochaloup"
   },
   {
@@ -258,6 +495,15 @@
    "type": "Z",
    "year": 1880,
    "place": "Svinčany",
+   "months": "I–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1880,
+   "place": "Svinčany",
+   "months": "IX–XII",
    "by": "ochaloup"
   },
   {
@@ -265,6 +511,15 @@
    "type": "Z",
    "year": 1881,
    "place": "Svinčany",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1881,
+   "place": "Svinčany",
+   "months": "IV–XII",
    "by": "ochaloup"
   },
   {
@@ -272,6 +527,15 @@
    "type": "Z",
    "year": 1882,
    "place": "Svinčany",
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1882,
+   "place": "Svinčany",
+   "months": "V–X",
    "by": "ochaloup"
   },
   {
@@ -279,6 +543,23 @@
    "type": "Z",
    "year": 1883,
    "place": "Svinčany",
+   "months": "II–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1883,
+   "place": "Svinčany",
+   "months": "IV–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1883,
+   "place": "Svinčany",
+   "months": "XI–XII",
    "by": "ochaloup"
   },
   {
@@ -286,6 +567,7 @@
    "type": "Z",
    "year": 1851,
    "place": "Horní Raškovice",
+   "months": "V–VIII",
    "by": "ochaloup"
   },
   {
@@ -293,6 +575,7 @@
    "type": "Z",
    "year": 1852,
    "place": "Horní Raškovice",
+   "months": "III–IV",
    "by": "ochaloup"
   },
   {
@@ -300,6 +583,7 @@
    "type": "Z",
    "year": 1853,
    "place": "Horní Raškovice",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -307,6 +591,15 @@
    "type": "Z",
    "year": 1854,
    "place": "Horní Raškovice",
+   "months": "I–VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1854,
+   "place": "Horní Raškovice",
+   "months": "VIII–XII",
    "by": "ochaloup"
   },
   {
@@ -314,6 +607,7 @@
    "type": "Z",
    "year": 1855,
    "place": "Horní Raškovice",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -321,6 +615,15 @@
    "type": "Z",
    "year": 1856,
    "place": "Horní Raškovice",
+   "months": "I",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1856,
+   "place": "Horní Raškovice",
+   "months": "I–IX",
    "by": "ochaloup"
   },
   {
@@ -328,6 +631,15 @@
    "type": "Z",
    "year": 1857,
    "place": "Horní Raškovice",
+   "months": "I–II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1857,
+   "place": "Horní Raškovice",
+   "months": "V",
    "by": "ochaloup"
   },
   {
@@ -335,6 +647,7 @@
    "type": "Z",
    "year": 1858,
    "place": "Horní Raškovice",
+   "months": "I–VII",
    "by": "ochaloup"
   },
   {
@@ -342,6 +655,7 @@
    "type": "Z",
    "year": 1859,
    "place": "Horní Raškovice",
+   "months": "I–VIII",
    "by": "ochaloup"
   },
   {
@@ -349,6 +663,7 @@
    "type": "Z",
    "year": 1860,
    "place": "Horní Raškovice",
+   "months": "III–V",
    "by": "ochaloup"
   },
   {
@@ -356,6 +671,7 @@
    "type": "Z",
    "year": 1861,
    "place": "Horní Raškovice",
+   "months": "III–XII",
    "by": "ochaloup"
   },
   {
@@ -363,6 +679,7 @@
    "type": "Z",
    "year": 1862,
    "place": "Horní Raškovice",
+   "months": "II–IX",
    "by": "ochaloup"
   },
   {
@@ -370,6 +687,7 @@
    "type": "Z",
    "year": 1863,
    "place": "Horní Raškovice",
+   "months": "II–XI",
    "by": "ochaloup"
   },
   {
@@ -377,6 +695,7 @@
    "type": "Z",
    "year": 1864,
    "place": "Horní Raškovice",
+   "months": "II–XII",
    "by": "ochaloup"
   },
   {
@@ -384,6 +703,15 @@
    "type": "Z",
    "year": 1865,
    "place": "Horní Raškovice",
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1865,
+   "place": "Horní Raškovice",
+   "months": "III–XI",
    "by": "ochaloup"
   },
   {
@@ -391,6 +719,7 @@
    "type": "Z",
    "year": 1866,
    "place": "Horní Raškovice",
+   "months": "V–XII",
    "by": "ochaloup"
   },
   {
@@ -398,6 +727,15 @@
    "type": "Z",
    "year": 1867,
    "place": "Horní Raškovice",
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1867,
+   "place": "Horní Raškovice",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -405,6 +743,7 @@
    "type": "Z",
    "year": 1868,
    "place": "Horní Raškovice",
+   "months": "II–XI",
    "by": "ochaloup"
   },
   {
@@ -412,6 +751,7 @@
    "type": "Z",
    "year": 1869,
    "place": "Horní Raškovice",
+   "months": "II–XII",
    "by": "ochaloup"
   },
   {
@@ -419,6 +759,15 @@
    "type": "Z",
    "year": 1870,
    "place": "Horní Raškovice",
+   "months": "I–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1870,
+   "place": "Horní Raškovice",
+   "months": "IV–IX",
    "by": "ochaloup"
   },
   {
@@ -426,6 +775,7 @@
    "type": "Z",
    "year": 1871,
    "place": "Horní Raškovice",
+   "months": "IX",
    "by": "ochaloup"
   },
   {
@@ -433,6 +783,15 @@
    "type": "Z",
    "year": 1872,
    "place": "Horní Raškovice",
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1872,
+   "place": "Horní Raškovice",
+   "months": "VII–XII",
    "by": "ochaloup"
   },
   {
@@ -440,6 +799,7 @@
    "type": "Z",
    "year": 1873,
    "place": "Horní Raškovice",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -447,6 +807,7 @@
    "type": "Z",
    "year": 1874,
    "place": "Horní Raškovice",
+   "months": "VII–X",
    "by": "ochaloup"
   },
   {
@@ -454,6 +815,15 @@
    "type": "Z",
    "year": 1875,
    "place": "Horní Raškovice",
+   "months": "II–VIII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1875,
+   "place": "Horní Raškovice",
+   "months": "IX–XI",
    "by": "ochaloup"
   },
   {
@@ -461,6 +831,7 @@
    "type": "Z",
    "year": 1876,
    "place": "Horní Raškovice",
+   "months": "IV–X",
    "by": "ochaloup"
   },
   {
@@ -468,6 +839,15 @@
    "type": "Z",
    "year": 1877,
    "place": "Horní Raškovice",
+   "months": "II–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1877,
+   "place": "Horní Raškovice",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -475,6 +855,7 @@
    "type": "Z",
    "year": 1878,
    "place": "Horní Raškovice",
+   "months": "I–VII",
    "by": "ochaloup"
   },
   {
@@ -482,6 +863,15 @@
    "type": "Z",
    "year": 1879,
    "place": "Horní Raškovice",
+   "months": "II",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1879,
+   "place": "Horní Raškovice",
+   "months": "III",
    "by": "ochaloup"
   },
   {
@@ -489,6 +879,7 @@
    "type": "Z",
    "year": 1880,
    "place": "Horní Raškovice",
+   "months": "II–XII",
    "by": "ochaloup"
   },
   {
@@ -496,6 +887,15 @@
    "type": "Z",
    "year": 1881,
    "place": "Horní Raškovice",
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1881,
+   "place": "Horní Raškovice",
+   "months": "VI–VIII",
    "by": "ochaloup"
   },
   {
@@ -503,6 +903,7 @@
    "type": "Z",
    "year": 1882,
    "place": "Horní Raškovice",
+   "months": "IV–VII",
    "by": "ochaloup"
   },
   {
@@ -510,6 +911,7 @@
    "type": "Z",
    "year": 1883,
    "place": "Horní Raškovice",
+   "months": "VII–XI",
    "by": "ochaloup"
   },
   {
@@ -517,6 +919,15 @@
    "type": "Z",
    "year": 1884,
    "place": "Horní Raškovice",
+   "months": "II–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1884,
+   "place": "Horní Raškovice",
+   "months": "XI–XII",
    "by": "ochaloup"
   },
   {
@@ -524,6 +935,7 @@
    "type": "Z",
    "year": 1885,
    "place": "Horní Raškovice",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -531,6 +943,15 @@
    "type": "Z",
    "year": 1886,
    "place": "Horní Raškovice",
+   "months": "III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1886,
+   "place": "Horní Raškovice",
+   "months": "VIII–XI",
    "by": "ochaloup"
   },
   {
@@ -538,6 +959,7 @@
    "type": "Z",
    "year": 1887,
    "place": "Horní Raškovice",
+   "months": "II–VII",
    "by": "ochaloup"
   },
   {
@@ -545,6 +967,7 @@
    "type": "Z",
    "year": 1888,
    "place": "Horní Raškovice",
+   "months": "III–VIII",
    "by": "ochaloup"
   },
   {
@@ -552,6 +975,7 @@
    "type": "Z",
    "year": 1851,
    "place": "Dolní Raškovice",
+   "months": "I",
    "by": "ochaloup"
   },
   {
@@ -559,6 +983,7 @@
    "type": "Z",
    "year": 1852,
    "place": "Dolní Raškovice",
+   "months": "III–VIII",
    "by": "ochaloup"
   },
   {
@@ -566,6 +991,7 @@
    "type": "Z",
    "year": 1853,
    "place": "Dolní Raškovice",
+   "months": "IV",
    "by": "ochaloup"
   },
   {
@@ -573,6 +999,7 @@
    "type": "Z",
    "year": 1854,
    "place": "Dolní Raškovice",
+   "months": "VII–XI",
    "by": "ochaloup"
   },
   {
@@ -580,6 +1007,7 @@
    "type": "Z",
    "year": 1855,
    "place": "Dolní Raškovice",
+   "months": "IV",
    "by": "ochaloup"
   },
   {
@@ -587,6 +1015,7 @@
    "type": "Z",
    "year": 1856,
    "place": "Dolní Raškovice",
+   "months": "VII–IX",
    "by": "ochaloup"
   },
   {
@@ -594,6 +1023,7 @@
    "type": "Z",
    "year": 1857,
    "place": "Dolní Raškovice",
+   "months": "I–IX",
    "by": "ochaloup"
   },
   {
@@ -601,6 +1031,15 @@
    "type": "Z",
    "year": 1858,
    "place": "Dolní Raškovice",
+   "months": "I–III",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1858,
+   "place": "Dolní Raškovice",
+   "months": "VIII–XI",
    "by": "ochaloup"
   },
   {
@@ -608,6 +1047,7 @@
    "type": "Z",
    "year": 1859,
    "place": "Dolní Raškovice",
+   "months": "II–VI",
    "by": "ochaloup"
   },
   {
@@ -615,6 +1055,7 @@
    "type": "Z",
    "year": 1860,
    "place": "Dolní Raškovice",
+   "months": "I–XII",
    "by": "ochaloup"
   },
   {
@@ -622,6 +1063,15 @@
    "type": "Z",
    "year": 1861,
    "place": "Dolní Raškovice",
+   "months": "VI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1861,
+   "place": "Dolní Raškovice",
+   "months": "VIII–XII",
    "by": "ochaloup"
   },
   {
@@ -629,6 +1079,7 @@
    "type": "Z",
    "year": 1862,
    "place": "Dolní Raškovice",
+   "months": "IV–IX",
    "by": "ochaloup"
   },
   {
@@ -636,6 +1087,7 @@
    "type": "Z",
    "year": 1863,
    "place": "Dolní Raškovice",
+   "months": "I–XI",
    "by": "ochaloup"
   },
   {
@@ -643,6 +1095,15 @@
    "type": "Z",
    "year": 1864,
    "place": "Dolní Raškovice",
+   "months": "II–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1864,
+   "place": "Dolní Raškovice",
+   "months": "V–XII",
    "by": "ochaloup"
   },
   {
@@ -650,6 +1111,7 @@
    "type": "Z",
    "year": 1865,
    "place": "Dolní Raškovice",
+   "months": "VIII",
    "by": "ochaloup"
   },
   {
@@ -657,6 +1119,7 @@
    "type": "Z",
    "year": 1866,
    "place": "Dolní Raškovice",
+   "months": "IV–VIII",
    "by": "ochaloup"
   },
   {
@@ -664,6 +1127,7 @@
    "type": "Z",
    "year": 1867,
    "place": "Dolní Raškovice",
+   "months": "VI–XII",
    "by": "ochaloup"
   },
   {
@@ -671,6 +1135,15 @@
    "type": "Z",
    "year": 1869,
    "place": "Dolní Raškovice",
+   "months": "III–VII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1869,
+   "place": "Dolní Raškovice",
+   "months": "VIII–IX",
    "by": "ochaloup"
   },
   {
@@ -678,6 +1151,7 @@
    "type": "Z",
    "year": 1870,
    "place": "Dolní Raškovice",
+   "months": "I–IX",
    "by": "ochaloup"
   },
   {
@@ -685,6 +1159,7 @@
    "type": "Z",
    "year": 1871,
    "place": "Dolní Raškovice",
+   "months": "IV–V",
    "by": "ochaloup"
   },
   {
@@ -692,6 +1167,7 @@
    "type": "Z",
    "year": 1872,
    "place": "Dolní Raškovice",
+   "months": "II–VII",
    "by": "ochaloup"
   },
   {
@@ -699,6 +1175,7 @@
    "type": "Z",
    "year": 1873,
    "place": "Dolní Raškovice",
+   "months": "I",
    "by": "ochaloup"
   },
   {
@@ -706,6 +1183,7 @@
    "type": "Z",
    "year": 1874,
    "place": "Dolní Raškovice",
+   "months": "IX",
    "by": "ochaloup"
   },
   {
@@ -713,6 +1191,7 @@
    "type": "Z",
    "year": 1875,
    "place": "Dolní Raškovice",
+   "months": "V–XI",
    "by": "ochaloup"
   },
   {
@@ -720,6 +1199,7 @@
    "type": "Z",
    "year": 1876,
    "place": "Dolní Raškovice",
+   "months": "III",
    "by": "ochaloup"
   },
   {
@@ -727,6 +1207,7 @@
    "type": "Z",
    "year": 1877,
    "place": "Dolní Raškovice",
+   "months": "III–V",
    "by": "ochaloup"
   },
   {
@@ -734,6 +1215,15 @@
    "type": "Z",
    "year": 1878,
    "place": "Dolní Raškovice",
+   "months": "IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1878,
+   "place": "Dolní Raškovice",
+   "months": "X–XII",
    "by": "ochaloup"
   },
   {
@@ -741,6 +1231,7 @@
    "type": "Z",
    "year": 1879,
    "place": "Dolní Raškovice",
+   "months": "II–IX",
    "by": "ochaloup"
   },
   {
@@ -748,6 +1239,7 @@
    "type": "Z",
    "year": 1880,
    "place": "Dolní Raškovice",
+   "months": "III–V",
    "by": "ochaloup"
   },
   {
@@ -755,6 +1247,7 @@
    "type": "Z",
    "year": 1881,
    "place": "Dolní Raškovice",
+   "months": "X",
    "by": "ochaloup"
   },
   {
@@ -762,6 +1255,7 @@
    "type": "Z",
    "year": 1882,
    "place": "Dolní Raškovice",
+   "months": "I",
    "by": "ochaloup"
   },
   {
@@ -769,6 +1263,7 @@
    "type": "Z",
    "year": 1883,
    "place": "Dolní Raškovice",
+   "months": "I–IV",
    "by": "ochaloup"
   },
   {
@@ -776,6 +1271,7 @@
    "type": "Z",
    "year": 1884,
    "place": "Dolní Raškovice",
+   "months": "II–IV",
    "by": "ochaloup"
   },
   {
@@ -783,6 +1279,7 @@
    "type": "Z",
    "year": 1885,
    "place": "Dolní Raškovice",
+   "months": "III–VI",
    "by": "ochaloup"
   },
   {
@@ -790,6 +1287,7 @@
    "type": "Z",
    "year": 1886,
    "place": "Dolní Raškovice",
+   "months": "I–VII",
    "by": "ochaloup"
   },
   {
@@ -797,6 +1295,7 @@
    "type": "Z",
    "year": 1887,
    "place": "Dolní Raškovice",
+   "months": "III–XII",
    "by": "ochaloup"
   },
   {
@@ -804,6 +1303,7 @@
    "type": "Z",
    "year": 1888,
    "place": "Dolní Raškovice",
+   "months": "III–XI",
    "by": "ochaloup"
   },
   {
@@ -811,6 +1311,23 @@
    "type": "Z",
    "year": 1884,
    "place": "Svinčany",
+   "months": "I–IX",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1888,
+   "place": "Dolní Raškovice",
+   "months": "XI–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1884,
+   "place": "Svinčany",
+   "months": "XI–XII",
    "by": "ochaloup"
   },
   {
@@ -818,6 +1335,15 @@
    "type": "Z",
    "year": 1885,
    "place": "Svinčany",
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1885,
+   "place": "Svinčany",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -825,6 +1351,15 @@
    "type": "Z",
    "year": 1886,
    "place": "Svinčany",
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1886,
+   "place": "Svinčany",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -832,6 +1367,15 @@
    "type": "Z",
    "year": 1887,
    "place": "Svinčany",
+   "months": "I–XII",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1887,
+   "place": "Svinčany",
+   "months": "XII",
    "by": "ochaloup"
   },
   {
@@ -839,11 +1383,20 @@
    "type": "Z",
    "year": 1888,
    "place": "Svinčany",
+   "months": "I–XI",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1888,
+   "place": "Svinčany",
+   "months": "XI–XII",
    "by": "ochaloup"
   }
  ],
  "notes": [
-  "Kniha je dělená po obcích. Bod je na snímku, kde v dané obci začíná nový rok.",
+  "Kniha je dělená po obcích. Měsíce jsou ze všech přečtených zápisů snímku, podle data úmrtí.",
   "Svinčany pokračují od roku 1884 na snímku 66 (strana 131).",
   "Snímek 38 vlevo: dodatečný zápis z roku 1868. Snímek 56 vlevo: dodatečný zápis z Horních Raškovic z roku 1862.",
   "Dolní Raškovice 1868: rok nadepsaný, bez zápisu.",
@@ -853,6 +1406,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2027-01-01"
   }
  ]
 }

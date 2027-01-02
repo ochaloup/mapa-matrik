@@ -42,19 +42,30 @@
    "type": "O",
    "year": 1794,
    "place": "Svinčany",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VIII–XI"
   },
   {
    "scan": 3,
    "type": "O",
    "year": 1795,
    "place": "Svinčany",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II"
   },
   {
    "scan": 4,
    "type": "O",
    "year": 1796,
+   "place": "Svinčany",
+   "by": "ochaloup",
+   "months": "V"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1795,
+   "months": "X–XI",
    "place": "Svinčany",
    "by": "ochaloup"
   },
@@ -63,19 +74,30 @@
    "type": "O",
    "year": 1797,
    "place": "Svinčany",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "I–VII"
   },
   {
    "scan": 6,
    "type": "O",
    "year": 1798,
    "place": "Svinčany",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "X–XI"
   },
   {
    "scan": 6,
    "type": "O",
    "year": 1799,
+   "place": "Svinčany",
+   "by": "ochaloup",
+   "months": "I"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1797,
+   "months": "XI",
    "place": "Svinčany",
    "by": "ochaloup"
   },
@@ -84,19 +106,30 @@
    "type": "O",
    "year": 1800,
    "place": "Svinčany",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VI–VII"
   },
   {
    "scan": 7,
    "type": "O",
    "year": 1801,
    "place": "Svinčany",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II–IV"
   },
   {
    "scan": 8,
    "type": "O",
    "year": 1802,
+   "place": "Svinčany",
+   "by": "ochaloup",
+   "months": "I"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1801,
+   "months": "IX–XI",
    "place": "Svinčany",
    "by": "ochaloup"
   },
@@ -105,6 +138,15 @@
    "type": "O",
    "year": 1803,
    "place": "Svinčany",
+   "by": "ochaloup",
+   "months": "II"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1802,
+   "months": "V–XI",
+   "place": "Svinčany",
    "by": "ochaloup"
   },
   {
@@ -112,12 +154,22 @@
    "type": "O",
    "year": 1804,
    "place": "Svinčany",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VII–IX"
   },
   {
    "scan": 10,
    "type": "O",
    "year": 1805,
+   "place": "Svinčany",
+   "by": "ochaloup",
+   "months": "I–VI"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1803,
+   "months": "V–XI",
    "place": "Svinčany",
    "by": "ochaloup"
   },
@@ -126,12 +178,22 @@
    "type": "O",
    "year": 1806,
    "place": "Svinčany",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VI–XI"
   },
   {
    "scan": 11,
    "type": "O",
    "year": 1807,
+   "place": "Svinčany",
+   "by": "ochaloup",
+   "months": "II"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1805,
+   "months": "IX–XI",
    "place": "Svinčany",
    "by": "ochaloup"
   },
@@ -140,6 +202,15 @@
    "type": "O",
    "year": 1808,
    "place": "Svinčany",
+   "by": "ochaloup",
+   "months": "II–V"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1807,
+   "months": "VII–IX",
+   "place": "Svinčany",
    "by": "ochaloup"
   },
   {
@@ -147,19 +218,30 @@
    "type": "O",
    "year": 1810,
    "place": "Svinčany",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "X"
   },
   {
    "scan": 13,
    "type": "O",
    "year": 1811,
    "place": "Svinčany",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VI"
   },
   {
    "scan": 13,
    "type": "O",
    "year": 1812,
+   "place": "Svinčany",
+   "by": "ochaloup",
+   "months": "I"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1808,
+   "months": "VII–XI",
    "place": "Svinčany",
    "by": "ochaloup"
   },
@@ -192,112 +274,128 @@
    "type": "O",
    "year": 1803,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II–XI"
   },
   {
    "scan": 32,
    "type": "O",
    "year": 1804,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "V"
   },
   {
    "scan": 32,
    "type": "O",
    "year": 1805,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "XI"
   },
   {
    "scan": 32,
    "type": "O",
    "year": 1808,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "IV–VI"
   },
   {
    "scan": 32,
    "type": "O",
    "year": 1809,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II"
   },
   {
    "scan": 33,
    "type": "O",
    "year": 1810,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "IV–VII"
   },
   {
    "scan": 33,
    "type": "O",
    "year": 1811,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "I"
   },
   {
    "scan": 33,
    "type": "O",
    "year": 1812,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "IX"
   },
   {
    "scan": 33,
    "type": "O",
    "year": 1813,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II"
   },
   {
    "scan": 34,
    "type": "O",
    "year": 1814,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II"
   },
   {
    "scan": 34,
    "type": "O",
    "year": 1815,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "IV–X"
   },
   {
    "scan": 34,
    "type": "O",
    "year": 1818,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VIII"
   },
   {
    "scan": 34,
    "type": "O",
    "year": 1819,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "I–II"
   },
   {
    "scan": 35,
    "type": "O",
    "year": 1820,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "XI"
   },
   {
    "scan": 35,
    "type": "O",
    "year": 1822,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II–IX"
   },
   {
    "scan": 35,
    "type": "O",
    "year": 1823,
    "place": "Chrtníky",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VII"
   },
   {
    "scan": 39,
@@ -305,47 +403,62 @@
    "year": 1812,
    "place": "Jedousov",
    "note": "rok začíná na dřívějším snímku",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "V–XI"
   },
   {
    "scan": 39,
    "type": "O",
    "year": 1813,
    "place": "Jedousov",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II"
   },
   {
    "scan": 39,
    "type": "O",
    "year": 1814,
    "place": "Jedousov",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II–X"
   },
   {
    "scan": 39,
    "type": "O",
    "year": 1815,
    "place": "Jedousov",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II"
   },
   {
    "scan": 40,
    "type": "O",
    "year": 1816,
    "place": "Jedousov",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II–XI"
   },
   {
    "scan": 40,
    "type": "O",
    "year": 1818,
    "place": "Jedousov",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "I–IX"
   },
   {
    "scan": 40,
    "type": "O",
    "year": 1819,
+   "place": "Jedousov",
+   "by": "ochaloup",
+   "months": "VIII–X"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1819,
+   "months": "VIII",
    "place": "Jedousov",
    "by": "ochaloup"
   },
@@ -354,26 +467,38 @@
    "type": "O",
    "year": 1820,
    "place": "Jedousov",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "I"
   },
   {
    "scan": 43,
    "type": "O",
    "year": 1821,
    "place": "Jedousov",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "V"
   },
   {
    "scan": 43,
    "type": "O",
    "year": 1822,
    "place": "Jedousov",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II–IX"
   },
   {
    "scan": 43,
    "type": "O",
    "year": 1823,
+   "place": "Jedousov",
+   "by": "ochaloup",
+   "months": "I"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1819,
+   "months": "XI",
    "place": "Jedousov",
    "by": "ochaloup"
   },
@@ -447,28 +572,32 @@
    "type": "O",
    "year": 1797,
    "place": "Svojšice",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "V–XI"
   },
   {
    "scan": 59,
    "type": "O",
    "year": 1798,
    "place": "Svojšice",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "XI"
   },
   {
    "scan": 59,
    "type": "O",
    "year": 1799,
    "place": "Svojšice",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VI–XI"
   },
   {
    "scan": 59,
    "type": "O",
    "year": 1800,
    "place": "Svojšice",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "I"
   },
   {
    "scan": 60,
@@ -567,117 +696,142 @@
    "year": 1819,
    "place": "Ledec",
    "note": "rok začíná na dřívějším snímku",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VIII"
   },
   {
    "scan": 68,
    "type": "O",
    "year": 1820,
    "place": "Ledec",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "V"
   },
   {
    "scan": 68,
    "type": "O",
    "year": 1821,
    "place": "Ledec",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II"
   },
   {
    "scan": 68,
    "type": "O",
    "year": 1822,
    "place": "Ledec",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VII–X"
   },
   {
    "scan": 68,
    "type": "O",
    "year": 1823,
    "place": "Ledec",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "V–VIII"
   },
   {
    "scan": 69,
    "type": "O",
    "year": 1796,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "I"
   },
   {
    "scan": 69,
    "type": "O",
    "year": 1797,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VI–IX"
   },
   {
    "scan": 69,
    "type": "O",
    "year": 1799,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "I"
   },
   {
    "scan": 70,
    "type": "O",
    "year": 1800,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VI"
   },
   {
    "scan": 70,
    "type": "O",
    "year": 1801,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "X"
   },
   {
    "scan": 70,
    "type": "O",
    "year": 1802,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VII–XI"
   },
   {
    "scan": 70,
    "type": "O",
    "year": 1803,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "X–XI"
   },
   {
    "scan": 71,
    "type": "O",
    "year": 1804,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "I–VII"
   },
   {
    "scan": 71,
    "type": "O",
    "year": 1805,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "I"
   },
   {
    "scan": 71,
    "type": "O",
    "year": 1806,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "VIII–XI"
   },
   {
    "scan": 72,
    "type": "O",
    "year": 1810,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "V–VI"
   },
   {
    "scan": 72,
    "type": "O",
    "year": 1811,
+   "place": "Veselí",
+   "by": "ochaloup",
+   "months": "IV–IX"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1806,
+   "months": "XI",
    "place": "Veselí",
    "by": "ochaloup"
   },
@@ -686,21 +840,24 @@
    "type": "O",
    "year": 1812,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "V"
   },
   {
    "scan": 73,
    "type": "O",
    "year": 1813,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II–VII"
   },
   {
    "scan": 73,
    "type": "O",
    "year": 1814,
    "place": "Veselí",
-   "by": "ochaloup"
+   "by": "ochaloup",
+   "months": "II–XI"
   },
   {
    "scan": 75,
@@ -747,6 +904,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ochaloup",
+   "date": "2027-01-02"
   }
  ]
 }

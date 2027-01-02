@@ -666,14 +666,6 @@
    "months": "I–VII"
   },
   {
-   "scan": 326,
-   "type": "N",
-   "year": 1812,
-   "months": "IX",
-   "place": "Veselí",
-   "by": "ochaloup"
-  },
-  {
    "scan": 328,
    "type": "N",
    "year": 1803,
@@ -790,14 +782,6 @@
    "type": "N",
    "year": 1810,
    "months": "III–XII",
-   "place": "Veselí",
-   "by": "ochaloup"
-  },
-  {
-   "scan": 336,
-   "type": "Z",
-   "year": 1810,
-   "months": "VI",
    "place": "Veselí",
    "by": "ochaloup"
   },
